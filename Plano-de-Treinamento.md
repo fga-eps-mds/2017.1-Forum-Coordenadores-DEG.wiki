@@ -3,6 +3,7 @@ Este documento objetiva explicitar todas as datas e especificações referentes 
 
 # 2. Dojos
 ## 2.1 Git
+Os slides utilizados para ministrar o dojo de Git podem ser contrados neste [link](https://drive.google.com/open?id=1cqGFqrWSKMdGSej75c0E9CLVT1HqHTuboiY-Xq04-cY).
 ### 2.1.1 Parte I
 **Data:** 10/03
 
