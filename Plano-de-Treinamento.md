@@ -18,7 +18,7 @@ Os slides utilizados para ministrar o dojo de Git podem ser contrados neste [lin
 
 **Objetivo(s):** Finalizar o exercício proposto na Parte I e sanar quaisquer dúvidas existentes sobre o versionamento e suas políticas selecionadas para o projeto.
 
-# 2.2 RUP
+## 2.2 RUP
 **Data:** 17/03
 **Dojo Teacher(s):** Danilo, Lucas R., Thiago e Vitor
 **Objetivo(s):** Introduzir os principais conceitos e práticas adotadas na metodologia Tradicional como: 
