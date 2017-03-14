@@ -12,7 +12,7 @@ Os slides utilizados para ministrar o dojo de Git podem ser contrados neste [lin
 **Objetivo(s):** Introduzir os conceitos básicos e necessários sobre a ferramenta de versionamento Git para os alunos de MDS e iniciar o exercício base para ser terminado na segunda parte do Dojo.
 
 ### 2.1.2 Parte II
-**Data:** 10/03
+**Data:** 13/03
 
 **Dojo Teacher(s):** Danilo, Lucas A., Thiago e Vitor
 
