@@ -20,7 +20,9 @@ Os slides utilizados para ministrar o dojo de Git podem ser contrados neste [lin
 
 ## 2.2 RUP
 **Data:** 17/03
+
 **Dojo Teacher(s):** Danilo, Lucas R., Thiago e Vitor
+
 **Objetivo(s):** Introduzir os principais conceitos e práticas adotadas na metodologia Tradicional como: 
 * O que é?
 * Como funciona?
