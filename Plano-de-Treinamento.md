@@ -4,13 +4,15 @@ Este documento objetiva explicitar todas as datas e especificações referentes 
 # 2. Dojos
 ## 2.1 Git
 ### 2.1.1 Parte I
-Data: 10/03
+**Data:** 10/03
 
-Dojo Teacher(s): Danilo, Lucas R., Thiago e Vitor
+**Dojo Teacher(s):** Danilo, Lucas R., Thiago e Vitor
 
-Objetivo: Introduzir os conceitos básicos e necessários sobre a ferramenta de versionamento Git para os alunos de MDS e iniciar o exercício base para ser terminado na segunda parte do Dojo.
+**Objetivo(s):** Introduzir os conceitos básicos e necessários sobre a ferramenta de versionamento Git para os alunos de MDS e iniciar o exercício base para ser terminado na segunda parte do Dojo.
 
 ### 2.1.2 Parte II
-Data: 10/03
-Dojo Teacher(s): Danilo, Lucas A., Thiago e Vitor
-Objetivo: Finalizar o exercício proposto na Parte I e sanar quaisquer dúvidas existentes sobre o versionamento e suas políticas selecionadas para o projeto.
+**Data:** 10/03
+
+**Dojo Teacher(s):** Danilo, Lucas A., Thiago e Vitor
+
+**Objetivo(s):** Finalizar o exercício proposto na Parte I e sanar quaisquer dúvidas existentes sobre o versionamento e suas políticas selecionadas para o projeto.
