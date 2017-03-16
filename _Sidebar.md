@@ -1,7 +1,7 @@
 # _Release_ 1
 
 * [Folha de Estilo]()
-* [Atas de Reunião]()
+* [Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Atas-de-Reuniões)
 * [Rastreabilidade de Requisitos]()
 * [Post Mortem]()
 
