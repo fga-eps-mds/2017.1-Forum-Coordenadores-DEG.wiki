@@ -1,6 +1,9 @@
-Bem vindos à Wiki do projeto do Fórum de Coordenadores do DEG - UnB.
+# Fórum de Coordenadores DEG - UnB
+![](http://i.imgur.com/LyjPjH4.png)
 
-## Equipe
+O Fórum Permanente de Planejamento e Estratégias na Graduação é um projeto que visa a automatização da comunicação entre Professores, Coordenadores e Mediadores do Decanato de Ensino de Graduação (DEG), da Universidade de Brasília (UnB).
+
+## Equipe de Gerenciamento
 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
@@ -9,6 +12,8 @@ Bem vindos à Wiki do projeto do Fórum de Coordenadores do DEG - UnB.
 | Lucas Rufino       | GPP        | lucasrufinotravassos@gmail.com | [@lucaslrt](https://github.com/lucaslrt) |
 | Thiago Moreira        | GPP        | thiago.cmoreira@yahoo.com.br | [@thiagocmoreira](http://github.com/thiagocmoreira)  |
 | Vitor Bertulucci        | GPP        | vitorbertulucci@gmail.com | [@vitorbertulucci](https://github.com/vitorbertulucci)  |
+
+## Equipe de Desenvolvimento
 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
