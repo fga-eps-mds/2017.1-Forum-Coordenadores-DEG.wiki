@@ -4,11 +4,11 @@
 | :---: | :---: | --- | :---: |
 | 16/03/2017 | 1.0 | Elaboração Inicial | Thiago Moreira |
 
-# <b>1. Introdução</b>
+# 1. Introdução
 
 <p align="justify">Este artefato tem o objetivo de padronizar e especificar os fluxos de comunicação da equipe dentro do projeto, tornando o processo do mesmo mais efetivo e eficiente. Sendo um elemento primordial em qualquer planejamento, a comunicação proporciona à equipe de gerenciamento a descrição de como a comunicação do time será monitorada, controlada e estruturada durante o projeto.</p>
 
-# <b>2. Gerenciamento da Comunicação</b>
+# 2. Gerenciamento da Comunicação
 
 ## 2.1 Ferramentas de Comunicação
 
