@@ -1,1 +1,1 @@
-Fórum Coordenadores DEG - Mobile Cross Platform - 2017
+Fórum de Coordenadores DEG - Mobile Cross Platform - 2017
