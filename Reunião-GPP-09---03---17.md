@@ -31,6 +31,9 @@ Vitor Borges   |    :white_check_mark:
 * A reunião ocorreu sem muitos imprevistos. Foi feito um documento contendo o material que será utilizado no dojo de sexta (10/03).
 * Slide feito posteriormente pelo membro Thiago Moreira.
 
-### 7. Pendências
+## 7. Relatos da Reunião
+* A reunião ocorreu sem muitos imprevistos. Foi feito um documento contendo o material que será utilizado no dojo de sexta (10/03).
+
+### 8. Pendências
 * Fazer uma apresentação em power point resumida. Os membros Danilo e Lucas Andrade se comprometeram a fazer para sexta.
 * Passar o documento criado para a Wiki do projeto.
