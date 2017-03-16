@@ -6,6 +6,7 @@
 * [Plano de Gerenciamento de Cronograma]()
   * [Cronograma]()
   * [Plano de Treinamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Treinamento)
+* [Plano de Gerenciamento das Comunicações]()
 
 **Desenvolvimento do _Software_**
 
