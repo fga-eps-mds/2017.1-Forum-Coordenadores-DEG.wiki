@@ -4,6 +4,16 @@
 | :---: | :---: | --- | :---: |
 | 16/03/2017 | 1.0 | Elaboração Inicial | Thiago Moreira |
 
+------
+
+[1. Introdução](#1-introdução)  
+[2. Gerenciamento da Comunicação](#2-gerenciamento-da-comunicação)<br/>
+[2.1. Ferramentas de Comunicação](#21-ferramentas-de-comunicação)<br/>
+[2.2. Comunicação Interna](#22-comunicação-interna)<br/>
+[2.3. Comunicação Externa](#23-comunicação-externa)
+
+-------
+
 # 1. Introdução
 
 <p align="justify">Este artefato tem o objetivo de padronizar e especificar os fluxos de comunicação da equipe dentro do projeto, tornando o processo do mesmo mais efetivo e eficiente. Sendo um elemento primordial em qualquer planejamento, a comunicação proporciona à equipe de gerenciamento a descrição de como a comunicação do time será monitorada, controlada e estruturada durante o projeto.</p>
@@ -34,4 +44,3 @@
 ## 2.3 Comunicação Externa
 
 <p align="justify">Como trata-se de um projeto com cliente externo, a comunicação entre a equipe e o cliente é feita via Whatsapp em um grupo coletivo. Por desejo do cliente e para um bom feedback relacionado ao projeto, haverá reuniões presenciais, sejam elas no campus FGA ou no Darcy Ribeiro. Outra forma de comunicação externa é a Wiki do repositório do projeto, contendo toda a documentação existente, podendo ser acompanhada por qualquer stakeholder.</p>
-
