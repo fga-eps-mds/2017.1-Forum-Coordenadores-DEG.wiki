@@ -1,4 +1,4 @@
-### Histórico de Revisões
+## Histórico de Revisões
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
@@ -8,24 +8,91 @@
 
 [1. Introdução](#1-introdução)  
 [2. Descrição do projeto](#2-descrição-do-projeto) 
+[3. Propósito e justificativa do Projeto](#3-propósito-e-justificativa-do-projeto)
 
 ------------------------------------
 
-### 1. Introdução
+# 1. Introdução
 O propósito deste artefato é formalizar a existência e criação do projeto (???). As informações presentes irão mostrar a descrição do projeto e proporcionar ao gerente a autoridade primordial para aplicar os corretos recursos organizacionais às atividades do mesmo, em uma visão de alto nível, relatando informações gerais acerca do projeto, tais como gerenciamento, partes interessadas, riscos e recursos. (PMBOK 5ª Edição, Cap. 4.1, pag. 66)
 
 
-### 2. Descrição do Projeto
+# 2. Descrição do Projeto
 O Decanato de Ensino de Graduação (DEG) tem como missão supervisionar e coordenar o ensino de graduação da Universidade de Brasília (UnB). É responsável também pelo desenvolvimento de políticas estudantis de matrícula em disciplina, de avaliação de professor e de estágio que incentivem, garantam a qualidade do ensino e insiram os alunos no mercado de trabalho, criando condições que favoreçam a excelência do Ensino de Graduação na UnB e a formação de cidadãos socialmente responsáveis. 
 
-### 3. Propósito e justificativa do Projeto
+# 3. Propósito e justificativa do Projeto
 
-### 4. Requisitos de alto nível
-O sistema será desenvolvido em plataforma mobile, sendo disponível para dispositivos Android e IOS. 
 
-### 5. Restrições do Projeto
-### 6. Riscos do Projeto
-O principais riscos do projeto são a capacitação técnica dos membros da equipe e a falta de recursos para o desenvolvimento do projeto.
+# 4. Requisitos de alto nível
+* O sistema será desenvolvido em plataforma mobile, sendo disponível para dispositivos Android e IOS;
+* O sistema deve realizar o controle geral das reuniões do DEG.
+
+# 5. Restrições do Projeto
+As restições do presente projeto são:
+* Aplicação restrita à plataformas mobile;
+* Aplicação restrita aos sistemas Android e IOS;
+* Projeto restrito ao escopo da disciplina de GPP/MDS;
+* Projeto restrito aos recursos de alunos e ferramentas da disciplina de GPP/MDS.
+
+# 6. Riscos do Projeto
+O principais riscos do projeto são a capacitação técnica dos membros da equipe em relação às tecnologias utilizadas e a falta de recursos para o desenvolvimento do projeto.
 A distância em que o projeto será implantado e nossos respectivos clientes se encontram, juntamente com a disponibilidade dos mesmos para reuniões e afins é um fator de suma importância e um risco eminente ao projeto.
 
-### 7. Custo do Projeto
+# 7. Custo do Projeto
+## 7.1 Recursos Humanos
+O projeto se estenderá por 17 semanas, sendo 8 semanas para a primeira release, executada utilizando o Processo Unificado e 9 semanas para a segunda release, utilizando métodos ágeis.  
+Tendo como referência o [Relatório de Gestão da UnB (2015)](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf), o custo anual de um aluno do curso de Engenharia de Software é de R$ 11020,00. Assim, levando em consideração o tempo do projeto e a estimativa média de créditos anuais cursados pelos alunos, 48, e que cada crédito corresponde a 15 horas de aula por semestre tem-se: 
+
+* FÓRMULA: * CUSTO_TOTAL / (MÉDIA_DE_CRÉDITOS_ANUAIS * CRÉDITO_HORA)
+
+* APLICAÇÃO: * 11020.00 / (48.0 * 15.00) ≃ * R$ 15,30 * por hora.
+
+Com base na fórmula aplicada, tem-se que o aluno custa em média R$ 15,30 por hora. Dentro do escopo da disciplina e do projeto a ser desenvolvido que conta com 12 integrantes da Engenharia de Software. As horas semanais de trabalho por integrante da equipe de desenvolvedores se estima em 14 horas, na primeira parte e 10 horas na segunda parte do projeto. Já para a equipe de gerência se estima 12 horas de trabalho para a primeira parte e 10 horas para a segunda. E em ambos os momentos do projeto e considerando as 17 semanas da fase inicial tem-se:
+
+### 7.1.1 1ª Release
+* Custo por aluno (Equipe Desenvolvedor): 1 * 14 * 8 * 15,30 = R$ 1.713,60
+* Custo por aluno (Equipe Gerência): 1 * 12 * 9 * 15,30 = R$ 1652,40
+* Custo da Equipe (1ª Release): (7 * Custo_Desenvolvedor) + (5 * Custo_Gerência) = R$ 20.257,2
+
+### 7.1.2 2ª Release
+* Custo por aluno (2ª Release): 1 * 10 * 9 * 15,30 = R$ 1.377,00
+* Custo da Equipe (2ª Release): 12 * Custo_por_aluno = R$ 16.524,00
+
+### 7.1.3 Custo total
+* 1ª Release + 2ª Release = R$ 36.781,20
+
+## 7.2 Equipamentos e Serviços
+Notebooks dos integrantes da equipe:
+
+| Integrante | Valor (R$) |
+|:----------:|:-----:|
+| Arthur | 1.200,00 |
+| Breno | 5.200,00 |
+| Clarisse | 2.300,00 |
+| Danilo | 9.799,00 |
+| Felipe | 2.500,00 |
+| Lucas A. | 2.400,00 |
+| Lucas R. | 2.289,50 |
+| Mariana | 2.000,00 |
+| Romemo | 4.269,00 |
+| Thiago | 4.399,00 |
+| Vitor B. | 2.250,00 |
+| Vitor F. | 3.100,00 |
+
+Custo Médio: R$ 3.308,89
+
+Custo total de equipamentos: R$ 39.706,50
+
+Tabela de serviço: 
+
+| Serviços | Preço Médio Unitário Semanal (R$) | Quantidade | Tempo (semanas) |  Total (R$) |
+|:--------:|:---------------------------------:|:----------:|:---------------:|:-----------:|
+| Plano de Internet | 12,32 | 1 plano (35MB) | 17 | 209,60 |
+| Coach | 30,60 | 1 pessoa | 17 | 520,20 |
+| Aluguel de Sala Comercial (Gama) | 300,00 | 1 | 17 | 5.100 |
+| Energia | 65,85 | 1 | 17 | 1.119,45 |
+| Água | 89,82 | 1 | 17 | 1.526,94 |
+
+## 7.3 Custo Total
+Tento em vista as variáveis que fazem parte do cálculo dos custos do projeto tem-se que:
+* Custo total do projeto = Equipamentos + Serviços + Recursos Humanos
+  * Custo = 39.706,50 + 8.476,19 + 36.781,20 = R$ 84.963,89
