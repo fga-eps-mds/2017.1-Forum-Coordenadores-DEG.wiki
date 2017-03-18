@@ -35,6 +35,21 @@
 
 # 5. Desenvolvimento dos Planos
 
+* [Plano de Gerenciamento de Configuração]()
+* [Plano de Gerenciamento das Comunicações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-das-Comunica%C3%A7%C3%B5es)
+* [Plano de Gerenciamento de Cronograma]()
+* [Plano de Gerenciamento de Escopo]()
+* [Plano de Gerenciamento de Riscos]()
+* [Plano de Gerenciamento de Custos]()
+* [Plano de Gerenciamento de Aquisições]()
+* [Plano de Gerenciamento de Qualidade]()
+* [Plano de Gerenciamento de Integração]()
+* [Plano de Gerenciamento das Partes Interessadas]()
+* [Plano de Gerenciamento de Recursos Humanos]()
+* [Plano de Treinamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Treinamento)
+* [Plano das Iterações]()
+* [Relatórios de Desempenho das Iterações]()
+
 # 6. Referências
 
-* 1. SOMMERVILLE, I.Software Engineering. [S.l.]: Pearson Education, 2007.
+* SOMMERVILLE, I.Software Engineering. [S.l.]: Pearson Education, 2007.
