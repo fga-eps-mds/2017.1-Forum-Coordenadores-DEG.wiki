@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 12/03/2016 | 1.0 | Introdução, Descrição do Projeto, Custos, Stakeholders | Danilo, Thiago, Vitor, Lucas A., Lucas R. |
+| 18/03/2016 | 1.1 | Edição dos tópicos 4, 5, 6 e 7 | Vitor |
 
 -----
 
@@ -42,9 +43,9 @@ A distância em que o projeto será implantado e nossos respectivos clientes se 
 O projeto se estenderá por 17 semanas, sendo 8 semanas para a primeira release, executada utilizando o Processo Unificado e 9 semanas para a segunda release, utilizando métodos ágeis.  
 Tendo como referência o [Relatório de Gestão da UnB (2015)](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf), o custo anual de um aluno do curso de Engenharia de Software é de R$ 11020,00. Assim, levando em consideração o tempo do projeto e a estimativa média de créditos anuais cursados pelos alunos, 48, e que cada crédito corresponde a 15 horas de aula por semestre tem-se: 
 
-* FÓRMULA: * CUSTO_TOTAL / (MÉDIA_DE_CRÉDITOS_ANUAIS * CRÉDITO_HORA)
+**FÓRMULA:** CUSTO_TOTAL / (MÉDIA_DE_CRÉDITOS_ANUAIS * CRÉDITO_HORA)
 
-* APLICAÇÃO: * 11020.00 / (48.0 * 15.00) ≃ * R$ 15,30 * por hora.
+**APLICAÇÃO:** 11020.00 / (48.0 * 15.00) ≃ **R$ 15,30** por hora.
 
 Com base na fórmula aplicada, tem-se que o aluno custa em média R$ 15,30 por hora. Dentro do escopo da disciplina e do projeto a ser desenvolvido que conta com 12 integrantes da Engenharia de Software. As horas semanais de trabalho por integrante da equipe de desenvolvedores se estima em 14 horas, na primeira parte e 10 horas na segunda parte do projeto. Já para a equipe de gerência se estima 12 horas de trabalho para a primeira parte e 10 horas para a segunda. E em ambos os momentos do projeto e considerando as 17 semanas da fase inicial tem-se:
 
