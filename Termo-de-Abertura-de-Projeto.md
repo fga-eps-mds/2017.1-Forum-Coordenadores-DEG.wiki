@@ -4,12 +4,22 @@
 |:----:|:------:|:---------:|:-----:|
 | 12/03/2016 | 1.0 | Introdução, Descrição do Projeto, Custos, Stakeholders | Danilo, Thiago, Vitor, Lucas A., Lucas R. |
 | 18/03/2016 | 1.1 | Edição dos tópicos 4, 5, 6 e 7 | Vitor |
+| 19/03/2016 | 1.2 | Criação do tópico 3 | Vitor |
 
 -----
 
 [1. Introdução](#1-introdução)  
-[2. Descrição do projeto](#2-descrição-do-projeto) 
-[3. Propósito e justificativa do Projeto](#3-propósito-e-justificativa-do-projeto)
+[2. Descrição do projeto](#2-descrição-do-projeto)  
+[3. Propósito e justificativa do Projeto](#3-propósito-e-justificativa-do-projeto)  
+[4. Requisitos de alto nível](#4-requisitos-de-alto-nivel)  
+[5. Restrições do Projeto](#5-restrições-de-projeto)  
+[6. Riscos do Projeto](#6-riscos-do-projeto)  
+[7. Custo do Projeto](#7-custo-do-projeto)  
+* [7.1 Recursos Humanos](#71-recursos-humanos)
+  * [7.1.1 1ª Release](#711-1%C2%AA-release)
+  * [7.1.2 2ª Release](#712-2%C2%AA-release)
+* [7.2 Equipamentos e Serviços](#72-equipamentos-e-serviços)
+* [7.3 Custo Total](#73-custo-total)
 
 ------------------------------------
 
@@ -21,7 +31,13 @@ O propósito deste artefato é formalizar a existência e criação do projeto (
 O Decanato de Ensino de Graduação (DEG) tem como missão supervisionar e coordenar o ensino de graduação da Universidade de Brasília (UnB). É responsável também pelo desenvolvimento de políticas estudantis de matrícula em disciplina, de avaliação de professor e de estágio que incentivem, garantam a qualidade do ensino e insiram os alunos no mercado de trabalho, criando condições que favoreçam a excelência do Ensino de Graduação na UnB e a formação de cidadãos socialmente responsáveis. 
 
 # 3. Propósito e justificativa do Projeto
-
+ Uma vez por mês, os coordenadores de todos os cursos da UnB se encontram para discutir a respeito de temas da gestão de cursos e propostas educacionais. A gerência macro de todos os coordenadores se dá pelo Decanato, que é composto pela reitora e por 8 decanos, onde cada decano tem uma funcionalidade específica e possui seu próprio decanato, e os decanos não se envolvem na parte técnica das reuniões, eles apenas levantam questões da parte conceitual e todas as pessoas que vão participar do evento e afins.
+ 
+ O problema enfrentado hoje para a realização das reuniões é a falta de uma unificação na comunicação dos coordenadores, pois os mesmos se comunicam por diversas maneiras e há uma dificuldade em promover um diálogo mais eficiente. A equipe de coordenação técnica dos decanatos é responsável por listar os coordenadores de cada curso e estabelecer as reuniões mensais. Eles possuem uma lista com o nome, matrícula e e-mail de cada coordenador. As reuniões são abertas para todos os coordenadores.
+ 
+ Em cada reunião, é entregue aos coordenadores um formulário, onde há campos para fala e afins em que eles poderão se expressar durante a reunião. Esse formulário segue uma metodologia desenvolvida pela empresa IDO, porém ela ainda não está completamente inserida no contexto da UnB.
+ 
+ A partir da problemática mostrada, viu-se a oportunidade de construir um software para unificar e automatizar o processo e organização das reuniões que ocorrem no Decanato. Com isso, em conversa com o cliente, viu-se também que seria interessante realizar toda essa organização por meio de uma aplicação mobile, e tanto a organização e definição das reuniões quanto a votação sobre temas, preenchimento de formulários e as demais atividades que ocorrem nas reuniões.
 
 # 4. Requisitos de alto nível
 * O sistema será desenvolvido em plataforma mobile, sendo disponível para dispositivos Android e IOS;
