@@ -53,3 +53,6 @@ Ao final de cada iteração/sprint, a equipe de gerênciamento ficará responsá
 * As mensagens dos commits devem ser relevantes e explicitar, da maneira mais clara possível e em poucas palavras, as alterações feitas e/ou o de mais relevante dentro do que foi implementado;
 * Se for viável, a equipe de gerência implantará a política de "squashed commits" para as solicitações de "Merge Requests".
 
+# 4. Referências
+[Continuous Integration - Martin Fowler](https://www.martinfowler.com/articles/continuousIntegration.html)  
+[Git](https://git-scm.com/)

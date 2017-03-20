@@ -10,7 +10,7 @@
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Termo-de-Abertura-de-Projeto)
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-do-Projeto)
   * [EAP](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Estrutura-Analitica-de-Projeto)
-* [Plano de Gerenciamento de Configuração]()
+* [Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 * [Plano de Gerenciamento das Comunicações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-das-Comunica%C3%A7%C3%B5es)
 * [Plano de Gerenciamento de Cronograma]()
   * [Cronograma]()
