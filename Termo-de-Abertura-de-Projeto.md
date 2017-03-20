@@ -9,20 +9,20 @@
 
 -----
 
-[1. Introdução](#1-introdução)
-[2. Descrição do projeto](#2-descrição-do-projeto)
-[3. Propósito e justificativa do Projeto](#3-propósito-e-justificativa-do-projeto)
-[4. Requisitos de alto nível](#4-requisitos-de-alto-nivel)
-[5. Restrições do Projeto](#5-restrições-de-projeto)
-[6. Riscos do Projeto](#6-riscos-do-projeto)
-[7. Resumo do cronograma de marcos] (#7-resumo-do-cronograma-de-marcos)
-[8. Custo do Projeto](#8-custo-do-projeto)
+[1. Introdução](#1-introdução)  
+[2. Descrição do projeto](#2-descrição-do-projeto)  
+[3. Propósito e justificativa do Projeto](#3-propósito-e-justificativa-do-projeto)  
+[4. Requisitos de alto nível](#4-requisitos-de-alto-nivel)  
+[5. Restrições do Projeto](#5-restrições-de-projeto)  
+[6. Riscos do Projeto](#6-riscos-do-projeto)  
+[7. Resumo do cronograma de marcos](#7-resumo-do-cronograma-de-marcos)  
+[8. Custo do Projeto](#8-custo-do-projeto)  
 * [8.1 Recursos Humanos](#81-recursos-humanos)
   * [8.1.1 1ª Release](#811-1%C2%AA-release)
   * [8.1.2 2ª Release](#812-2%C2%AA-release)
-* [8.2 Equipamentos e Serviços](#82-equipamentos-e-serviços)
-* [8.3 Custo Total](#83-custo-total)
-[9. Lista das Partes Interessadas] (#9-lista-das-partes-interessadas)
+* [8.2 Equipamentos e Serviços](#82-equipamentos-e-serviços)  
+* [8.3 Custo Total](#83-custo-total)    
+[9. Lista das Partes Interessadas](#9-lista-das-partes-interessadas)  
 ------------------------------------
 
 # 1. Introdução
@@ -120,14 +120,15 @@ Tento em vista as variáveis que fazem parte do cálculo dos custos do projeto t
   * Custo = 39.706,50 + 8.476,19 + 36.781,20 = R$ 84.963,89
 
 # 9. Lista das Partes Interessadas
-* ** Decanato de Ensino e Graduação (DEG) **
+* **Decanato de Ensino e Graduação (DEG)**
 "Supervisiona e coordena o ensino de graduação da UnB. É responsável também por desenvolver políticas estudantis - de matrícula em disciplina, de avaliação de professor e de estágio - que incentivem, garantam a qualidade do ensino e insiram os alunos no mercado de Trabalho." [Missão do DEG] (http://unb2.unb.br/administracao/decanatos/deg/missao.htm) 
+
 | Nome | Cargo|
 |:----:|:----:|
 | Cláudia da Conceição Garcia | Decana de Ensino e Graduação |
 | Célia | Coordenadora Técnica |
 
-* ** Coordenadores de Curso **
+* **Coordenadores de Curso**
 Participantes das reuniões e atividades do DEG. Interagem com a Coordenação do DEG participando das reuniões, sugerindo novos temas para próximas reuniões e discutindo as pautas presentes.
 
 * **Equipe de Gerência de Projetos e Portifólios de _Software_**
