@@ -14,14 +14,14 @@ Os slides utilizados para ministrar o dojo de Git podem ser contrados neste [lin
 ### 2.1.2 Parte II
 **Data:** 13/03
 
-**Dojo Teacher(s):** Danilo, Lucas A., Thiago e Vitor
+**Dojo Teacher(s):** Danilo, Lucas R., Thiago e Vitor
 
 **Objetivo(s):** Finalizar o exercício proposto na Parte I e sanar quaisquer dúvidas existentes sobre o versionamento e suas políticas selecionadas para o projeto.
 
 ## 2.2 RUP
 **Data:** 16/03
 
-**Dojo Teacher(s):** Lucas A., Lucas R. e Thiago
+**Dojo Teacher(s):** Lucas Rufino
 
 **Objetivo(s):** Introduzir os principais conceitos e práticas adotadas na metodologia Tradicional como: 
 * O que é?
@@ -29,7 +29,23 @@ Os slides utilizados para ministrar o dojo de Git podem ser contrados neste [lin
 * Quais artefatos necessários?
 * Overview de arquitetura
 
-## 2.3 UML
+## 2.3 Prototipagem
+**Data:** 20/03
+
+**Dojo Teacher(s):** Thiago e Danilo
+
+Os slides utilizados para ministrar o dojo de Prototipagem podem ser contrados neste [link](https://docs.google.com/presentation/d/1RB_0gRL7WTkP3S5N4M2Vzut4wLicaolrq-ixJY8A4bg/edit?usp=sharing).
+
+**Objetivo(s):** Overview sobre as principais características da prototipagem de Alto e Baixo Níveis, além de lecionar o uso da ferramenta Adobe Xperience Design para protótipos de Alta Fidelidade.
+* Características
+* Tipos
+* Vantagens
+* Desvantagens
+* Ferramentas
+* Exemplos
+
+
+## 2.4 UML
 **Data:** 20/03
 
 **Dojo Teacher(s):** Danilo, Lucas R., Thiago e Vitor
@@ -38,7 +54,7 @@ Os slides utilizados para ministrar o dojo de Git podem ser contrados neste [lin
 * Diagrama de Classe
 * Diagrama de Casos de Uso
 
-## 2.4 Treino de Linguagem
+## 2.5 Treino de Linguagem
 **Data:** 24/03
 
 **Dojo Teacher(s):** Danilo, Lucas A., Lucas R., Thiago e Vitor
@@ -60,4 +76,3 @@ Os slides utilizados para ministrar o dojo de Git podem ser contrados neste [lin
 **Dojo Teacher(s):** Danilo, Lucas A., Lucas R., Thiago e Vitor
 
 **Objetivo(s):** Explicação sobre o modelo de desenvolvimento a ser seguido para a parte de desenvolvimento, introduzindo padrões adotados no XP (Pareamento) e explicação sobre o funcionamento e características das Sprints.
-
