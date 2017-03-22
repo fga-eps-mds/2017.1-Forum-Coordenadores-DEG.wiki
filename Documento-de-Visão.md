@@ -17,12 +17,12 @@
 
 -------
 
-### 1. Introdução
+## 1. Introdução
 
-#### 1.1 Propósito  
+### 1.1 Propósito  
 Este documento tem por objetivo estabelecer um posicionamento geral sobre o aplicativo Fórum de Coordenadores DEG - UnB, definindo suas principais funcionalidades e requisitos.
 
-#### 1.2 Escopo 
+### 1.2 Escopo 
 <p align="justify"> 
 O Decanato de Ensino de Graduação é a entidade responsável por supervisionar e coordenar o ensino de graduação na Universidade de Brasília. Suas atribuições envolvem o desenvolvimento de políticas estudantis e a criação de condições que garantam a excelência do ensino na Universidade.
 <p align="justify">
@@ -31,23 +31,23 @@ Dentro desse contexto, estabelece-se a criação do Fórum Permanente de Planeja
 A aplicação proposta permite auxiliar a integração e comunicação entre os participantes do Fórum, servindo de meio centralizado para a coordenação técnica do Decanato transmitir e receber informações sobre a organização das reuniões mensais.
 </p>
 
-#### 1.3 Definições, acrônimos e abreviações  
+### 1.3 Definições, acrônimos e abreviações  
 * DEG - Decanato de Ensino de Graduação
 * UnB - Universidade de Brasília
 
-#### 1.4 Visão Geral
+### 1.4 Visão Geral
 <p align="justify">
 O documento será organizado de forma a detalhar as características do <i>software</i> proposto, descrevendo as motivações para sua construção e suas partes envolvidas. Além disso, especifica os recursos a serem utilizados e lista possíveis dificuldades para a implementação do projeto.  
 </p>
 
-### 2. Posicionamento
+## 2. Posicionamento
 
-#### 2.1 Oportunidade de Negócios  
+### 2.1 Oportunidade de Negócios  
 <p align="justify">
 O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o problema da representatividade dos coordenadores no Fórum da UnB. Neste momento, surgiu a oportunidade da criação um aplicativo, que tem como o objetivo facilitar a comunicação, aumentando a representatividade no Fórum, proporcionando tomadas de decisões mais rápidas e democráticas.
 </p>
  
-#### 2.2 Descrição do Problema  
+### 2.2 Descrição do Problema  
 
 <table style="width: 100%">
   <tr>
@@ -68,7 +68,7 @@ O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o pro
   </tr>
 </table>
 
-#### 2.3 Instrução de Posição do Produto
+### 2.3 Instrução de Posição do Produto
 
 <table style="width: 100%">
   <tr>
@@ -101,9 +101,9 @@ O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o pro
   </tr>
 </table>
 
-### 3. Descrições das Partes Envolvidas e dos Usuários
+## 3. Descrições das Partes Envolvidas e dos Usuários
 
-#### 3.1 Resumo dos Envolvidos
+### 3.1 Resumo dos Envolvidos
 
 <table style="width: 100%">
   <tr>
@@ -128,7 +128,7 @@ O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o pro
   </tr>
 </table>
 
-#### 3.2 Resumo do Usuário
+### 3.2 Resumo do Usuário
 
 <table style="width: 100%">
   <tr>
@@ -148,13 +148,13 @@ O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o pro
   </tr>
 </table>
 
-#### 3.3 Ambiente do Usuário
+### 3.3 Ambiente do Usuário
 O _software_ será utilizado através de dispositivos móveis que possuam o sistema operacional _Android/IOS_.
 * A versão do _Android_ deverá ser igual ou superior a 4.4 (Kit Kat).
 * A versão do _iOS_ deverá ser igual ou superior a 9.
 
-#### 3.4 Perfis das Partes Interessadas
-##### 3.4.1 Equipe de Gestão de Projeto
+### 3.4 Perfis das Partes Interessadas
+#### 3.4.1 Equipe de Gestão de Projeto
 <table style="width: 100%">
   <tr>
     <td><b>Representantes</b></td>
@@ -190,7 +190,7 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
   </tr>
 </table>
 
-##### 3.4.2 Equipe de Desenvolvimento
+#### 3.4.2 Equipe de Desenvolvimento
 <table style="width: 100%">
   <tr>
     <td><b>Representantes</b></td>
@@ -230,7 +230,7 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
   </tr>
 </table>
 
-##### 3.4.3 Clientes - DEG
+#### 3.4.3 Clientes - DEG
 <table style="width: 100%">
   <tr>
     <td><b>Representantes</b></td>
@@ -264,8 +264,8 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
   </tr>
 </table>
 
-#### 3.5 Perfis do Usuário 
-##### 3.5.1 Coordenadores
+### 3.5 Perfis do Usuário 
+#### 3.5.1 Coordenadores
 
 <table style="width: 100%">
   <tr>
@@ -298,7 +298,7 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
   </tr>
 </table>
 
-##### 3.5.2 Membros do DEG
+#### 3.5.2 Membros do DEG
 <table style="width: 100%">
   <tr>
     <td><b>Representante</b></td>
@@ -330,7 +330,7 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
   </tr>
 </table>
 
-#### 3.6 Principais Necessidades da Parte Interessada ou Usuário
+### 3.6 Principais Necessidades da Parte Interessada ou Usuário
 
 <table style="width: 100%">  
   <tr>
@@ -349,18 +349,18 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
   </tr>
 </table>
 
-#### 3.7 Alternativas e Concorrência
-##### 3.7.1 Métodos de comunicação tradicionais
+### 3.7 Alternativas e Concorrência
+#### 3.7.1 Métodos de comunicação tradicionais
 Atualmente, o DEG realiza a comunicação com coordenadores participantes dos Fóruns através de serviços de email.
 
-### 4. Visão Geral do Produto
+## 4. Visão Geral do Produto
 
-#### 4.1 Perspectiva do Produto
+### 4.1 Perspectiva do Produto
 <p align="justify">
 O sistema fornecerá um mecanismo formal de comunicação entre o DEG e os coordenadores de curso, permitindo que os organizadores do Fórum Permanente consultem a opinião dos participantes quanto às temáticas a serem discutidos nas reuniões, recebendo essas informações de forma organizada e notificando todos os envolvidos sobre novas reuniões marcadas. 
 </p>
 
-#### 4.2 Resumo das Capacidades
+### 4.2 Resumo das Capacidades
 
 <table style="width: 100%">
   <tr>
@@ -381,11 +381,11 @@ O sistema fornecerá um mecanismo formal de comunicação entre o DEG e os coord
   </tr>
 </table>
 
-#### 4.3 Custo e Precificação
+### 4.3 Custo e Precificação
 O custo da aplicação será o lançamento nas stores _(Google Play e Apple Store)_.
 
 
-### 5. Recursos do Projeto
+## 5. Recursos do Projeto
 * Usuários organizadores do fórum poderão cadastrar e gerenciar novos usuários na base de dados.
 * O aplicativo permitirá que os usuários organizadores do fórum agendem uma nova reunião.
 * Formulários poderão ser disponibilizados pelos organizadores do fórum.
@@ -393,31 +393,31 @@ O custo da aplicação será o lançamento nas stores _(Google Play e Apple Stor
 * Os usuários com presença confirmada receberão notificações na véspera da reunião.
 * Entre reuniões, formulários disponibilizados para usuários farão a coleta de sugestões e opiniões sobre um determinado tópico discutido durante a reunião
 
-### 6. Restrições
+## 6. Restrições
 
-#### 6.1 Restrições de Uso
+### 6.1 Restrições de Uso
 * É necessário possuir um smartphone com sistema operacional _Android_ ou _iOS_.
 * É necessário ter acesso à internet.
 
-#### 6.2 Restrições de Design
+### 6.2 Restrições de Design
 O sistema será desenvolvido na linguagem C#, através do Xamarin, ambiente de desenvolvimento integrado para aplicações em múltiplas plataformas.
 
-### 7. Outros Requisitos
+## 7. Outros Requisitos
 
-#### 7.1 Requisitos do Sistema
+### 7.1 Requisitos do Sistema
 <p align="justify">
 O <i>software</i> deve ser executado por qualquer dispositivo móvel que possua os sistemas operacionais <i>Android<i> ou <i>iOS</i>.
 
-#### 7.2 Requisitos de Desempenho
+### 7.2 Requisitos de Desempenho
 <p align="justify">
 A aplicação deverá possuir um <i>design</i> intuitivo e confortável que possa ser facilmente utilizado por qualquer tipo de usuário. 
 A aplicação deverá apresentar um <i>layout</i> uniforme através de ambas plataformas, preservando a identidade visual da Universidade de Brasília.
 
-#### 7.3 Requisitos de Desempenho
+### 7.3 Requisitos de Desempenho
 <p align="justify">
 As notificações devem ser enviadas ao usuário instantaneamente após a criação ou modificação de uma reunião. A resposta do sistema a ações do usuário (toques na tela, mudanças de janela, preenchimento de informações) deve ser rápida o bastante para não interromper a fluidez da aplicação e comprometer a experiência do usuário.
 
-#### 7.4 Requisitos de Confiabilidade
+### 7.4 Requisitos de Confiabilidade
 <p align="justify">
 As informações transmitidas através do aplicativo terão garantia de confiabilidade, por serem definidas pela própria coordenação técnica do DEG.
 </p>
