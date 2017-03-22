@@ -7,13 +7,13 @@
 
 ------
 
-[1. Introdução](#1-introdução)  
-[2. Posicionamento](#2-posicionamento)  
-[3. Descrições das Partes Envolvidas e dos Usuários](#3-descrição-envolvidos-e-usuários)  
-[4. Visão Geral do Produto](#4-visão-geral-do-produto)  
-[5. Recursos do Produto](#5-recursos-do-produto)  
+[1. Introdução](#1-introdução)   
+[2. Posicionamento](#2-posicionamento)   
+[3. Descrições das Partes Envolvidas e dos Usuários](#3-descrições-envolvidas-e-usuários)   
+[4. Visão Geral do Produto](#4-visão-geral-do-produto)   
+[5. Recursos do Produto](#5-recursos-do-produto)   
 [6. Restrições](#6-restrições)    
-[7. Outros Requisitos](#9-outros-requisitos)  
+[7. Outros Requisitos](#7-outros-requisitos)   
 
 -------
 
@@ -138,12 +138,12 @@ O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o pro
   </tr>
   <tr>
     <td align='center'>Administração do DEG.</td>
-    <td>Podem agendar reuniões e ver a agenda de compromissos do Decanato.</td>
+    <td align='justify'>Podem agendar reuniões e ver a agenda de compromissos do Decanato.</td>
     <td align='center'>Cliente</td>
   </tr>
   <tr>
     <td align='center'> Participantes fórum do DEG (Coordenadores de Curso da UnB)</td>
-    <td>Vêem a agenda, recebem notificações de novos eventos e confirmam ou não presença no fórum do DEG.</td>
+    <td align='justify'>Vêem a agenda, recebem notificações de novos eventos e confirmam ou não presença no fórum do DEG.</td>
     <td align='center'> Cliente</td>
   </tr>
 </table>
@@ -178,7 +178,7 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
   </tr>
   <tr>
     <td><b>Critérios de Sucesso</b></td>
-    <td>Entregar o projeto dentro do prazo e custo definido, de acordo com os critérios de qualidade estabelecidos, realizando o controle e monitoramento de todo o projeto, garantindo a qualidade e que a execução do projeto seja realizada de acordo com a planejada.</td>
+    <td align='justify'>Entregar o projeto dentro do prazo e custo definido, de acordo com os critérios de qualidade estabelecidos, realizando o controle e monitoramento de todo o projeto, garantindo a qualidade e que a execução do projeto seja realizada de acordo com a planejada.</td>
   </tr>
   <tr>
     <td><b>Envolvimento</b></td>
@@ -334,18 +334,18 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
 
 <table style="width: 100%">  
   <tr>
-    <td><b>Necessidade</b></td>
-    <td><b>Prioridade</b></td>
-    <td><b>Interesses</b></td>
-    <td><b>Solução atual</b></td>
-    <td><b>Solução proposta</b></td>
+    <td align="center"><b>Necessidade</b></td>
+    <td align="center"><b>Prioridade</b></td>
+    <td align="center"><b>Interesses</b></td>
+    <td align="center"><b>Solução atual</b></td>
+    <td align="center"><b>Solução proposta</b></td>
   </tr>
   <tr>
-    <td>Controle da presença dos participantes do fórum</td>
-    <td>Alta</td>
-    <td>Não participação dos coordenadores de curso no fórum</td>
-    <td>Utilização de e-mail, para a confirmação de presença </td>
-    <td>Notificar os coordenadores de curso através do aplicativo, para a confirmação de presença</td>
+    <td align="center">Controle da presença dos participantes do fórum</td>
+    <td align="center">Alta</td>
+    <td align="center">Não participação dos coordenadores de curso no fórum</td>
+    <td align="center">Utilização de e-mail, para a confirmação de presença </td>
+    <td align="center">Notificar os coordenadores de curso através do aplicativo, para a confirmação de presença</td>
   </tr>
 </table>
 
@@ -356,25 +356,28 @@ Atualmente, o DEG realiza a comunicação com coordenadores participantes dos F�
 ### 4. Visão Geral do Produto
 
 #### 4.1 Perspectiva do Produto
+<p align="justify">
 O sistema fornecerá um mecanismo formal de comunicação entre o DEG e os coordenadores de curso, permitindo que os organizadores do Fórum Permanente consultem a opinião dos participantes quanto às temáticas a serem discutidos nas reuniões, recebendo essas informações de forma organizada e notificando todos os envolvidos sobre novas reuniões marcadas. 
+</p>
+
 #### 4.2 Resumo das Capacidades
 
 <table style="width: 100%">
   <tr>
-    <td><b>Benefício para o Cliente</b></td>
-    <td><b>Recursos de Suporte</b></td>
+    <td align="center"><b>Benefício para o Cliente</b></td>
+    <td align="center"><b>Recursos de Suporte</b></td>
   </tr>
   <tr>
-    <td>Padronização do meio de comunicação para agendamento de encontros</td>
-    <td>Sistema exclusivo para agendamentos e comunicação.</td>
+    <td align="center">Padronização do meio de comunicação para agendamento de encontros</td>
+    <td align="center">Sistema exclusivo para agendamentos e comunicação.</td>
   </tr>
   <tr>
-    <td>Fácil visualização e notificações sobre a próxima reunião do fórum</td>
-    <td>Notificações e área exclusiva para calendário expondo as reuniões próximas.</td>
+    <td align="center">Fácil visualização e notificações sobre a próxima reunião do fórum</td>
+    <td align="center">Notificações e área exclusiva para calendário expondo as reuniões próximas.</td>
   </tr>
   <tr>
-    <td>Visualização de pessoas que comparecerão em cada fórum</td>
-    <td>Funcionalidade para confirmação de presença no próximo fórum.</td>
+    <td align="center">Visualização de pessoas que comparecerão em cada fórum</td>
+    <td align="center">Funcionalidade para confirmação de presença no próximo fórum.</td>
   </tr>
 </table>
 
@@ -393,20 +396,25 @@ O custo da aplicação será o lançamento nas stores _(Google Play e Apple Stor
 ### 6. Restrições
 
 #### 6.1 Restrições de Uso
-* É necessário possuir um smartphone com sistema operacional Android ou iOS.
+* É necessário possuir um smartphone com sistema operacional _Android_ ou _iOS_.
 * É necessário ter acesso à internet.
 
 #### 6.2 Restrições de Design
-O sistema será desenvolvido na linguagem C#, através do Xamarin, ambiente de desenvolvimento integrado para aplicações em múltiplas plataformas
+O sistema será desenvolvido na linguagem C#, através do Xamarin, ambiente de desenvolvimento integrado para aplicações em múltiplas plataformas.
 
 ### 7. Outros Requisitos
 
 #### 7.1 Requisitos do Sistema
-O _software_ deve ser executado por qualquer dispositivo móvel que possua os sistemas operacionais _Android_ ou _iOS_.
+<p align="justify">
+O <i>software</i> deve ser executado por qualquer dispositivo móvel que possua os sistemas operacionais <i>Android<i> ou <i>iOS</i>.
 #### 7.2 Requisitos de Desempenho
-A aplicação deverá possuir um _design_ intuitivo e confortável que possa ser facilmente utilizado por qualquer tipo de usuário. 
-A aplicação deverá apresentar um _layout_ uniforme através de ambas plataformas, preservando a identidade visual da Universidade de Brasília.
+<p align="justify">
+A aplicação deverá possuir um <i>design</i> intuitivo e confortável que possa ser facilmente utilizado por qualquer tipo de usuário. 
+A aplicação deverá apresentar um <i>layout</i> uniforme através de ambas plataformas, preservando a identidade visual da Universidade de Brasília.
 #### 7.3 Requisitos de Desempenho
+<p align="justify">
 As notificações devem ser enviadas ao usuário instantaneamente após a criação ou modificação de uma reunião. A resposta do sistema a ações do usuário (toques na tela, mudanças de janela, preenchimento de informações) deve ser rápida o bastante para não interromper a fluidez da aplicação e comprometer a experiência do usuário.
 #### 7.4 Requisitos de Confiabilidade
+<p align="justify">
 As informações transmitidas através do aplicativo terão garantia de confiabilidade, por serem definidas pela própria coordenação técnica do DEG.
+</p>
