@@ -126,7 +126,7 @@ Tento em vista as variáveis que fazem parte do cálculo dos custos do projeto t
 | Nome | Cargo|
 |:----:|:----:|
 | Cláudia da Conceição Garcia | Decana de Ensino e Graduação |
-| Célia | Coordenadora Técnica |
+| Célia Matsunaga| Coordenadora Técnica |
 
 * **Coordenadores de Curso**
 Participantes das reuniões e atividades do DEG. Interagem com a Coordenação do DEG participando das reuniões, sugerindo novos temas para próximas reuniões e discutindo as pautas presentes.
