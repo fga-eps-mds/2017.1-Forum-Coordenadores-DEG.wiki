@@ -3,6 +3,7 @@
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 16/03/2017 | 1.0    | Criação do Documento | Felipe Hargreaves |
+| 21/03/2017 | 2.0    | Documento de Visão   |      Todos        |
 
 ------
 
@@ -22,32 +23,45 @@
 ### 1. Introdução
 
 #### 1.1 Propósito  
+Este documento tem por objetivo estabelecer um posicionamento geral sobre o aplicativo Fórum de Coordenadores DEG - UnB, definindo suas principais funcionalidades e requisitos.
+
 #### 1.2 Escopo  
+O Decanato de Ensino de Graduação é a entidade responsável por supervisionar e coordenar o ensino de graduação na Universidade de Brasília. Suas atribuições envolvem o desenvolvimento de políticas estudantis e a criação de condições que garantam a excelência do ensino na Universidade.
+
+Dentro desse contexto, estabelece-se a criação do Fórum Permanente de Planejamento e Estratégias na Graduação. Realizado mensalmente com a participação de todos os coordenadores de cursos de graduação, o Fórum tem por objetivo criar um meio de discussão constante sobre as necessidades e dificuldades enfrentadas pelos diversos cursos da UnB.
+
+A aplicação proposta permite auxiliar a integração e comunicação entre os participantes do Fórum, servindo de meio centralizado para a coordenação técnica do Decanato transmitir e receber informações sobre a organização das reuniões mensais.
+
 #### 1.3 Definições, acrônimos e abreviações  
-#### 1.4 Referências  
-#### 1.5 Visão Geral  
+* DEG - Decanato de Ensino de Graduação
+* UnB - Universidade de Brasília
+
+#### 1.4 Visão Geral
+O documento será organizado de forma a detalhar as características do _software_ proposto, descrevendo as motivações para sua construção e suas partes envolvidas. Além disso, especifica os recursos a serem utilizados e lista possíveis dificuldades para a implementação do projeto.  
 
 ### 2. Posicionamento
 
-#### 2.1 Oportunidade de Negócios   
+#### 2.1 Oportunidade de Negócios  
+O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o problema da representatividade dos coordenadores no Fórum da UnB. Neste momento, surgiu a oportunidade da criação um aplicativo, que tem como o objetivo facilitar a comunicação, aumentando a representatividade no Fórum, proporcionando tomadas de decisões mais rápidas e democráticas.
+ 
 #### 2.2 Descrição do Problema  
 
 <table style="width: 100%">
   <tr>
     <td><b>O problema de</b></td>
-    <td>(descreva o problema)</td>
+    <td>comunicação entre coordenadores e DEG para assuntos relacionados ao Fórum Permanente de Planejamento e Estratégias na Graduação</td>
   </tr>
   <tr>
     <td><b>Afeta</b></td>
-    <td>(as partes interessadas afetadas pelo problema)</td>
+    <td>os coordenadores de curso da UnB e DEG</td>
   </tr>
   <tr>
     <td><b>O impacto do problema é</b></td>
-    <td>(qual é o impacto do problema)</td>
+    <td>o não comparecimento de coordenadores ao Fórum</td>
   </tr>
   <tr>
     <td><b>Uma solução bem sucedida incluiria</b></td>
-    <td>(lista alguns principais benefícios de uma solução bem sucedida)</td>
+    <td>envio de notificações em tempo real de novos compromissos/reuniões para os membros do Decanato e coordenadores, possibilitando-os confirmar ou não presença no próximo Fórum.</td>
   </tr>
 </table>
 
@@ -56,56 +70,62 @@
 <table style="width: 100%">
   <tr>
     <td><b>Para o</b></td>
-    <td>(cliente alvo)</td>
+    <td>Decanato de Ensino de Graduação - DEG</td>
   </tr>
   <tr>
     <td><b>que</b></td>
-    <td>(instrução da necessidade ou oportunidade)</td>
+    <td>necessita de um meio mais rápido e eficiente para a comunicação interna do DEG e coordenadores</td>
   </tr>
   <tr>
     <td><b>O</b></td>
-    <td>(nome do produto)</td>
+    <td>Fórum de Coordenadores DEG - UnB</td>
   </tr>
   <tr>
     <td><b>é um</b></td>
-    <td>(categoria do produto)</td>
+    <td>aplicativo <i>mobile</i></td>
   </tr>
   <tr>
     <td><b>que</b></td>
-    <td>(instrução do principal benefício, isto é, o motivo convincente para comprar)</td>
+    <td>possibilita a melhor organização interna do Decanato de Ensino e Graduação</td>
   </tr>
   <tr>
     <td><b>De outro modo</b></td>
-    <td>(principal alternativa competitiva)</td>
+    <td align='justify'>Google Agenda</td>
   </tr>
   <tr>
     <td><b>nosso produto</b></td>
-    <td>(instrução da principal diferenciação)</td>
+    <td>agiliza a comunicação entre DEG e coordenadores de curso, facilita a criação de gerência de novas reuniões do Fórum</td>
   </tr>
 </table>
 
 ### 3. Descrições das Partes Envolvidas e dos Usuários
 
-#### 3.1 Demográficos de Mercado
-#### 3.2 Resumo da Parte Interessada  
-[Lista todas as partes interessadas identificadas. Para cada tipo de parte interessada, forneça estas informações:]  
-[No nosso caso, GPP, MDS e cliente(s)]
+#### 3.1 Resumo dos Envolvidos
 
 <table style="width: 100%">
   <tr>
-    <td><b>Nome</b></td>
-    <td><b>Representa</b></td>
-    <td><b>Função</b></td>
+    <td align='center'><b>Nome</b></td>
+    <td align='center'><b>Representa</b></td>
+    <td align='center'><b>Função</b></td>
   </tr>
   <tr>
-    <td>Nome do tipo da parte interessada.</td>
-    <td>Descreve brevemente quais pessoas, equipes ou organizações esse tipo de parte interessada representa.</td>
-    <td>Descreve brevemente a função que esse tipo de parte interessada desempenha no esforço de desenvolvimento.</td>
+    <td align='center'>Equipe de Gestão do Projeto</td>
+    <td align='center'>Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos de <i>Software</i>.</td>
+    <td align='center'>Orienta a equipe de desenvolvimento da aplicação, adotando técnicas de gestão da tecnologia da informação identificando possíveis problemas e apontando caminhos e soluções.</td>
+  </tr>
+<tr>
+    <td align='center'>Equipe de Desenvolvimento</td>
+    <td align='center'>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de <i>Software</i>.</td>
+    <td align='center'>Desenvolver e implementar o software descrito neste documento, com o uso de metodologias de desenvolvimento de <i>software</i>.</td>
+  </tr>
+<tr>
+    <td align='center'>Cliente</td>
+    <td align='center'>Membros do DEG responsáveis pelo fórum.</td>
+    <td  align='center'>Fornecer informações necessárias para a definição dos requisitos.</td>
   </tr>
 </table>
 
-#### 3.3 Resumo do Usuário
-[Lista todos os tipos de usuários identificados. Para cada tipo de usuário, forneça estas informações:]
+#### 3.2 Resumo do Usuário
 
 <table style="width: 100%">
   <tr>
