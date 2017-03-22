@@ -87,18 +87,18 @@ Notebooks dos integrantes da equipe:
 
 | Integrante | Valor (R$) |
 |:----------:|:-----:|
-| Arthur | 1.200,00 |
-| Breno | 5.200,00 |
-| Clarisse | 2.300,00 |
-| Danilo | 9.799,00 |
-| Felipe | 2.500,00 |
+| Arthur Assis| 1.200,00 |
+| Breno Mariz| 5.200,00 |
+| Clarissa Borges | 2.300,00 |
+| Danilo Barros| 9.799,00 |
+| Felipe Hargreaves| 2.500,00 |
 | Lucas A. | 2.400,00 |
-| Lucas R. | 2.289,50 |
-| Mariana | 2.000,00 |
-| Romemo | 4.269,00 |
-| Thiago | 4.399,00 |
-| Vitor B. | 2.250,00 |
-| Vitor F. | 3.100,00 |
+| Lucas Rufino | 2.289,50 |
+| Mariana Pícolo| 2.000,00 |
+| Romeu Carvalho| 4.269,00 |
+| Thiago Moreira| 4.399,00 |
+| Vitor Bertulucci | 2.250,00 |
+| Vitor Falcao | 3.100,00 |
 
 Custo Médio: R$ 3.308,89
 
