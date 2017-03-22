@@ -25,24 +25,30 @@
 #### 1.1 Propósito  
 Este documento tem por objetivo estabelecer um posicionamento geral sobre o aplicativo Fórum de Coordenadores DEG - UnB, definindo suas principais funcionalidades e requisitos.
 
-#### 1.2 Escopo  
+#### 1.2 Escopo 
+<p align="justify"> 
 O Decanato de Ensino de Graduação é a entidade responsável por supervisionar e coordenar o ensino de graduação na Universidade de Brasília. Suas atribuições envolvem o desenvolvimento de políticas estudantis e a criação de condições que garantam a excelência do ensino na Universidade.
-
+<p align="justify">
 Dentro desse contexto, estabelece-se a criação do Fórum Permanente de Planejamento e Estratégias na Graduação. Realizado mensalmente com a participação de todos os coordenadores de cursos de graduação, o Fórum tem por objetivo criar um meio de discussão constante sobre as necessidades e dificuldades enfrentadas pelos diversos cursos da UnB.
-
+<p align="justify">
 A aplicação proposta permite auxiliar a integração e comunicação entre os participantes do Fórum, servindo de meio centralizado para a coordenação técnica do Decanato transmitir e receber informações sobre a organização das reuniões mensais.
+</p>
 
 #### 1.3 Definições, acrônimos e abreviações  
 * DEG - Decanato de Ensino de Graduação
 * UnB - Universidade de Brasília
 
 #### 1.4 Visão Geral
+<p align="justify">
 O documento será organizado de forma a detalhar as características do _software_ proposto, descrevendo as motivações para sua construção e suas partes envolvidas. Além disso, especifica os recursos a serem utilizados e lista possíveis dificuldades para a implementação do projeto.  
+</p>
 
 ### 2. Posicionamento
 
 #### 2.1 Oportunidade de Negócios  
+<p align="justify">
 O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o problema da representatividade dos coordenadores no Fórum da UnB. Neste momento, surgiu a oportunidade da criação um aplicativo, que tem como o objetivo facilitar a comunicação, aumentando a representatividade no Fórum, proporcionando tomadas de decisões mais rápidas e democráticas.
+</p>
  
 #### 2.2 Descrição do Problema  
 
@@ -110,18 +116,18 @@ O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o pro
   </tr>
   <tr>
     <td align='center'>Equipe de Gestão do Projeto</td>
-    <td align='center'>Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos de <i>Software</i>.</td>
-    <td align='center'>Orienta a equipe de desenvolvimento da aplicação, adotando técnicas de gestão da tecnologia da informação identificando possíveis problemas e apontando caminhos e soluções.</td>
+    <td align='justify'>Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos de <i>Software</i>.</td>
+    <td align='justify'>Orienta a equipe de desenvolvimento da aplicação, adotando técnicas de gestão da tecnologia da informação identificando possíveis problemas e apontando caminhos e soluções.</td>
   </tr>
 <tr>
     <td align='center'>Equipe de Desenvolvimento</td>
-    <td align='center'>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de <i>Software</i>.</td>
-    <td align='center'>Desenvolver e implementar o software descrito neste documento, com o uso de metodologias de desenvolvimento de <i>software</i>.</td>
+    <td align='justify'>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de <i>Software</i>.</td>
+    <td align='justify'>Desenvolver e implementar o software descrito neste documento, com o uso de metodologias de desenvolvimento de <i>software</i>.</td>
   </tr>
 <tr>
     <td align='center'>Cliente</td>
-    <td align='center'>Membros do DEG responsáveis pelo fórum.</td>
-    <td  align='center'>Fornecer informações necessárias para a definição dos requisitos.</td>
+    <td align='justify'>Membros do DEG responsáveis pelo fórum.</td>
+    <td  align='justify'>Fornecer informações necessárias para a definição dos requisitos.</td>
   </tr>
 </table>
 
@@ -129,31 +135,44 @@ O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o pro
 
 <table style="width: 100%">
   <tr>
-    <td><b>Nome</b></td>
-    <td><b>Descrição</b></td>
+    <td align='center'><b>Nome</b></td>
+    <td align='center'><b>Descrição</b></td>
+    <td align='center'><b>Parte Interessada</b></td>
   </tr>
   <tr>
-    <td>Nome do tipo de usuário.</td>
-    <td>Descreve brevemente o relacionamento desse tipo de usuário com o sistema que está em desenvolvimento.</td>
+    <td align='center'>Administração do DEG.</td>
+    <td>Podem agendar reuniões e ver a agenda de compromissos do Decanato.</td>
+    <td align='center'>Cliente</td>
+  </tr>
+  <tr>
+    <td align='center'> Participantes fórum do DEG (Coordenadores de Curso da UnB)</td>
+    <td>Vêem a agenda, recebem notificações de novos eventos e confirmam ou não presença no fórum do DEG.</td>
+    <td align='center'> Cliente</td>
   </tr>
 </table>
 
-#### 3.4 Ambiente do Usuário
-#### 3.5 Perfis das Partes Interessadas
-[Descreve cada parte interessada no projeto, preenchendo a seguinte tabela para cada parte interessada:]
+#### 3.3 Ambiente do Usuário
+O _software_ será utilizado através de dispositivos móveis que possuam o sistema operacional _Android/IOS_.
+* A versão do _Android_ deverá ser igual ou superior a 4.4 (Kit Kat).
+* A versão do _iOS_ deverá ser igual ou superior a 9.
 
+#### 3.4 Perfis das Partes Interessadas
+3.4.1 Equipe de Gestão de Projeto
 <table style="width: 100%">
   <tr>
-    <td><b>Representante</b></td>
-    <td>Determina quem representa a parte interessada para o projeto (Essa informação será opcional se estiver documentada em algum outro lugar.) Insira os nomes dos representantes.</td>
+    <td align='center'><b>Representantes</b></td>
+    <td>Danilo Barros Mendes<br/>
+Lucas Rufino Travassos<br/>
+Thiago Canabrava Moreira<br/>
+Vitor Bertulucci Borges</td>
   </tr>
   <tr>
     <td><b>Descrição</b></td>
-    <td>Descreve brevemente o tipo de parte interessada.</td>
+    <td>Gerência do Projeto</td>
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Qualifica o conhecimento da parte interessada, como "usuário avançado", "especialista em negócios", ou "usuário informal". Essa designação pode sugerir a experiência técnica e o grau de sofisticação.</td>
+    <td>Estudantes da disciplina de Gestão de Portfólios e Projetos de <i>Software</i></td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
