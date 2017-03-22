@@ -407,13 +407,16 @@ O sistema será desenvolvido na linguagem C#, através do Xamarin, ambiente de d
 #### 7.1 Requisitos do Sistema
 <p align="justify">
 O <i>software</i> deve ser executado por qualquer dispositivo móvel que possua os sistemas operacionais <i>Android<i> ou <i>iOS</i>.
+
 #### 7.2 Requisitos de Desempenho
 <p align="justify">
 A aplicação deverá possuir um <i>design</i> intuitivo e confortável que possa ser facilmente utilizado por qualquer tipo de usuário. 
 A aplicação deverá apresentar um <i>layout</i> uniforme através de ambas plataformas, preservando a identidade visual da Universidade de Brasília.
+
 #### 7.3 Requisitos de Desempenho
 <p align="justify">
 As notificações devem ser enviadas ao usuário instantaneamente após a criação ou modificação de uma reunião. A resposta do sistema a ações do usuário (toques na tela, mudanças de janela, preenchimento de informações) deve ser rápida o bastante para não interromper a fluidez da aplicação e comprometer a experiência do usuário.
+
 #### 7.4 Requisitos de Confiabilidade
 <p align="justify">
 As informações transmitidas através do aplicativo terão garantia de confiabilidade, por serem definidas pela própria coordenação técnica do DEG.
