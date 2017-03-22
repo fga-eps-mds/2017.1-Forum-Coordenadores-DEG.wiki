@@ -6,6 +6,7 @@
 | 21/03/2017 | 2.0    | Documento de Visão   |      Todos        |
 
 ------
+## Índice
 
 [1. Introdução](#1-introdução)   
 [2. Posicionamento](#2-posicionamento)   
@@ -39,6 +40,8 @@ A aplicação proposta permite auxiliar a integração e comunicação entre os 
 <p align="justify">
 O documento será organizado de forma a detalhar as características do <i>software</i> proposto, descrevendo as motivações para sua construção e suas partes envolvidas. Além disso, especifica os recursos a serem utilizados e lista possíveis dificuldades para a implementação do projeto.  
 </p>
+
+[Início](#Índice)
 
 ## 2. Posicionamento
 
@@ -100,6 +103,8 @@ O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o pro
     <td>agiliza a comunicação entre DEG e coordenadores de curso, facilita a criação de gerência de novas reuniões do Fórum</td>
   </tr>
 </table>
+
+[Início](#Índice)
 
 ## 3. Descrições das Partes Envolvidas e dos Usuários
 
@@ -353,6 +358,8 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
 #### 3.7.1 Métodos de comunicação tradicionais
 Atualmente, o DEG realiza a comunicação com coordenadores participantes dos Fóruns através de serviços de email.
 
+[Início](#Índice)
+
 ## 4. Visão Geral do Produto
 
 ### 4.1 Perspectiva do Produto
@@ -384,6 +391,7 @@ O sistema fornecerá um mecanismo formal de comunicação entre o DEG e os coord
 ### 4.3 Custo e Precificação
 O custo da aplicação será o lançamento nas stores _(Google Play e Apple Store)_.
 
+[Início](#Índice)
 
 ## 5. Recursos do Projeto
 * Usuários organizadores do fórum poderão cadastrar e gerenciar novos usuários na base de dados.
@@ -391,7 +399,9 @@ O custo da aplicação será o lançamento nas stores _(Google Play e Apple Stor
 * Formulários poderão ser disponibilizados pelos organizadores do fórum.
 * O aplicativo possibilitará ao usuário confirmar presença em reuniões, também disponibilizará o acesso a informações sobre as reuniões, como temas, data e presenças confirmadas.
 * Os usuários com presença confirmada receberão notificações na véspera da reunião.
-* Entre reuniões, formulários disponibilizados para usuários farão a coleta de sugestões e opiniões sobre um determinado tópico discutido durante a reunião
+* Entre reuniões, formulários disponibilizados para usuários farão a coleta de sugestões e opiniões sobre um determinado tópico discutido durante a reunião.
+
+[Início](#Índice)
 
 ## 6. Restrições
 
@@ -401,6 +411,9 @@ O custo da aplicação será o lançamento nas stores _(Google Play e Apple Stor
 
 ### 6.2 Restrições de Design
 O sistema será desenvolvido na linguagem C#, através do Xamarin, ambiente de desenvolvimento integrado para aplicações em múltiplas plataformas.
+
+
+[Início](#Índice)
 
 ## 7. Outros Requisitos
 
@@ -421,3 +434,5 @@ As notificações devem ser enviadas ao usuário instantaneamente após a criaç
 <p align="justify">
 As informações transmitidas através do aplicativo terão garantia de confiabilidade, por serem definidas pela própria coordenação técnica do DEG.
 </p>
+
+[Início](#Índice)
