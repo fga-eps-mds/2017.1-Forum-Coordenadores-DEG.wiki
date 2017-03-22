@@ -12,11 +12,8 @@
 [3. Descrições das Partes Envolvidas e dos Usuários](#3-descrição-envolvidos-e-usuários)  
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)  
 [5. Recursos do Produto](#5-recursos-do-produto)  
-[6. Restrições](#6-restrições)  
-[7. Faixas de Qualidade](#7-faixas-de-qualidade)  
-[8. Precedência e Prioridade](#8-precedência-prioridade)  
-[9. Outros Requisitos](#9-outros-requisitos)  
-[10. Requisitos de Documentação](#10-requisitos-de-documentação)  
+[6. Restrições](#6-restrições)    
+[7. Outros Requisitos](#9-outros-requisitos)  
 
 -------
 
@@ -40,7 +37,7 @@ A aplicação proposta permite auxiliar a integração e comunicação entre os 
 
 #### 1.4 Visão Geral
 <p align="justify">
-O documento será organizado de forma a detalhar as características do _software_ proposto, descrevendo as motivações para sua construção e suas partes envolvidas. Além disso, especifica os recursos a serem utilizados e lista possíveis dificuldades para a implementação do projeto.  
+O documento será organizado de forma a detalhar as características do <i>software</i> proposto, descrevendo as motivações para sua construção e suas partes envolvidas. Além disso, especifica os recursos a serem utilizados e lista possíveis dificuldades para a implementação do projeto.  
 </p>
 
 ### 2. Posicionamento
@@ -95,7 +92,7 @@ O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o pro
     <td>possibilita a melhor organização interna do Decanato de Ensino e Graduação</td>
   </tr>
   <tr>
-    <td><b>De outro modo</b></td>
+    <td><b>Diferente de</b></td>
     <td align='justify'>Google Agenda</td>
   </tr>
   <tr>
@@ -157,14 +154,15 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
 * A versão do _iOS_ deverá ser igual ou superior a 9.
 
 #### 3.4 Perfis das Partes Interessadas
-3.4.1 Equipe de Gestão de Projeto
+##### 3.4.1 Equipe de Gestão de Projeto
 <table style="width: 100%">
   <tr>
-    <td align='center'><b>Representantes</b></td>
+    <td><b>Representantes</b></td>
     <td>Danilo Barros Mendes<br/>
-Lucas Rufino Travassos<br/>
-Thiago Canabrava Moreira<br/>
-Vitor Bertulucci Borges</td>
+        Lucas Rufino Travassos<br/>
+        Thiago Canabrava Moreira<br/>
+        Vitor Bertulucci Borges
+    </td>
   </tr>
   <tr>
     <td><b>Descrição</b></td>
@@ -176,64 +174,163 @@ Vitor Bertulucci Borges</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
-    <td>Lista as principais responsabilidades da parte interessada no sistema em desenvolvimento; lista seus interesses como uma parte interessada.</td>
+    <td>Definir cronogramas, gerenciar a equipe de desenvolvimento e gerenciar escopo, tempo, riscos e custos</td>
   </tr>
   <tr>
     <td><b>Critérios de Sucesso</b></td>
-    <td>Determina como a parte interessada define o sucesso. Como a parte interessada é recompensada?</td>
+    <td>Entregar o projeto dentro do prazo e custo definido, de acordo com os critérios de qualidade estabelecidos, realizando o controle e monitoramento de todo o projeto, garantindo a qualidade e que a execução do projeto seja realizada de acordo com a planejada.</td>
   </tr>
   <tr>
     <td><b>Envolvimento</b></td>
-    <td>Descreve como a parte interessada está envolvida no projeto. Onde possível, relate o envolvimento nas funções do processo; por exemplo, uma parte interessada pode ser um revisor de requisitos.</td>
-  </tr>
-  <tr>
-    <td><b>Entregas</b></td>
-    <td>Identifica as entregas adicionais que a parte interessada requer. Esses itens podem ser entregas do projeto ou saída a partir do sistema em desenvolvimento</td>
+    <td>Alto</td>
   </tr>
   <tr>
     <td><b>Comentários ou Problemas</b></td>
-    <td>Determina os problemas que interferem com o sucesso e quaisquer outras informações relevantes.</td>
+    <td>Exceder os custos, zelar pela eficiência do time de desenvolvimento e pela qualidade do produto, todos envolvidos pelo tempo e escopo do projeto</td>
   </tr>
 </table>
 
-#### 3.6 Perfis do Usuário 
-[Descreve cada usuário do sistema aqui, preenchendo a seguinte tabela para cada tipo de usuário:]
+##### 3.4.2 Equipe de Desenvolvimento
 <table style="width: 100%">
   <tr>
-    <td><b>Representante</b></td>
-    <td>Indica quem representa o usuário para o projeto. (Essa informação será opcional se estiver documentada em algum outro lugar.) Esse representante, geralmente refere-se à parte interessada que representa o conjunto de usuários.</td>
+    <td><b>Representantes</b></td>
+    <td>
+      Arthur Assis <br/>
+      Breno Mariz <br/>
+      Clarissa Lima  <br/>
+      Felipe Hargreaves <br/>
+      Mariana Pícolo <br/>
+      Romeu Carvalho <br/>
+      Vitor Falcão <br/>
+    </td>
   </tr>
   <tr>
     <td><b>Descrição</b></td>
-    <td>Descreve brevemente o tipo de usuário.</td>
+    <td>Desenvolvimento do Projeto</td>
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Qualifica o conhecimento do usuário, como "usuário avançado" ou "usuário informal." Essa designação pode sugerir a experiência técnica e o grau de sofisticação.</td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de <i>software.</i></td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
-    <td>Lista as principais responsabilidades do usuário com respeito ao sistema; por exemplo, determina quem captura os detalhes do cliente, produz relatórios e coordena trabalho, etc.</td>
+    <td>Desenvolver e implementar o software descrito neste documento.</td>
   </tr>
   <tr>
     <td><b>Critérios de Sucesso</b></td>
-    <td>Determina como o usuário define o sucesso. Como o usuário é recompensado?</td>
+    <td>Conseguir desenvolver a aplicação dentre os critérios estabelecidos pela equipe de gestão.</td>
   </tr>
   <tr>
     <td><b>Envolvimento</b></td>
-    <td>Descreve como o usuário está envolvido no projeto. Onde possível, relate o envolvimento nas funções do processo; por exemplo, uma parte interessada pode ser um revisor de requisitos.</td>
-  </tr>
-  <tr>
-    <td><b>Entregas</b></td>
-    <td>Identifica as entregas que o usuário produz e para quem.</td>
+    <td>Alto</td>
   </tr>
   <tr>
     <td><b>Comentários ou Problemas</b></td>
-    <td>Determina os problemas que interferem com o sucesso e quaisquer outras informações relevantes. Descreve as tendências que tornam a tarefa do usuário mais fácil ou mais difícil.</td>
+    <td>Lidar com o aprendizado e a dificuldade de um desenvolvimento de um aplicativo mobile de grande porte.</td>
   </tr>
 </table>
 
-#### 3.7 Principais Necessidades da Parte Interessada ou Usuário
+##### 3.4.3 Clientes - DEG
+<table style="width: 100%">
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>
+      Célia Kinuko Matsunaga Higawa
+    </td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>É responsável por coordenar o ensino de graduação, tendo como função criar melhores condições para os alunos através de políticas estudantis.</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Membros do decanato responsáveis pelo fórum.</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Transmitir informações utilizadas para definir funcionalidades e estrutura do produto.</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Estabelecimento de um meio de comunicação direto e prático com os participantes do fórum.</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto</td>
+  </tr>
+  <tr>
+    <td><b>Comentários ou Problemas</b></td>
+    <td>Requisição de funcionalidades inviáveis e a fuga da identidade visual da UnB.</td>
+  </tr>
+</table>
+
+#### 3.5 Perfis do Usuário 
+##### 3.5.1 Coordenadores
+
+<table style="width: 100%">
+  <tr>
+    <td><b>Representante</b></td>
+    <td>Coordenadores de curso da UnB</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Frequentadores do Fórum Permanente de Planejamento e Estratégias na Graduação</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Usuário informal</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Acessar a aplicação e confirmar presença no próximo Fórum</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Maior número possível de coordenadores presentes no Fórum</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto</td>
+  </tr>
+  <tr>
+    <td><b>Comentários ou Problemas</b></td>
+    <td>O usuário não responder à notificação de solicitação de comparecimento</td>
+  </tr>
+</table>
+
+##### 3.5.2 Membros do DEG
+<table style="width: 100%">
+  <tr>
+    <td><b>Representante</b></td>
+    <td>Organizadores do Fórum</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Organizadores do Fórum Permanente de Planejamento e Estratégias na Graduação</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Usuário informal</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Acessar a aplicação e definir data, horário e local do próximo Fórum</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Maior número possível de coordenadores presentes no Fórum</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto</td>
+  </tr>
+  <tr>
+    <td><b>Comentários ou Problemas</b></td>
+    <td>O usuário não definir data, hora e local do próximo Fórum</td>
+  </tr>
+</table>
+
+#### 3.6 Principais Necessidades da Parte Interessada ou Usuário
 
 <table style="width: 100%">  
   <tr>
@@ -244,19 +341,22 @@ Vitor Bertulucci Borges</td>
     <td><b>Solução proposta</b></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Controle da presença dos participantes do fórum</td>
+    <td>Alta</td>
+    <td>Não participação dos coordenadores de curso no fórum</td>
+    <td>Utilização de e-mail, para a confirmação de presença </td>
+    <td>Notificar os coordenadores de curso através do aplicativo, para a confirmação de presença</td>
   </tr>
 </table>
 
-#### 3.8 Alternativas e Concorrência
+#### 3.7 Alternativas e Concorrência
+##### 3.7.1 Métodos de comunicação tradicionais
+Atualmente, o DEG realiza a comunicação com coordenadores participantes dos Fóruns através de serviços de email.
 
 ### 4. Visão Geral do Produto
 
 #### 4.1 Perspectiva do Produto
+O sistema fornecerá um mecanismo formal de comunicação entre o DEG e os coordenadores de curso, permitindo que os organizadores do Fórum Permanente consultem a opinião dos participantes quanto às temáticas a serem discutidos nas reuniões, recebendo essas informações de forma organizada e notificando todos os envolvidos sobre novas reuniões marcadas. 
 #### 4.2 Resumo das Capacidades
 
 <table style="width: 100%">
@@ -265,35 +365,48 @@ Vitor Bertulucci Borges</td>
     <td><b>Recursos de Suporte</b></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td>Padronização do meio de comunicação para agendamento de encontros</td>
+    <td>Sistema exclusivo para agendamentos e comunicação.</td>
+  </tr>
+  <tr>
+    <td>Fácil visualização e notificações sobre a próxima reunião do fórum</td>
+    <td>Notificações e área exclusiva para calendário expondo as reuniões próximas.</td>
+  </tr>
+  <tr>
+    <td>Visualização de pessoas que comparecerão em cada fórum</td>
+    <td>Funcionalidade para confirmação de presença no próximo fórum.</td>
   </tr>
 </table>
 
-#### 4.3 Suposições e Dependências
-#### 4.4 Custo e Precificação
-#### 4.5 Licenciamento e Instalação
+#### 4.3 Custo e Precificação
+O custo da aplicação será o lançamento nas stores _(Google Play e Apple Store)_.
+
 
 ### 5. Recursos do Projeto
+* Usuários organizadores do fórum poderão cadastrar e gerenciar novos usuários na base de dados.
+* O aplicativo permitirá que os usuários organizadores do fórum agendem uma nova reunião.
+* Formulários poderão ser disponibilizados pelos organizadores do fórum.
+* O aplicativo possibilitará ao usuário confirmar presença em reuniões, também disponibilizará o acesso a informações sobre as reuniões, como temas, data e presenças confirmadas.
+* Os usuários com presença confirmada receberão notificações na véspera da reunião.
+* Entre reuniões, formulários disponibilizados para usuários farão a coleta de sugestões e opiniões sobre um determinado tópico discutido durante a reunião
 
 ### 6. Restrições
 
-### 7. Faixas de Qualidade
+#### 6.1 Restrições de Uso
+* É necessário possuir um smartphone com sistema operacional Android ou iOS.
+* É necessário ter acesso à internet.
 
-### 8. Precedência e Prioridade
+#### 6.2 Restrições de Design
+O sistema será desenvolvido na linguagem C#, através do Xamarin, ambiente de desenvolvimento integrado para aplicações em múltiplas plataformas
 
-### 9. Outros Requisitos
+### 7. Outros Requisitos
 
-#### 9.1 Padrões Aplicáveis
-#### 9.2 Requisitos do Sistema
-#### 9.3 Requisitos de Desempenho
-#### 9.4 Requisitos Ambientais
-
-### 10. Requisitos de Documentação
-
-#### 10.1 Notas sobre a liberação, arquivo Leia-me
-#### 10.2 Ajuda On-line
-#### 10.3 Guias de Instalação
-
-
-
+#### 7.1 Requisitos do Sistema
+O _software_ deve ser executado por qualquer dispositivo móvel que possua os sistemas operacionais _Android_ ou _iOS_.
+#### 7.2 Requisitos de Desempenho
+A aplicação deverá possuir um _design_ intuitivo e confortável que possa ser facilmente utilizado por qualquer tipo de usuário. 
+A aplicação deverá apresentar um _layout_ uniforme através de ambas plataformas, preservando a identidade visual da Universidade de Brasília.
+#### 7.3 Requisitos de Desempenho
+As notificações devem ser enviadas ao usuário instantaneamente após a criação ou modificação de uma reunião. A resposta do sistema a ações do usuário (toques na tela, mudanças de janela, preenchimento de informações) deve ser rápida o bastante para não interromper a fluidez da aplicação e comprometer a experiência do usuário.
+#### 7.4 Requisitos de Confiabilidade
+As informações transmitidas através do aplicativo terão garantia de confiabilidade, por serem definidas pela própria coordenação técnica do DEG.
