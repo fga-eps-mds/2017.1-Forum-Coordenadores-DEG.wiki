@@ -10,7 +10,6 @@ O Fórum Permanente de Planejamento e Estratégias na Graduação é um projeto 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
 | Danilo Barros           | GPP        | dan.b412@gmail.com  | [@DaniloBarros](https://github.com/DaniloBarros)     |
-| Lucas Andrade         | GPP        | lucasandradeunb@gmail.com   | [@lucasandrad](https://github.com/lucasandrad)     |
 | Lucas Rufino       | GPP        | lucasrufinotravassos@gmail.com | [@lucaslrt](https://github.com/lucaslrt) |
 | Thiago Moreira        | GPP        | thiago.cmoreira@yahoo.com.br | [@thiagocmoreira](http://github.com/thiagocmoreira)  |
 | Vitor Bertulucci        | GPP        | vitorbertulucci@gmail.com | [@vitorbertulucci](https://github.com/vitorbertulucci)  |
