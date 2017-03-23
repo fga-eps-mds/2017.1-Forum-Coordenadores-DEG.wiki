@@ -2,8 +2,8 @@
 
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
-| 16/03/2017 | 1.0    | Criação do Documento | Felipe Hargreaves |
-| 21/03/2017 | 2.0    | Documento de Visão   |      Todos        |
+| 16/03/2017 | 0.0    | Criação do Documento | Felipe Hargreaves |
+| 21/03/2017 | 1.0    | Documento de Visão   |     Equipe MDS    |
 
 ------
 ## Índice
