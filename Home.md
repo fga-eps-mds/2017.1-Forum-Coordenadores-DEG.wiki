@@ -21,7 +21,7 @@ O Fórum Permanente de Planejamento e Estratégias na Graduação é um projeto 
 | Arthur Assis       | MDS        | arthur120496@gmail.com | [@arthur0496](https://github.com/arthur0496)   |
 | Breno Martins  | MDS        | mrzbeo@gmail.com | [@breno-mariz](https://github.com/breno-mariz)                   |
 | Clarissa Borges | MDS        | clarissalimab08@gmail.com | [@clarissalimab](https://github.com/clarissalimab)   |
-| Felipe Hargreaves    | MDS      | fhargreaves00@gmail.com | [@hargre](github.com/Hargre) | 
+| Felipe Hargreaves    | MDS      | fhargreaves00@gmail.com | [@hargre](https://github.com/Hargre) | 
 | Mariana Pícolo    | MDS      | marianapicolo@hotmail.com | [@marianapicolo](https://github.com/MarianaPicolo) | 
 | Romeu Antunes    | MDS      | romeu.carvalho.antunes@gmail.com | [@romeocarvalho](https://github.com/RomeuCarvalhoAntunes) | 
 | Vitor Falcão    | MDS      | vitorfhcosta@gmail.com | [@vitorfhc](https://github.com/vitorfhc) | 
