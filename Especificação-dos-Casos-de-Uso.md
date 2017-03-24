@@ -154,7 +154,7 @@ O fluxo principal começa quando o ator lista os usuários e escolhe um usuário
 
 O fluxo de exceção FE01 começa quando o ator busca por um usuário e os dados inseridos na busca não correspondem a nenhum dado do sistema.
 
-    1. O sistema exibe uma mensagem ao ator que não há nenhum usuário correspondente à busca.
+    1. O sistema exibe uma mensagem ao ator dizendo que não há nenhum usuário correspondente à busca.
     2. O sistema passa para o 4° passo do fluxo principal.
 
 <br />
