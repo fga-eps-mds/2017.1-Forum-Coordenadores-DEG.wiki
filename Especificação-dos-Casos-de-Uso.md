@@ -123,6 +123,53 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 
 ## UC3 - Editar Usuário
 
+**Descrição:** Permite que os dados de um usuário sejam editados.
+
+**Ator Primário:** Administrador.
+
+**Pré-condições:** 
+ - O ator deve estar logado no sistema.
+
+**Pós-condição:**
+ - A modificação dos dados de um usuário concluída.
+
+**Fluxo principal:**
+
+O fluxo principal começa quando o ator seleciona a opção de editar um usuário.
+
+    1. O ator acessa a página principal do aplicativo.
+    2. O ator acessa a página de listar novos usuários.
+    3. O sistema lista os usuários presentes no banco de dados.
+    4. O ator busca um usuário ou seleciona um usuário da lista. [Ver FE01]
+    5. O sistema mostra os detalhes do usuário.
+    6. O ator seleciona a opção de editar os dados.
+    7. O sistema exibe os campos que podem ser editados.
+    8. O ator faz as modificações desejadas e envia o formulário para o sistema.
+    9. O sistema valida os dados. [Ver FE02]
+    10. O sistema exibe uma mensagem confirmando que a edição foi realizada.
+    11. O sistema volta para o 5° passo.
+    12. O fluxo principal termina.
+
+<br />
+
+**Fluxo exceção FE01: Usuário a ser buscado não existe**
+
+O fluxo de exceção FE01 começa quando o ator busca por um usuário e os dados inseridos na busca não correspondem a nenhum dado do sistema.
+
+    1. O sistema exibe uma mensagem ao ator dizendo que não há nenhum usuário correspondente à busca.
+    2. O sistema passa para o 8° passo do fluxo principal.
+
+<br />
+
+**Fluxo exceção FE02: Dados inválidos**
+
+O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator não são válidos.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que os dados inseridos não são válidos.
+    2. O sistema passa para o 3° passo do fluxo principal.
+<br />
+<br />
+
 ## UC4 - Remover Usuário
 
 ## UC5 - Visualizar Usuário
