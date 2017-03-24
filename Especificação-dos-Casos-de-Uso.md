@@ -14,54 +14,54 @@ Este documento possui a finalidade de detalhar os casos de uso de forma a defini
 
 # Índice
 
-1.0 [**Sistema de Usuários**](#sistema-de-usuários)
+ [**Sistema de Usuários**](#sistema-de-usuários)
 
-1.1 [UC1 - Cadastrar Usuário](#uc1---cadastrar-usuário)
+ - [UC1 - Cadastrar Usuário](#uc1---cadastrar-usuário)
 
-1.2 [UC2 - Listar Usuários](#uc2---listar-usuários)
+- [UC2 - Listar Usuários](#uc2---listar-usuários)
 
-1.3 [UC3 - Editar Usuário](#uc3---editar-usuário)
+- [UC3 - Editar Usuário](#uc3---editar-usuário)
 
-1.4 [UC4 - Remover Usuário](#uc4---remover-usuário)
+- [UC4 - Remover Usuário](#uc4---remover-usuário)
 
-1.5 [UC5 - Visualizar Usuário](#uc5---visualizar-usuário)
+- [UC5 - Visualizar Usuário](#uc5---visualizar-usuário)
 
-1.6 [UC6 - Efetuar Login](#uc6---efetuar-login)
+- [UC6 - Efetuar Login](#uc6---efetuar-login)
 
-1.7 [UC7 - Alterar Senha](#uc7---alterar-senha)
-
-<br />
-
-2.0 [**Sistema de Reuniões**](#sistema-de-reuniões)
-
-2.1 [UC8 - Criar Reunião](#uc8---criar-reunião)
-
-2.2 [UC9 - Visualizar Reunião](#uc9---visualizar-reunião)
-
-2.3 [UC10 - Editar Reunião](#uc10---editar-reunião)
-
-2.4 [UC11 - Remover Reunião](#uc11---remover-reunião)
-
-2.5 [UC12 - Listar Reuniões](#uc12---listar-reuniões)
-
-2.6 [UC13 - Confirmar Presença](#uc13---confirmar-presença)
-
+- [UC7 - Alterar Senha](#uc7---alterar-senha)
 
 <br />
 
-3.0 [**Sistema de Formulários**](#sistema-de-formulários)
+[**Sistema de Reuniões**](#sistema-de-reuniões)
 
-3.1 [UC14 - Criar Formulário](#uc14---criar-formulário)
+- [UC8 - Criar Reunião](#uc8---criar-reunião)
 
-3.2 [UC15 - Visualizar Formulários](#uc15---visualizar-formulários)
+- [UC9 - Visualizar Reunião](#uc9---visualizar-reunião)
 
-3.3 [UC16 - Editar Formulário](#uc16---editar-formulário)
+- [UC10 - Editar Reunião](#uc10---editar-reunião)
 
-3.4 [UC17 - Remover Formulário](#uc17---remover-formulário)
+- [UC11 - Remover Reunião](#uc11---remover-reunião)
 
-3.5 [UC18 - Visualizar Resultados](#uc18---visualizar-resultados)
+- [UC12 - Listar Reuniões](#uc12---listar-reuniões)
 
-3.6 [UC19 - Responder Formulário](#uc19---responder-formulário)
+- [UC13 - Confirmar Presença](#uc13---confirmar-presença)
+
+
+<br />
+
+[**Sistema de Formulários**](#sistema-de-formulários)
+
+- [UC14 - Criar Formulário](#uc14---criar-formulário)
+
+- [UC15 - Visualizar Formulários](#uc15---visualizar-formulários)
+
+- [UC16 - Editar Formulário](#uc16---editar-formulário)
+
+- [UC17 - Remover Formulário](#uc17---remover-formulário)
+
+- [UC18 - Visualizar Resultados](#uc18---visualizar-resultados)
+
+- [UC19 - Responder Formulário](#uc19---responder-formulário)
 
 <br />
 
