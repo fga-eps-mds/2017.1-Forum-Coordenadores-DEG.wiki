@@ -127,7 +127,7 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 
 **Ator Primário:** Administrador.
 
-**Pré-condições:** 
+**Pré-condição:** 
  - O ator deve estar logado no sistema.
 
 **Pós-condição:**
@@ -176,9 +176,9 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 
 **Descrição:** Permite que dados detalhados de um usuário sejam vistos.
 
-**Ator Primário:** Administrador 
+**Ator Primário:** Administrador.
 
-**Pré-condições:** 
+**Pré-condição:** 
  - O ator deve estar logado no sistema.
 
 **Pós-condição:**
