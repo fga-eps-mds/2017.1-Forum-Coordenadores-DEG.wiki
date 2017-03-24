@@ -16,7 +16,7 @@ Este documento possui a finalidade de detalhar os casos de uso de forma a defini
 
  [**Sistema de Usuários**](#sistema-de-usuários)
 
- - [UC1 - Cadastrar Usuário](#uc1---cadastrar-usuário)
+- [UC1 - Cadastrar Usuário](#uc1---cadastrar-usuário)
 
 - [UC2 - Listar Usuários](#uc2---listar-usuários)
 
@@ -70,9 +70,54 @@ Este documento possui a finalidade de detalhar os casos de uso de forma a defini
 
 # Sistema de Usuários
 
+## UC1 - Cadastrar Usuário
+
 [Clique aqui para voltar ao índice](#Índice)
 
-## UC1 - Cadastrar Usuário
+<br />
+
+**Descrição:** Permite que novos usuários sejam cadastrados
+
+**Ator Primário:** Administrador 
+
+**Pré-condições:** 
+ - O ator deve estar logado no sistema.
+
+**Pós-condição:**
+ - O cadastro com sucesso de um novo usuário do sistema.
+
+**Fluxo principal:**
+
+O fluxo principal começa quando o ator seleciona a opção de cadastrar um novo coordenador de curso no sistema.
+
+    1. O ator acessa a página principal do aplicativo.
+    2. O ator acessa a página de cadastro de novos usuários.
+    3. O ator fornece as informações requisitadas pelo sistema.
+    4. O sistema realiza a validação dos dados.[Ver FE01, Ver FE02]
+    5. O sistema cadastra um novo usuário.
+    6. O sistema confirma o cadastro com sucesso.
+    7. O fluxo principal termina.
+
+<br />
+
+**Fluxo exceção FE01: Usuário já existente**
+
+O fluxo de exceção FE01 começa quando os dados fornecidos pelo ator correspondem aos dados de um usuário já cadastrado.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que esse usuário já possui um cadastro válido.
+    2. O sistema passa para o 3° passo do fluxo principal.
+
+<br />
+
+**Fluxo exceção FE02: Dados inválidos**
+
+O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator não são válidos.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que os dados inseridos não são válidos.
+    2. O sistema passa para o 3° passo do fluxo principal.
+
+<br />
+<br />
 
 ## UC2 - Listar Usuários
 
