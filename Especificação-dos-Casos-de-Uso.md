@@ -127,6 +127,41 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 
 ## UC5 - Visualizar Usuário
 
+**Descrição:** Permite que dados detalhados de um usuário sejam vistos.
+
+**Ator Primário:** Administrador 
+
+**Pré-condições:** 
+ - O ator deve estar logado no sistema.
+
+**Pós-condição:**
+ - Os dados detalhados de um usuário são exibidos ao ator pelo sistema.
+
+**Fluxo principal:**
+
+O fluxo principal começa quando o ator lista os usuários e escolhe um usuário para exibir detalhes.
+
+    1. O ator acessa a página principal do aplicativo.
+    2. O ator acessa a página de listar novos usuários.
+    3. O sistema lista os usuários presentes no banco de dados.
+    4. O ator busca um usuário ou seleciona um usuário da lista. [Ver FE01]
+    5. O sistema mostra os detalhes do usuário.
+    6. O fluxo principal termina.
+
+<br />
+
+**Fluxo exceção FE01: Usuário a ser buscado não existe**
+
+O fluxo de exceção FE01 começa quando o ator busca por um usuário e os dados inseridos na busca não correspondem a nenhum dado do sistema.
+
+    1. O sistema exibe uma mensagem ao ator que não há nenhum usuário correspondente à busca.
+    2. O sistema passa para o 4° passo do fluxo principal.
+
+<br />
+<br />
+<br />
+
+
 ## UC6 - Efetuar Login
 
 ## UC7 - Alterar Senha
@@ -251,7 +286,7 @@ O fluxo principal começa quando o ator seleciona a opção de visualizar reuni�
 O fluxo principal começa quando o ator seleciona a opção de abrir histórico de reuniões.
 
     1. O ator acessa a página principal do aplicativo.
-    2. O ator acessa a página de visualização de histórico de reuniões[Ver FE01].
+    2. O ator acessa a página de visualização de histórico de reuniões. [Ver FE01]
     3. O sistema mostra o histórico de reuniões.
     4. O fluxo principal termina.
 
