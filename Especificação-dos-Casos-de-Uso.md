@@ -146,7 +146,7 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 
 **Descrição:** Permite que novas reuniões sejam marcadas. 
 
-**Ator Primário:** Administrador 
+**Ator Primário:** Administradores. 
 
 **Pré-condições:** 
  - O Ator deve estar autenticado no sistema.
@@ -198,11 +198,74 @@ O fluxo de exceção FE03 começa quando os tipos dos dados fornecidos pelo ator
 
 ## UC9 - Visualizar Reunião
 
+[Clique aqui para voltar ao índice](#Índice)
+
+
+<br />
+
+**Descrição:** Permite a visualização de reuniões que estão marcadas.  
+
+**Ator Primário:** Administrador e coordenadores. 
+
+**Pré-condições:** 
+ - O Ator deve estar autenticado no sistema.
+
+**Pós-condição:**
+ - O Aplicativo deve mostrar todas as reuniões que ainda estão para acontecer.
+
+**Fluxo principal:**
+
+O fluxo principal começa quando o ator seleciona a opção de visualizar reunião.
+
+    1. O ator acessa a página principal do aplicativo.
+    2. O ator acessa a página de visualizar reunião.
+    3. O sistema mostra as reuniões que estão marcadas.
+    4. O fluxo principal termina.
+
+<br />
+<br />
+
 ## UC10 - Editar Reunião
 
 ## UC11 - Remover Reunião
 
 ## UC12 - Listar Reuniões
+
+[Clique aqui para voltar ao índice](#Índice)
+
+
+<br />
+
+**Descrição:** Permite a visualização do histórico de reuniões.   
+
+**Ator Primário:** Administradores. 
+
+**Pré-condições:** 
+ - O Ator deve estar autenticado no sistema.
+
+**Pós-condição:**
+ - A visualização do histórico com sucesso.
+
+**Fluxo principal:**
+
+O fluxo principal começa quando o ator seleciona a opção de abrir histórico de reuniões.
+
+    1. O ator acessa a página principal do aplicativo.
+    2. O ator acessa a página de visualização de histórico de reuniões[Ver FE01].
+    3. O sistema mostra o histórico de reuniões.
+    4. O fluxo principal termina.
+
+<br />
+
+**Fluxo exceção FE01: Usuário não Permitido.**
+
+O fluxo de exceção FE01 começa o usuário tenta acessar a página de histórico, mas não possui a permissão necessária.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que este não possui a permissão necessária. 
+    2. O sistema passa para o 1° passo do fluxo principal.
+
+<br />
+<br />
 
 ## UC13 - Confirmar Presença
 
