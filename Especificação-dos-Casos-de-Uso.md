@@ -138,9 +138,63 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 
 # Sistema de Reuniões
 
+## UC8 - Criar Reunião
 [Clique aqui para voltar ao índice](#Índice)
 
-## UC8 - Criar Reunião
+
+<br />
+
+**Descrição:** Permite que novas reuniões sejam marcadas. 
+
+**Ator Primário:** Administrador 
+
+**Pré-condições:** 
+ - O Ator deve estar autenticado no sistema.
+
+**Pós-condição:**
+ - A marcação de uma nova reunião com sucesso.
+
+**Fluxo principal:**
+
+O fluxo principal começa quando o ator seleciona a opção de criar reunião.
+
+    1. O ator acessa a página principal do aplicativo.
+    2. O ator acessa a página de criação de reunião.
+    3. O ator fornece as informações requisitadas pelo sistema.
+    4. O sistema realiza a validação dos dados. [Ver FE01, Ver FE02, Ver FE03].
+    5. O sistema cria uma nova reunião.
+    6. O sistema confirma a criação com sucesso.
+    7. O fluxo principal termina.
+
+
+<br />
+
+**Fluxo exceção FE01: Usuário não Permitido.**
+
+O fluxo de exceção FE01 começa o usuário tenta acessar a página de criação, mas não possui a permissão necessária.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que este não possui a permissão necessária. 
+    2. O sistema passa para o 1° passo do fluxo principal.
+    
+<br />
+
+**Fluxo exceção FE02: Reunião já existente.**
+
+O fluxo de exceção FE02 começa quando os dados fornecidos pelo ator correspondem aos dados de uma reunião já cadastrada.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que essa reunião já está agendada.
+    2. O sistema passa para o 3° passo do fluxo principal.
+<br />
+
+**Fluxo exceção FE03: Dados Inválidos.**
+
+O fluxo de exceção FE03 começa quando os tipos dos dados fornecidos pelo ator não são válidos.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que os dados inseridos não são válidos.
+    2. O sistema passa para o 3° passo do fluxo principal.
+
+<br />
+<br />
 
 ## UC9 - Visualizar Reunião
 
