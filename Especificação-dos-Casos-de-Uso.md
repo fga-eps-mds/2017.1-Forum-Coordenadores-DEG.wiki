@@ -5,12 +5,15 @@
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 23/03/2017 | 0.0    | Criação do Documento | Breno Mariz       |
-| 24/03/2017 | 0.1    | UC2 e UC4            | Felipe Hargreaves |
+| 23/03/2017 | 0.1    | UC8, UC9 UC12         | Romeu Carvalho |
+| 23/03/2017 | 0.2    | UC3 e UC5            | Clarissa Borges |
+| 24/03/2017 | 0.3    | UC2 e UC4            | Felipe Hargreaves |
+| 24/03/2017 | 0.4    | UC14, UC15 e UC16    | Mariana Pícolo |
 
 ------
 # Introdução
 <p align = "justify">
-Este documento possui a finalidade de detalhar os casos de uso de forma a definir cada ação que o usuário pode tomar dentro do fluxo do programa. Dessa forma é possível entender de forma geral todos os caminhos que o usuário pode tomar. 
+Este documento possui a finalidade de detalhar os casos de uso de forma a definir cada ação que o usuário pode tomar dentro do fluxo do programa. Dessa forma é possível entender de forma geral todos os caminhos que o usuário pode tomar.
 </p>
 
 # Índice
@@ -79,9 +82,9 @@ Este documento possui a finalidade de detalhar os casos de uso de forma a defini
 
 **Descrição:** Permite que novos usuários sejam cadastrados
 
-**Ator Primário:** Administrador 
+**Ator Primário:** Administrador
 
-**Pré-condições:** 
+**Pré-condições:**
  - O ator deve estar logado no sistema.
 
 **Pós-condição:**
@@ -126,7 +129,7 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 
 **Ator Primário:** Administrador.
 
-**Pré-Condições:** 
+**Pré-Condições:**
 - O usuário deve estar logado no sistema.
 
 **Pós-condições:**
@@ -136,7 +139,7 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 
     1. O caso de uso começa quando o usuário seleciona a opção "Usuários" no menu principal.  
     2. O sistema exibe uma lista com todos os usuários cadastrados no sistema.  
-    3. O caso de uso se encerra. 
+    3. O caso de uso se encerra.
 
 ## UC3 - Editar Usuário
 
@@ -144,7 +147,7 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 
 **Ator Primário:** Administrador.
 
-**Pré-condição:** 
+**Pré-condição:**
  - O ator deve estar logado no sistema.
 
 **Pós-condição:**
@@ -230,7 +233,7 @@ FA01 - O usuário cancela o procedimento
 
 **Ator Primário:** Administrador.
 
-**Pré-condição:** 
+**Pré-condição:**
  - O ator deve estar logado no sistema.
 
 **Pós-condição:**
@@ -278,11 +281,11 @@ O fluxo de exceção FE01 começa quando o ator busca por um usuário e os dados
 
 <br />
 
-**Descrição:** Permite que novas reuniões sejam marcadas. 
+**Descrição:** Permite que novas reuniões sejam marcadas.
 
-**Ator Primário:** Administradores. 
+**Ator Primário:** Administradores.
 
-**Pré-condições:** 
+**Pré-condições:**
  - O Ator deve estar autenticado no sistema.
 
 **Pós-condição:**
@@ -307,9 +310,9 @@ O fluxo principal começa quando o ator seleciona a opção de criar reunião.
 
 O fluxo de exceção FE01 começa o usuário tenta acessar a página de criação, mas não possui a permissão necessária.
 
-    1. O sistema retorna uma mensagem de erro ao usuário informando que este não possui a permissão necessária. 
+    1. O sistema retorna uma mensagem de erro ao usuário informando que este não possui a permissão necessária.
     2. O sistema passa para o 1° passo do fluxo principal.
-    
+
 <br />
 
 **Fluxo exceção FE02: Reunião já existente.**
@@ -339,9 +342,9 @@ O fluxo de exceção FE03 começa quando os tipos dos dados fornecidos pelo ator
 
 **Descrição:** Permite a visualização de reuniões que estão marcadas.  
 
-**Ator Primário:** Administrador e coordenadores. 
+**Ator Primário:** Administrador e coordenadores.
 
-**Pré-condições:** 
+**Pré-condições:**
  - O Ator deve estar autenticado no sistema.
 
 **Pós-condição:**
@@ -372,9 +375,9 @@ O fluxo principal começa quando o ator seleciona a opção de visualizar reuni�
 
 **Descrição:** Permite a visualização do histórico de reuniões.   
 
-**Ator Primário:** Administradores. 
+**Ator Primário:** Administradores.
 
-**Pré-condições:** 
+**Pré-condições:**
  - O Ator deve estar autenticado no sistema.
 
 **Pós-condição:**
@@ -395,7 +398,7 @@ O fluxo principal começa quando o ator seleciona a opção de abrir histórico 
 
 O fluxo de exceção FE01 começa o usuário tenta acessar a página de histórico, mas não possui a permissão necessária.
 
-    1. O sistema retorna uma mensagem de erro ao usuário informando que este não possui a permissão necessária. 
+    1. O sistema retorna uma mensagem de erro ao usuário informando que este não possui a permissão necessária.
     2. O sistema passa para o 1° passo do fluxo principal.
 
 <br />
@@ -411,13 +414,112 @@ O fluxo de exceção FE01 começa o usuário tenta acessar a página de históri
 [Clique aqui para voltar ao índice](#Índice)
 
 ## UC14 - Criar Formulário
+<br />
+
+**Descrição:** Este caso de uso permite a criação de um novo formulário.   
+
+**Ator Primário:** Administrador    
+
+**Pré-condições:**    
+
+- O administrador deve estar logado no sistema.    
+
+**Pós-condição:**    
+
+- Um novo formulário adicionado e o sistema retorna ao menu principal.    
+
+**Fluxo principal:**    
+
+    1. O administrador seleciona a opção de criar um novo formulário no menu principal.   
+    2. O sistema exibe a página de criação de formulário.   
+    3. O administrador fornece as informações requisitadas pelo sistema.   
+    4. O sistema realiza a validação dos dados. [Ver FE01].   
+    5. O sistema cadastra um novo formulário.   
+    6. O caso de uso se encerra.   
+<br />
+
+**Fluxo exceção FE01: Dados inválidos**   
+
+O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo administrador não são válidos.   
+
+    1. O sistema retorna uma mensagem de erro ao administrador, informando que os dados inseridos não são válidos.     
+    2. O sistema volta para o 3° passo do fluxo principal.
+
 
 ## UC15 - Visualizar Formulários
+  <br />
+
+    **Descrição:** Este caso de uso permite a visualização de formulários existentes.    
+
+    **Ator Primário:** Administrador e Coordenador     
+
+    **Pré-condições:**   
+
+    - O usuário deve estar autenticado no sistema.    
+
+    **Pós-condição:**    
+
+    - O sistema deve mostrar todos os formulários existentes.    
+
+    **Fluxo principal:**    
+
+        1. O caso de uso começa quando o usuário seleciona a opção de visualizar formulários.     
+        2. O sistema exibe todos os formulários existentes. [Ver FE01][Ver PE01]    
+        3. O caso de uso se encerra.    
+    <br />
+
+    **Ponto de Extensão PE01: Editar Formulário**    
+
+    Extensão do caso de uso “Visualizar formulário”, que permite a edição de um formulário existente.   
+
+        1. O usuário preenche os campos que deseja atualizar.   
+        2. O sistema atualiza os campos preenchidos.     
+        3. O caso de uso se encerra.    
+
+    **Fluxo exceção FE01: Caso não exista nenhum formulário**    
+
+        1. O sistema retorna uma mensagem ao usuário, informando que não existem formulários cadastrados.    
+        2. O sistema passa para o 3° passo do fluxo principal.    
+
 
 ## UC16 - Editar Formulário
+<br />
+
+  **Descrição:** Este caso de uso permite a edição de um formulário existente.    
+
+  **Ator Primário:** Administrador     
+
+  **Pré-condições:**   
+
+  - O administrador deve estar autenticado no sistema.    
+
+  **Pós-condição:**    
+
+  - O sistema deve verificar e validar os novos dados.    
+
+  **Fluxo principal:**    
+
+      1. O caso de uso começa quando o administrador seleciona a opção de editar formulário.     
+      2. O sistema exibe a página de edição de formulário.    
+      3. O administrador realiza as alterações desejadas. [Ver FE01]   
+      4. O sistema atualiza as alterações feitas pelo administrador.   
+      5. O caso de uso se encerra.    
+<br />
+
+  **Fluxo exceção FE01: Dados inválidos**    
+
+O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo administrador não são válidos.   
+
+      1. O sistema retorna uma mensagem de erro, informando ao administrador que os dados inseridos não são válidos.    
+      2. O sistema passa para o 3° passo do fluxo principal.    
+
 
 ## UC17 - Remover Formulário
 
 ## UC18 - Visualizar Resultados
 
 ## UC19 - Responder Formulário
+
+
+
+[Clique aqui para voltar ao índice](#Índice)
