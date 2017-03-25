@@ -5,11 +5,12 @@
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 23/03/2017 | 0.0    | Criação do Documento | Breno Mariz       |
-| 23/03/2017 | 0.1    | UC8, UC9 UC12        | Romeu Carvalho    |
+| 23/03/2017 | 0.1    | UC8, UC9 e UC12      | Romeu Carvalho    |
 | 23/03/2017 | 0.2    | UC3 e UC5            | Clarissa Borges   |
 | 24/03/2017 | 0.3    | UC2 e UC4            | Felipe Hargreaves |
 | 24/03/2017 | 0.4    | UC14, UC15 e UC16    | Mariana Pícolo    |
-| 25/03/2017 | 0.5    | UC10, UC11, UC13     | Vitor Falcão      |
+| 25/03/2017 | 0.5    | UC10, UC11 e UC13    | Vitor Falcão      |
+| 25/03/2017 | 0.6    | UC1, UC6 e UC7       | Breno Mariz       |
 
 ------
 # Introdução
@@ -267,8 +268,107 @@ O fluxo de exceção FE01 começa quando o ator busca por um usuário e os dados
 
 ## UC6 - Efetuar Login
 
+[Clique aqui para voltar ao índice](#Índice)
+
+<br />
+
+**Descrição:** Permite que um usuário cadastrado efetue login no sistema.
+
+**Ator Primário:** Coordenador de curso.
+
+**Ator Secundário:** Administrador.
+
+**Pré-condições:**
+ - O ator deve estar cadastrado no sistema.
+
+**Pós-condição:**
+ - O usuário estará logado no sistema que exibirá a página inicial.
+
+**Fluxo principal:**
+
+O fluxo principal começa quando o ator acessa a página inicial do aplicativo sem estar logado no sistema.
+
+    1. O ator acessa a página inicial do aplicativo sem estar logado.
+    2. O sistema solicita os dados do usuário.
+    3. O ator fornece as informações requisitadas pelo sistema.
+    4. O sistema realiza a validação dos dados.[Ver FE01]
+    5. O sistema efetua o login do usuário.
+    6. O sistema confirma o login com sucesso.
+    7. O fluxo principal termina.
+
+<br />
+
+**Fluxo exceção FE01: Usuário não encontrado**
+
+O fluxo de exceção FE01 começa quando os dados fornecidos pelo ator não correspondem aos dados de um usuário já cadastrado.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que os dados fornecidos não correspondem a um usuário válido.
+    2. O sistema passa para o 2° passo do fluxo principal.
+
+<br />
+
 ## UC7 - Alterar Senha
 
+[Clique aqui para voltar ao índice](#Índice)
+
+<br />
+
+**Descrição:** Permite que um usuário logado no sistema altere a sua senha.
+
+**Ator Primário:** Coordenador de curso.
+
+**Ator Secundário:** Administrador.
+
+**Pré-condições:**
+ - O ator deve estar logado no sistema.
+
+**Pós-condição:**
+ - A senha do usuário será alterada no sistema.
+
+**Fluxo principal:**
+
+O fluxo principal começa quando o ator seleciona a opção de alterar senha no sistema.
+
+    1. O ator acessa a página de alteração de senha.
+    2. O sistema solicita os dados do ator.
+    3. O ator fornece as informações requisitadas pelo sistema.
+    4. O sistema realiza a validação dos dados.[Ver FE01]
+    5. O sistema solicita a nova senha do usuário.
+    6. O ator fornece a nova senha.
+    7. O sistema realiza a validação da nova senha.[Ver FE02]
+    8. O sistema solicita a repetição da nova senha do usuário.
+    9. O ator fornece a nova senha novamente.
+    10. O sistema confere a senha.[Ver FE03]
+    11. O sistema altera a senha do ator.
+    12. O sistema informa que a senha foi alterada.
+    13. O fluxo principal termina.
+
+<br />
+
+**Fluxo exceção FE01: Dados incorretos**
+
+O fluxo de exceção FE01 começa quando os dados fornecidos pelo ator não correspondem aos dados associados a sua conta.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que os dados fornecidos não correspondem aos dados associados a sua conta.
+    2. O sistema passa para o 2° passo do fluxo principal.
+
+<br />
+
+**Fluxo exceção FE02: Senha inválida**
+
+O fluxo de exceção FE02 começa quando a nova senha fornecidos pelo ator é inválida.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando a nova senha fornecidos pelo ator é inválida.
+    2. O sistema passa para o 5° passo do fluxo principal.
+
+<br />
+
+**Fluxo exceção FE03: Repetição da nova senha incorreta**
+
+O fluxo de exceção FE02 começa quando a nova senha fornecidos pelo ator não é repetida corretamente.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando a nova senha fornecidos pelo ator não foi repetida corretamente.
+    2. O sistema passa para o 5° passo do fluxo principal.
 
 <br />
 <br />
