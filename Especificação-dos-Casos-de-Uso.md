@@ -5,7 +5,7 @@
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 23/03/2017 | 0.0    | Criação do Documento | Breno Mariz       |
-| 23/03/2017 | 0.1    | UC2 e UC4            | Felipe Hargreaves |
+| 24/03/2017 | 0.1    | UC2 e UC4            | Felipe Hargreaves |
 
 ------
 # Introdução
