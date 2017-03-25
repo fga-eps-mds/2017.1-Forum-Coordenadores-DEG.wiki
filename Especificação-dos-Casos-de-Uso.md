@@ -447,39 +447,39 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 
 
 ## UC15 - Visualizar Formulários
-  <br />
+ <br />
 
-    **Descrição:** Este caso de uso permite a visualização de formulários existentes.    
+**Descrição:** Este caso de uso permite a visualização de formulários existentes.  
+  
+**Ator Primário:** Administrador e Coordenador     
 
-    **Ator Primário:** Administrador e Coordenador     
+**Pré-condições:**   
 
-    **Pré-condições:**   
+   - O usuário deve estar autenticado no sistema.    
 
-    - O usuário deve estar autenticado no sistema.    
+**Pós-condição:**    
 
-    **Pós-condição:**    
+   - O sistema deve mostrar todos os formulários existentes.    
 
-    - O sistema deve mostrar todos os formulários existentes.    
+**Fluxo principal:**    
 
-    **Fluxo principal:**    
+     1. O caso de uso começa quando o usuário seleciona a opção de visualizar formulários.     
+     2. O sistema exibe todos os formulários existentes. [Ver FE01][Ver PE01]    
+     3. O caso de uso se encerra.    
+ <br />
 
-        1. O caso de uso começa quando o usuário seleciona a opção de visualizar formulários.     
-        2. O sistema exibe todos os formulários existentes. [Ver FE01][Ver PE01]    
-        3. O caso de uso se encerra.    
-    <br />
-
-    **Ponto de Extensão PE01: Editar Formulário**    
+**Ponto de Extensão PE01: Editar Formulário**    
 
     Extensão do caso de uso “Visualizar formulário”, que permite a edição de um formulário existente.   
 
-        1. O usuário preenche os campos que deseja atualizar.   
-        2. O sistema atualiza os campos preenchidos.     
-        3. O caso de uso se encerra.    
+      1. O usuário preenche os campos que deseja atualizar.   
+      2. O sistema atualiza os campos preenchidos.     
+      3. O caso de uso se encerra.    
 
-    **Fluxo exceção FE01: Caso não exista nenhum formulário**    
+**Fluxo exceção FE01: Caso não exista nenhum formulário**    
 
-        1. O sistema retorna uma mensagem ao usuário, informando que não existem formulários cadastrados.    
-        2. O sistema passa para o 3° passo do fluxo principal.    
+      1. O sistema retorna uma mensagem ao usuário, informando que não existem formulários cadastrados.    
+      2. O sistema passa para o 3° passo do fluxo principal.    
 
 
 ## UC16 - Editar Formulário
