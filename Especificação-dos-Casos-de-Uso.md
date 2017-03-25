@@ -5,10 +5,11 @@
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 23/03/2017 | 0.0    | Criação do Documento | Breno Mariz       |
-| 23/03/2017 | 0.1    | UC8, UC9 UC12         | Romeu Carvalho |
-| 23/03/2017 | 0.2    | UC3 e UC5            | Clarissa Borges |
+| 23/03/2017 | 0.1    | UC8, UC9 UC12        | Romeu Carvalho    |
+| 23/03/2017 | 0.2    | UC3 e UC5            | Clarissa Borges   |
 | 24/03/2017 | 0.3    | UC2 e UC4            | Felipe Hargreaves |
-| 24/03/2017 | 0.4    | UC14, UC15 e UC16    | Mariana Pícolo |
+| 24/03/2017 | 0.4    | UC14, UC15 e UC16    | Mariana Pícolo    |
+| 25/03/2017 | 0.5    | UC10, UC11, UC13     | Vitor Falcão      |
 
 ------
 # Introdução
@@ -363,8 +364,83 @@ O fluxo principal começa quando o ator seleciona a opção de visualizar reuni�
 <br />
 
 ## UC10 - Editar Reunião
+[Clique aqui para voltar ao índice](#Índice)
+
+<br />
+
+**Descrição:** Permite que o administrador edite as informações da reunião.
+
+**Ator Primário:** Administrador.
+
+**Pré-condições:**
+ - Estar autenticado no sistema como administrador.
+
+**Pós-condição:**
+ - Edição nas informações da reunião.
+
+**Fluxo principal:**
+O fluxo começa quando o coordenador está visualizando uma reunião.
+
+    1. O botão de edição é pressionado.
+    2. Acesso à página de edição da reunião.
+    3. As edições são confirmadas. [Ver FE01]
+    4. Usuário redirecionado para página da reunião editada.
+    5. Mensagem de confirmação de sucesso de alteração.
+    6. Fim do fluxo principal.
+
+<br />
+
+**Fluxo exceção FE01: Edição Cancelada.**
+
+O fluxo de exceção FE01 caso as edições feitas pelo ator sejam canceladas ao invés de confirmadas.
+
+    1. Não há atualização no sistema.
+    2. Mensagem falando que houve cancelamento das alterações.
+    3. Retorno à página da reunião.
+    4. Fim do fluxo principal.
+
+<br />
+<br />
 
 ## UC11 - Remover Reunião
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<br />
+
+**Descrição:** Permite que o administrador remova a reunião do sistema.
+
+**Ator Primário:** Administrador.
+
+**Pré-condições:**
+ - Estar autenticado no sistema como administrador.
+
+**Pós-condição:**
+ - Exclusão da reunião.
+
+**Fluxo principal:**
+O fluxo começa quando o administrador está visualizando uma reunião.
+
+    1. O administrador aperta o botão de edição.
+    2. A página para edição da reunião é acessada.
+    3. Botão de exclusão pressionado. [Ver FE01]
+    4. Sistemas atualizados com novas informações.
+    5. Usuário redirecionado para página de visualização de reuniões.
+    6. Mensagem de confirmação de sucesso na exclusão de reunião.
+    7. Fim do fluxo principal.
+
+<br />
+
+**Fluxo exceção FE01: Exclusão Cancelada.**
+
+O fluxo de exceção FE01 caso a exclusão seja cancelada ao invés de confirmada.
+
+    1. Retorno à página da reunião.
+    2. Mensagem de confirmação do cancelamento.
+    3. Fim do fluxo principal.
+
+<br />
+<br />
 
 ## UC12 - Listar Reuniões
 
@@ -405,6 +481,40 @@ O fluxo de exceção FE01 começa o usuário tenta acessar a página de históri
 <br />
 
 ## UC13 - Confirmar Presença
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<br />
+
+**Descrição:** Permite que o usuário confirme presença em uma reunião.
+
+**Ator Primário:** Coordenador de Graduação.
+
+**Pré-condições:**
+ - Estar autenticado no sistema.
+
+**Pós-condição:**
+ - Coordenador confirmado na reunião.
+
+**Fluxo principal:**
+O fluxo começa quando o coordenador está visualizando uma reunião.
+
+    1. O sistema verifica a situação do usuário em relação à reunião. [Ver FE01]
+    2. O coordenador confirma a presença.
+    3. O sistema atualiza as informações.
+    4. Botão de confirmação altera estado para selecionado.
+    5. Mensagem de confirmação de que presença foi confirmada.
+    6. Fim do fluxo principal.
+
+<br />
+
+**Fluxo exceção FE01: Coordenador Já Confirmado.**
+
+O fluxo de exceção FE01 acontece caso o coordenador já tenha se confirmado anteriormente à reunião selecionada.
+
+    1. A página da reunião se mantém com o botão de confirmação já selecionado.
+    2. Mantém na página de reunião.
+    3. Fim do fluxo principal.
 
 <br />
 <br />
