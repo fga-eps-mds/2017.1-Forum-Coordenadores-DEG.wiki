@@ -4,7 +4,8 @@
 
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
-| 23/03/2017 | 0.0    | Criação do Documento | Breno Mariz |
+| 23/03/2017 | 0.0    | Criação do Documento | Breno Mariz       |
+| 23/03/2017 | 0.1    | UC2 e UC4            | Felipe Hargreaves |
 
 ------
 # Introdução
@@ -121,6 +122,22 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 
 ## UC2 - Listar Usuários
 
+**Descrição:** Esse caso de uso exibe a relação de todos os usuários cadastrados no sistema.
+
+**Ator Primário:** Administrador.
+
+**Pré-Condições:** 
+- O usuário deve estar logado no sistema.
+
+**Pós-condições:**
+- O sistema deve exibir a relação de todos os usuários cadastrados.
+
+**Fluxo Principal:**
+
+    1. O caso de uso começa quando o usuário seleciona a opção "Usuários" no menu principal.  
+    2. O sistema exibe uma lista com todos os usuários cadastrados no sistema.  
+    3. O caso de uso se encerra. 
+
 ## UC3 - Editar Usuário
 
 **Descrição:** Permite que os dados de um usuário sejam editados.
@@ -171,6 +188,41 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 <br />
 
 ## UC4 - Remover Usuário
+
+**Descrição:** Este caso de uso remove do sistema o usuário selecionado e toda informação relacionada a ele.
+
+**Ator Primário:** Administrador.
+
+**Pré-Condições:**
+* O usuário deve estar logado no sistema;  
+* O usuário deve estar na exibição de listagem de usuários (Ver PE01).  
+
+**Pós-Condições**
+* O sistema retornará à exibição de listagem de usuários.
+* As informações do usuário selecionado não existem mais no banco de dados.
+
+**Fluxo Principal:**
+
+    1. O caso de uso é iniciado quando o usuário seleciona a opção "Remover" referente a um usuário do sistema.  
+    2. O sistema exibe uma janela de confirmação. (Ver FA01)
+    3. O usuário selecionado é removido do sistema.
+    4. O sistema retorna para a listagem de usuários, já não exibindo o usuário removido.
+    5. O caso de uso termina.
+
+**Fluxos Alternativos:**
+
+FA01 - O usuário cancela o procedimento
+
+    1. Na janela de confirmação o usuário seleciona a opção "Cancelar".  
+    2. O sistema retorna para a listagem de usuários.  
+    3. As informações do usuário selecionado permanecem no sistema.  
+    4. O caso de uso é encerrado.  
+
+**Pontos de Extensão:**
+
+* PE01 - Listar Usuários
+
+    Para selecionar a opção de remoção e o caso de uso ser realizado, deverá ser extendido o caso de uso UC2 - Listar Usuários.
 
 ## UC5 - Visualizar Usuário
 
