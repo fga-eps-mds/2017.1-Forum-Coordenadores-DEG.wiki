@@ -4,6 +4,7 @@
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 16/03/2017 | 0.0    | Criação do Documento | Felipe Hargreaves |
 | 21/03/2017 | 1.0    | Documento de Visão   |     Equipe MDS    |
+| 26/03/2017 | 1.1    | Referências   |     Mariana Pícolo    |
 
 ------
 ## Índice
@@ -36,7 +37,13 @@ A aplicação proposta permite auxiliar a integração e comunicação entre os 
 * DEG - Decanato de Ensino de Graduação
 * UnB - Universidade de Brasília
 
-### 1.4 Visão Geral
+### 1.4 Referências
+<p align="justify">
+
+IBM. Documento de Visão. A Estrutura de Tópicos do Documento de Visão. Disponível em: <https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_4.0.0/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html>. Acesso em 18 março de 2017.
+</p>
+
+### 1.5 Visão Geral
 <p align="justify">
 O documento será organizado de forma a detalhar as características do <i>software</i> proposto, descrevendo as motivações para sua construção e suas partes envolvidas. Além disso, especifica os recursos a serem utilizados e lista possíveis dificuldades para a implementação do projeto.  
 </p>
