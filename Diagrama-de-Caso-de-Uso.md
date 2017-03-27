@@ -4,4 +4,4 @@
 | 24/03/2017 | 1.0    | Update do Documente | Equipe MDS e GPP |
 
 # Fórum de Coordenadores DEG - UnB
-![](http://imgur.com/WjWQIEl.jpeg)
+![](imagens/diagrama_de_casos_de_uso.jpeg)

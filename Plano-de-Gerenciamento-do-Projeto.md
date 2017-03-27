@@ -27,21 +27,36 @@
 
 <p align="justify">Os métodos tradicionais de desenvolvimento são focados na geração de documentos sobre o projeto em questão e está interessado em processos e ferramentas. Já os métodos ágeis focam as atenções na constante entrega do produto e nas interações entre os indivíduos. A metodologia ágil tem como principais objetivos promover a interação contínua entre o cliente e a equipe do projeto e adaptação contínua a mudanças, com o intuito de tornar a comunicação mais rápida e a troca de informações mais concisas, visando a melhoria constante no processo, para alcançar os objetivos mais rapidamente, evitar falhas no meio do processo e aumentar a produtividade.</p>
 
-# 2. Adaptação ao PMBOK
+# 2. Linha de Base do Escopo
 
-# 3. Plano de Gerenciamento de Mudanças
+<p align="justify">A aplicação Fórum Coordenadores DEG será desenvolvida para dispositivos com sistemas Android e iOS, utilizando a liguagem C# para desenvolvimento do backend, axml para desenvolvimento do frontend e SQL para desenvolvimento do banco de dados. Para dispositivos Android, a aplicação poderá ser utilizada a partir da versão 4.4(KitKat), API 15; para dispositivos iOS, a aplicação estará disponível para dispositivos a partir da versão 9.3.</p>
+<p align="justify">Para o escopo do projeto, serão desenvolvidas as seguintes funcionalidades:</p>
 
-# 4. Plano de Gerenciamento de Configuração
+* Gerenciamento de Usuários
+* Gerenciamento de Fóruns
+* Gerenciamento de Formulários
 
-# 5. Integridade das Linhas de Base
+<p align="justify">Para um melhor entendimento da cronologia como a aplicação será realizada, a imagem abaixo apresenta a Estrutura Analítica do Projeto:</p>
 
-# 6. Linha de Base do Escopo
+![](imagens/eap.png)
 
-# 7. Linha de Base do Cronograma
+# 3. Linha de Base do Cronograma
 
-# 8. Linha de Base de Custo
+<p align="justify"></p>
 
-# 9. Planos de Gerenciamento
+# 4. Linha de Base de Custo
+
+<p align="justify"></p>
+
+# 5. Plano de Gerenciamento de Configuração
+
+<p align="justify"></p>
+
+# 6. Plano de Gerenciamento de Mudanças
+
+<p align="justify"></p>
+
+# 7. Planos de Gerenciamento
 
 * [Plano de Gerenciamento de Configuração]()
 * [Plano de Gerenciamento das Comunicações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-das-Comunica%C3%A7%C3%B5es)
