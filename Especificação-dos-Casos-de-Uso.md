@@ -11,6 +11,7 @@
 | 24/03/2017 | 0.4    | UC14, UC15 e UC16    | Mariana Pícolo    |
 | 25/03/2017 | 0.5    | UC10, UC11 e UC13    | Vitor Falcão      |
 | 25/03/2017 | 0.6    | UC1, UC6 e UC7       | Breno Mariz       |
+| 27/03/2017 | 0.7    | UC17, UC18 e UC19    | Arthur Assis      |
 
 ------
 # Introdução
@@ -724,12 +725,124 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
       2. O sistema passa para o 3° passo do fluxo principal.    
 
 
-## UC17 - Remover Formulário
+## UC17 - Remover Formulários
+[Clique aqui para voltar ao índice](#Índice)
+ <br />
+
+**Descrição:** Permite a remoção de formularios do sistema.
+
+**Ator Primário:** Administrador.
+
+**Pré-Condições:**
+
+- O ator deve estar logado no sistema;  
+-O ator deve estar na exibição de listagem de formulários (Ver PE01).  
+
+**Pós-Condições**
+
+-O sistema retornará à exibição de listagem de formulários.
+-As informações do formulário selecionado não existem mais no banco de dados.
+
+**Fluxo Principal:**
+
+    1. O caso de uso é iniciado quando o usuário seleciona a opção "Remover" referente a um formulário do sistema.  
+    2. O sistema exibe uma janela de confirmação. (Ver FE01)
+    3. O formulário selecionado é removido do sistema.
+    4. O sistema retorna para a listagem de formulários, já não exibindo o formulário removido.
+    5. O caso de uso termina.  
+
+**Ponto de Extensão PE01:  Listar Usuários**
+
+    Para selecionar a opção de remoção e o caso de uso ser realizado, deverá ser extendido o caso de uso UC16 - Visualizar formulários.
+
+**Fluxo exceção FE01: O usuário cancela o procedimento**
+
+    1. Na janela de confirmação o ator seleciona a opção "Cancelar".  
+    2. O sistema retorna para a listagem de formulários.  
+    3. As informações do formulário selecionado permanecem no sistema.  
+    4. O caso de uso é encerrado.
+
 
 ## UC18 - Visualizar Resultados
+[Clique aqui para voltar ao índice](#Índice)
 
-## UC19 - Responder Formulário
+**Descrição:** Este caso de uso permite a visualização de extatisticas a repeito dos formulários respondidos.  
+  
+**Ator Primário:** Administrador e Coordenador     
 
+**Pré-condições:**   
+
+   - O usuário deve estar autenticado no sistema.    
+
+**Pós-condição:**    
+
+   - O sistema deve mostrar todos os formulários existentes.    
+
+**Fluxo principal:**    
+
+     1. O caso de uso começa quando o usuário seleciona a opção de visualizar "Resultados" referente a um formulário do sistema.     
+     2. O sistema exibe todos os graficos com estatisticas referente aos dados do formulario. [Ver FE01]
+     3. O caso de uso se encerra.    
+ <br />
+
+**Fluxo exceção FE01: Caso niguém tenha respondido o formulário**    
+
+      1. O sistema retorna uma mensagem ao usuário, informando que o formulario ainda nao foi respondido.    
+      2. O sistema passa para o 3° passo do fluxo principal.  
+**Pontos de Extensão:**
+
+* PE01 - Listar Usuários
+
+    Para selecionar a opção de visualizar resultados e o caso de uso ser realizado, deverá ser extendido o caso de uso UC16 - Visualizar formulários.
+
+
+## UC19 - Criar Reunião
+[Clique aqui para voltar ao índice](#Índice)
+<br />
+
+**Descrição:** Permite que o usuario responda questões de um formulário.
+
+**Ator Primário:** Administradore e Coordenador.
+
+**Pré-condições:**
+ - O Usuário deve estar autenticado no sistema.
+- O Usuário deve ter escolhido um formulário para responder.
+
+**Pós-condição:**
+ - As respostas do Usuário serão salvas no sistema.
+
+**Fluxo principal:**
+
+O fluxo principal começa quando o ator seleciona a opção de criar reunião.
+
+    1. O caso de uso começa quando o usuário seleciona a opção de visualizar "Responder" referente a um formulário do sistema.
+    2. O usuário acessa a página de resposta de formulario[Ver FE01].
+    3. O usuário fornece as informações requisitadas pelo sistema.
+    4. O sistema realiza a validação dos dados. [Ver FE02].
+    5. O sistema cria uma nova reunião.
+    6. O sistema confirma a criação com sucesso.
+    7. O fluxo principal termina.
+
+
+<br />
+
+**Fluxo exceção FE01: Formulário já respondido.**
+
+O fluxo de exceção FE01 começa quando os dados fornecidos pelo usuário correspondem aos dados de uma reunião já cadastrada.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que esse formulário já foi respondido.
+    2. O sistema passa para o 7° passo do fluxo principal.
+<br />
+
+**Fluxo exceção FE02: Dados Inválidos.**
+
+O fluxo de exceção FE02 começa quando os tipos dos dados fornecidos pelo usuário não são válidos.
+
+    1. O sistema retorna uma mensagem de erro ao usuário informando que os dados inseridos não são válidos.
+    2. O sistema passa para o 3° passo do fluxo principal.
+
+<br />
+<br />
 
 
 [Clique aqui para voltar ao índice](#Índice)
