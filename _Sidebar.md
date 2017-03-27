@@ -8,7 +8,7 @@
 ### Gerenciamento do Projeto
 
 * [:white_check_mark: Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Termo-de-Abertura-de-Projeto)
-* [:x: Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-do-Projeto)
+* [:white_check_mark: Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-do-Projeto)
   * [:white_check_mark: EAP](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Estrutura-Analitica-de-Projeto)
 * [:white_check_mark: Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 * [:x: Plano de Gerenciamento de Mudanças]()
