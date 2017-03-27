@@ -2,8 +2,8 @@
 
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
-| 27/03/2017 |   1.0    |      Início do documento    |  Vitor Falcão |
-| 27/03/2017 |   2.0    |      Suportabilidade, Restrições de Design e Interfaces    |  Vitor Falcão |
+| 27/03/2017 |   0.0    |      Início do documento    |  Vitor Falcão |
+| 27/03/2017 |   0.1    |      Suportabilidade, Restrições de Design e Interfaces    |  Vitor Falcão |
 
 ----
 [1. Introdução](#1-introdução)  
