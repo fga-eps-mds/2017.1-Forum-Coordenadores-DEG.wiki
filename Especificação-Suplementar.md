@@ -3,6 +3,7 @@
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 27/03/2017 |   1.0    |      Início do documento    |  Vitor Falcão |
+| 27/03/2017 |   2.0    |      Suportabilidade, Restrições de Design e Interfaces    |  Vitor Falcão |
 
 ----
 [1. Introdução](#1-introdução)  
@@ -50,26 +51,26 @@
 ### 3. Suportabilidade
 #### 3.1 Suportabilidade para _Android_
 
-<p align = "justify">
+<p align = "justify"> Para que o aplicativo aproveite de um bom funcionamento em sistemas Android deve ser executado em Android 4.4 ou superior.
 
 #### 3.2. Suportabilidade para _iOS_
 
-<p align = "justify">
+<p align = "justify"> Para que o aplicativo aproveite de um bom funcionamento em sistemas iOS deve ser executado em iOS 9 ou superior.
 
 <br>
 
 ### 4. Restrições de Design
 #### 4.1 Compatibilidade
 
-<p align = "justify">
+<p align = "justify"> O aplicativo terá de ter um sistema compátivel com os dois sistemas operacionais mobile definidos na arquitetura.
 
 #### 4.2. Aparência Geral
 
-<p align = "justify">
+<p align = "justify"> O aplicativo deve possuir uma navegação intuitiva e que seja o mais trivial possível para abranger os usuários que não tem afinidade com este tipo de tecnologia.
 
 #### 4.3. Economia de Recursos
 
-<p align = "justify">
+<p align = "justify"> O software deve ser leve, economizando processamento, tempo e bateria do celular. Isso é de extrema importância tendo em vista ser um aplicativo de tempo de uso rápido e que pode vir a ser utilizado várias vezes ao dia.
 
 <br>
 
@@ -78,8 +79,13 @@
 #### 5.1 Interfaces do usuário
 
 #### 5.2 Interfaces de *hardware*
+* Celulares Smartphones
 
 #### 5.3 Interfaces de *software*
+* Sistema Android 4.4 (KitKat) ou superior.
+* Sistema Mobile iOS 9 ou superior.
+* Xamarin
+* Visual Studio Community
 
 <br>
 
