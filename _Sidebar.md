@@ -31,7 +31,7 @@
 * [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Documento-de-Vis%C3%A3o)
 * [Diagrama de Caso de Uso](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Diagrama-de-Caso-de-Uso)
   * [Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
-* [Documento de Arquitetura]()
+* [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Documento-de-Arquitetura)
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [Especificação dos Casos de Teste]()
 * [Relatório de Execução dos Testes]()
