@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 18/03/2017 | 1.0 | Elaboração Inicial | Thiago Moreira |
+| 27/03/2017 | 1.1 | Edição das Linhas de Base do Projeto | Lucas Rufino |
 
 ## Sumário
 
@@ -49,7 +50,7 @@
 
 # 4. Linha de Base de Custo
 
-<p align="justify"></p>
+<p align="justify">O projeto é dividido primeiramente em iterações fixas, podendo estas variarem durante a segunda entrega do projeto. Porém, a quantidade de membros do projeto e as horas semanais gastas por cada um desses membros deverá ser constante durante todo o projeto, a linha de base dos custos é uma reta crescente, apresentada na imagem abaixo.</p>
 
 # 5. Planos de Gerenciamento
 
