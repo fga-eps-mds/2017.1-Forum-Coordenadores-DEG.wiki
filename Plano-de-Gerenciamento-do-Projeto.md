@@ -42,23 +42,19 @@
 
 # 3. Linha de Base do Cronograma
 
-<p align="justify"></p>
+<p align="justify">O modelo de cronograma utilizado será semelhante ao representado pelas imagens abaixo:</p>
+
+[![](imagens/cronograma1.jpg)](imagens/cronograma1.jpg)
+[![](imagens/cronograma2.jpg)](imagens/cronograma2.jpg)
 
 # 4. Linha de Base de Custo
 
 <p align="justify"></p>
 
-# 5. Plano de Gerenciamento de Configuração
-
-<p align="justify"></p>
-
-# 6. Plano de Gerenciamento de Mudanças
-
-<p align="justify"></p>
-
-# 7. Planos de Gerenciamento
+# 5. Planos de Gerenciamento
 
 * [Plano de Gerenciamento de Configuração]()
+* [Plano de Gerenciamento de Mudanças]()
 * [Plano de Gerenciamento das Comunicações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-das-Comunica%C3%A7%C3%B5es)
 * [Plano de Gerenciamento de Cronograma]()
 * [Plano de Gerenciamento de Escopo]()
