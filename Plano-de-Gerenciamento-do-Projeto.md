@@ -38,7 +38,7 @@
 
 <p align="justify">Para um melhor entendimento da cronologia como a aplicação será realizada, a imagem abaixo apresenta a Estrutura Analítica do Projeto:</p>
 
-![](imagens/eap.png)
+[![](imagens/eap.png)](imagens/eap.png)
 
 # 3. Linha de Base do Cronograma
 
