@@ -46,9 +46,56 @@
 ### 4.1 Atores
 <p align ="justify">
 
-### 4.2 Diagrama de Casos de uso
+#### 4.1.1 Administrador
+Este ator representa os funcionários técnicos do DEG, responsáveis pelo controle de dados do aplicativo. Suas atribuições incluem a manutenção de coordenadores cadastrados no sistema e a criação de fóruns e formulários.
+
+#### 4.1.2 Coordenador de Graduação
+Este ator representa os coordenadores de cursos de graduação da UnB, que usarão a aplicação para se organizarem em relação às datas e tópicos dos fóruns. Além disso, responderão via aplicativo aos formulários apresentados durante a realização de cada fórum. Não possuem acesso às funções administrativas do sistema.
+
+### 4.2 Diagrama de casos de uso
+
+[![](imagens/casos-de-uso.png)](imagens/casos-de-uso.jpeg)
 
 ### 4.3 Descrição dos Casos de uso
+
+#### **4.3.1 Cadastrar Usuário**
+Este caso de uso permite o cadastro de novos usuários no sistema, salvando suas informações no respectivo banco de dados.
+#### **4.3.2 Listar Usuários**
+Usado apenas por administradores, este caso de uso permite a visualização de todos os usuários cadastrados no sistema.
+#### **4.3.3 Editar Usuário**
+Usado apenas por administradores, este caso de uso permite a edição de informações previamente registradas de um usuário.
+#### **4.3.4 Remover Usuário**
+Usado apenas por administradores, este caso de uso permite a remoção de um usuário do sistema, com todas as informações associadas a ele.
+#### **4.3.5 Visualizar Usuário**
+Este caso de uso permite a visualização detalhada de dados de um usuário específico.
+#### **4.3.6 Efetuar login**
+Este caso de uso permite que um usuário cadastrado acesse o sistema.
+#### **4.3.7 Alterar senha**
+Este caso de uso permite a um usuário alterar sua senha de acesso.
+#### **4.3.8 Criar fórum**
+De uso exclusivo dos administradores, permite a criação de um novo fórum, especificando seu tópico, data e pautas. 
+#### **4.3.9 Visualizar fórum**
+Permite a qualquer usuário do sistema visualizar os fóruns marcados e suas respectivas informações.
+#### **4.3.10 Editar fórum**
+Permite a um administrador editar informações referentes ao fórum agendado.
+#### **4.3.11 Remover fórum**
+Permite a um administrador remover do sistema um fórum, com todos os dados associados ao mesmo.
+#### **4.3.12 Listar fóruns**
+De uso apenas administrativo, exibe uma lista com o histórico de fóruns realizados.
+#### **4.3.13 Confirmar presença**
+De uso exclusivo dos coordenadores de curso, permite confirmar a presença no próximo fórum agendado.
+#### **4.3.14 Criar formulário**
+Utilizado apenas por administradores, permite a criação de um novo formulário a ser respondido pelos coordenadores durante a execução do fórum.
+#### **4.3.15 Visualizar formulários**
+Este caso de uso permite a visualização de formulários existentes.
+#### **4.3.16 Editar formulário**
+Permite a um administrador editar as informações referentes a um formulário existente.
+#### **4.3.17 Remover formulário**
+Permite a um administrador remover um formulário do sistema.
+#### **4.3.18 Visualizar resultados**
+Permite aos usuários visualizar os dados coletados na realização do último formulário.
+#### **4.3.19 Responder formulário**
+Permite aos coordenadores de curso responder durante o fórum um formulário criado previamente.
 
 <br>
 
