@@ -1,8 +1,9 @@
 ### Histórico de Revisões
 
-|    Data    |  Versão  |          Descrição          |     Autor     |
-|:----------:|:--------:|:---------------------------:|:-------------:|
-| 27/03/2017 |   0.0    |      Início do documento    |  Vitor Falcão |
+|    Data    |  Versão  |          Descrição          |       Autor       |
+|:----------:|:--------:|:---------------------------:|:-----------------:|
+| 27/03/2017 |   0.0    |      Início do documento    |  Vitor Falcão     |
+| 27/03/2017 |   0.1    |     Visão de Casos de Uso   | Felipe Hargreaves |
 
 -----
 
