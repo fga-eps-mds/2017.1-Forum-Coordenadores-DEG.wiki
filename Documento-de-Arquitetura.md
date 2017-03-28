@@ -4,6 +4,8 @@
 |:----------:|:--------:|:---------------------------:|:-----------------:|
 | 27/03/2017 |   0.0    |      Início do documento    |  Vitor Falcão     |
 | 27/03/2017 |   0.1    |     Visão de Casos de Uso   | Felipe Hargreaves |
+| 27/03/2017 |   0.2    |     Tamanho e Desempenho   | Romeu Carvalho |
+| 27/03/2017 |   0.3    |    Introdução  | Mariana Pícolo |
 
 -----
 
@@ -17,20 +19,27 @@
 
 ------------------------------------
 
+
 ## 1. Introdução
 ### 1.1 Finalidade
 <p align ="justify">
+Esse documento tem como propósito apresentar e descrever a arquitetura do sistema, para isso serão detalhadas as diversas subdivisões do projeto, fornecendo informações sobre as decisões arquiteturais tomadas em relação ao software. Objetivando facilitar a compreensão, o desenvolvimento, a manutenção e a evolução do mesmo.   
+</p>
 
 ### 1.2 Escopo
 <p align = "justify">
+Este documento descreve a arquitetura do aplicativo “Fórum de Coordenadores DEG – UnB”, seus requisitos, restrições, representações arquiteturais e metas.
+</p>
 
-
-### 1.3 Definições, Acrônimos e Abreviações  
-<p align = "justify">
-
+### 1.3 Definições, Acrônimos e Abreviações    
+ - MVC - _Model_, _View_, _Controller_.
     
 ### 1.4 Referências      
-<p align = "justify">  
+<p align = "justify"> 
+
+Funpar.<a href="http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm"> Documento de Arquitetura de Software. </a> 
+ Acesso em 27 de março de 2017.  
+</p> 
 
 ## 2. Representação da Arquitetura
 
@@ -126,9 +135,9 @@ Permite aos coordenadores de curso responder durante o fórum um formulário cri
 
 ## 6. Tamanho e Desempenho
 
-<p align ="justify">A aplicação não deve ocupar muito espaço no armazenamento do smartphone do usuário, pois não possui funcionalidades que exigem demasiado poder de processamento, que por consequência aumentaria o consumo de bateria. Por ser considerada “leve”, deve fluir sem travamentos, e consumir o mínimo de dados móveis possível, em qualquer smartphone Android ou iOS.
+<p align ="justify">A aplicação não deve ocupar muito espaço no armazenamento do <i>smartphone</i> do usuário, pois não possui funcionalidades que exigem demasiado poder de processamento, que por consequência aumentaria o consumo de bateria. Por ser considerada “leve”, deve fluir sem travamentos, e consumir o mínimo de dados móveis possível, em qualquer <i>smartphone</i> <i>Android</i> (versão 4.4+) ou <i>iOS</i> (versão 9+).
 
-<br>
+</p>
 
 ## 7. Qualidade  
 
