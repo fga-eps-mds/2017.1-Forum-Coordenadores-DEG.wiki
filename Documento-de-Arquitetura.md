@@ -23,7 +23,6 @@
 ### 1.2 Escopo
 <p align = "justify">
 
-<br>
 
 ### 1.3 Definições, Acrônimos e Abreviações  
 <p align = "justify">
@@ -31,10 +30,6 @@
     
 ### 1.4 Referências      
 <p align = "justify">  
-
- 
-### 1.5 Visão Geral   
-<p align = "justify">     
 
 ## 2. Representação da Arquitetura
 
