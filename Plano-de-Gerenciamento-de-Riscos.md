@@ -24,7 +24,7 @@
 
 [2.1.1.4 Externo](#2114-externo)
 
-[2.1.2 SWOT (Forças, Fraquezas, Oportunidades e Ameaças)](#)
+[2.1.2 SWOT (Forças, Fraquezas, Oportunidades e Ameaças)](#swot-for%C3%A7as-fraquezas-oportunidades-e-amea%C3%A7as)
 
 [3. Análise dos Riscos](#3-análise-dos-riscos)
 
