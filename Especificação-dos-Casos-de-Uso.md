@@ -729,19 +729,19 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 [Clique aqui para voltar ao índice](#Índice)
  <br />
 
-**Descrição:** Permite a remoção de formularios do sistema.
+**Descrição:** Permite a remoção de formulários do sistema.
 
 **Ator Primário:** Administrador.
 
 **Pré-Condições:**
 
 - O ator deve estar logado no sistema;  
--O ator deve estar na exibição de listagem de formulários (Ver PE01).  
+- O ator deve estar na exibição de listagem de formulários (Ver PE01).  
 
 **Pós-Condições**
 
--O sistema retornará à exibição de listagem de formulários.
--As informações do formulário selecionado não existem mais no banco de dados.
+- O sistema retornará à exibição de listagem de formulários.
+- As informações do formulário selecionado não existem mais no banco de dados.
 
 **Fluxo Principal:**
 
@@ -766,7 +766,7 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 ## UC18 - Visualizar Resultados
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Este caso de uso permite a visualização de extatisticas a repeito dos formulários respondidos.  
+**Descrição:** Este caso de uso permite a visualização de estatísticas à respeito dos formulários respondidos.  
   
 **Ator Primário:** Administrador e Coordenador     
 
@@ -780,14 +780,14 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 
 **Fluxo principal:**    
 
-     1. O caso de uso começa quando o usuário seleciona a opção de visualizar "Resultados" referente a um formulário do sistema.     
-     2. O sistema exibe todos os graficos com estatisticas referente aos dados do formulario. [Ver FE01]
+     1. O caso de uso começa quando o usuário seleciona a opção de visualizar "Resultados" referente à um formulário do sistema.     
+     2. O sistema exibe todos os gráficos com estatísticas referente aos dados do formulário. [Ver FE01]
      3. O caso de uso se encerra.    
  <br />
 
-**Fluxo exceção FE01: Caso niguém tenha respondido o formulário**    
+**Fluxo exceção FE01: Caso ninguém tenha respondido o formulário**    
 
-      1. O sistema retorna uma mensagem ao usuário, informando que o formulario ainda nao foi respondido.    
+      1. O sistema retorna uma mensagem ao usuário, informando que o formulário ainda não foi respondido.    
       2. O sistema passa para o 3° passo do fluxo principal.  
 **Pontos de Extensão:**
 
@@ -800,13 +800,13 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 [Clique aqui para voltar ao índice](#Índice)
 <br />
 
-**Descrição:** Permite que o usuario responda questões de um formulário.
+**Descrição:** Permite que o usuário responda questões de um formulário.
 
-**Ator Primário:** Administradore e Coordenador.
+**Ator Primário:** Administradores e Coordenador.
 
 **Pré-condições:**
  - O Usuário deve estar autenticado no sistema.
-- O Usuário deve ter escolhido um formulário para responder.
+ - O Usuário deve ter escolhido um formulário para responder.
 
 **Pós-condição:**
  - As respostas do Usuário serão salvas no sistema.
@@ -815,8 +815,8 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 
 O fluxo principal começa quando o ator seleciona a opção de criar reunião.
 
-    1. O caso de uso começa quando o usuário seleciona a opção de visualizar "Responder" referente a um formulário do sistema.
-    2. O usuário acessa a página de resposta de formulario[Ver FE01].
+    1. O caso de uso começa quando o usuário seleciona a opção de visualizar "Responder" referente à um formulário do sistema.
+    2. O usuário acessa a página de resposta de formulário. [Ver FE01].
     3. O usuário fornece as informações requisitadas pelo sistema.
     4. O sistema realiza a validação dos dados. [Ver FE02].
     5. O sistema cria uma nova reunião.
