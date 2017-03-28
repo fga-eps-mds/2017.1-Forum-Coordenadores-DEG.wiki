@@ -4,7 +4,7 @@
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 27/03/2017 |   0.0    |      Início do documento    |  Vitor Falcão |
 | 27/03/2017 |   0.1    |      Suportabilidade, Restrições de Design e Interfaces    |  Vitor Falcão |
-| 27/03/2017 |   0.1    |      Introdução e Usabilidade    |  Romeu Antunes |
+| 27/03/2017 |   0.2    |      Introdução e Usabilidade    |  Romeu Antunes |
 
 
 ----
