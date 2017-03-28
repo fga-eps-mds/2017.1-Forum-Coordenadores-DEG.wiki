@@ -14,7 +14,7 @@
 
 [2.1 Ferramenta](#21-ferramenta)
 
-[3. Precisão e unidades de medidas](#3-Precisão-e-unidades-de-medidas)
+[3. Precisão e unidades de medidas](#3-precisão-e-unidades-de-medidas)
 
 [4. Procedimentos organizacionais relacionados](#4-procedimentos-organizacionais-relacionados)
 
@@ -77,10 +77,10 @@
 <p align="justify"> &emsp;&emsp; Para esse projeto a medição será dada pelo gerenciamento do valor agregado (GVA). Tal gerenciamento indica se o projeto está atrasado ou adiantado com base no tempo. Sendo assim, se baseará pela variação do cronograma (SV ou <i>Schedule Variance</i>) e no índice de desempenho de prazos (SPI ou <i>Schedule Performance Index</i>).</p>
 
 <p align="justify"> &emsp;&emsp; A variação do cronograma é dada pela diferença entre o valor agregado (EV ou <i>Earned Value</i>) e o valor planejado (PV ou <i>Planned Value</i>).</p>
-<p align="center">$ SV = EV - PV $</p>
+<p align="center">SV = EV - PV</p>
 
 <p align="justify"> &emsp;&emsp; O índice de desempenho de prazos é dado pela razão entre o valor agregado e o valor planejado.</p>
-<p align="center">$ SPI = EV/PV $</p>
+<p align="center">SPI = EV/PV</p>
 
 ## 7. Cronograma
 
