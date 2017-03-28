@@ -50,11 +50,11 @@ assim como os requisitos relacionados à cada um e sua descrição.
 
 #### 2.1 Mensagens de Erro
 
-<p align = "justify"> 
+<p align = "justify"> Se o usuário tentar realizar uma ação inválida ou falha, o sistema deverá exibir mensagens de erro, com conteúdo suficiente para ajudá-lo a contornar o problema.
 
 #### 2.2 Facilidade de Uso
 
-<p align = "justify"> 
+<p align = "justify"> O aplicativo será intuitivo o suficiente para que possa ser utilizado sem nenhum tipo de treinamento especial.  A interatividade da aplicação permite facilitar com que o DEG consiga marcar reuniões entre os coordenadores da UnB, aumentando assim a representatividade dos cursos no fórum melhorando as tomadas de decisões do DEG.
 
 <br />
 
