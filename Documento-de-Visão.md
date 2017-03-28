@@ -40,7 +40,7 @@ A aplicação proposta permite auxiliar a integração e comunicação entre os 
 ### 1.4 Referências
 <p align="justify">
 IBM. <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_4.0.0/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html"> Documento de Visão. A Estrutura de Tópicos do Documento de Visão. </a> 
- Acesso em 18 março de 2017.
+ Acesso em 18 de março de 2017.
 </p>
 
 ### 1.5 Visão Geral
