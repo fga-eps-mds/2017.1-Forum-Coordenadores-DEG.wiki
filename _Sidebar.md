@@ -16,7 +16,7 @@
 * [:x: Plano de Gerenciamento de Cronograma]()
   * [:white_check_mark: Cronograma]()
 * [:white_check_mark: Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Escopo)
-* [:x: Plano de Gerenciamento de Riscos]()
+* [:white_check_mark: Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Riscos)
 * [:x: Plano de Gerenciamento de Custos]()
 * [:x: Plano de Gerenciamento de Aquisições]()
 * [:x: Plano de Gerenciamento de Qualidade]()
