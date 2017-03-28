@@ -126,7 +126,7 @@ Permite aos coordenadores de curso responder durante o fórum um formulário cri
 
 ## 6. Tamanho e Desempenho
 
-<p align ="justify">
+<p align ="justify">A aplicação não deve ocupar muito espaço no armazenamento do smartphone do usuário, pois não possui funcionalidades que exigem demasiado poder de processamento, que por consequência aumentaria o consumo de bateria. Por ser considerada “leve”, deve fluir sem travamentos, e consumir o mínimo de dados móveis possível, em qualquer smartphone Android ou iOS.
 
 <br>
 
