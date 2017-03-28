@@ -26,20 +26,25 @@
 ------------------------------------
 
 # 1. Introdução
+<p align="justify">
 O propósito deste artefato é formalizar a existência e criação do projeto Fórum de Coordenadores DEG. As informações presentes irão mostrar a descrição do projeto e proporcionar ao gerente a autoridade primordial para aplicar os corretos recursos organizacionais às atividades do mesmo, em uma visão de alto nível, relatando informações gerais acerca do projeto, tais como gerenciamento, partes interessadas, riscos e recursos. (PMBOK 5ª Edição, Cap. 4.1, pag. 66)
-
+</p>
 
 # 2. Descrição do Projeto
+<p align="justify">
 O Decanato de Ensino de Graduação (DEG) tem como missão supervisionar e coordenar o ensino de graduação da Universidade de Brasília (UnB). É responsável também pelo desenvolvimento de políticas estudantis de matrícula em disciplina, de avaliação de professor e de estágio que incentivem, garantam a qualidade do ensino e insiram os alunos no mercado de trabalho, criando condições que favoreçam a excelência do Ensino de Graduação na UnB e a formação de cidadãos socialmente responsáveis.
+</p>
 
 # 3. Propósito e justificativa do Projeto
+<p align="justify">
  Uma vez por mês, os coordenadores de todos os cursos da UnB se encontram para discutir a respeito de temas da gestão de cursos e propostas educacionais. A gerência macro de todos os coordenadores se dá pelo Decanato, que é composto pela reitora e por 8 decanos, onde cada decano tem uma funcionalidade específica e possui seu próprio decanato, e os decanos não se envolvem na parte técnica das reuniões, eles apenas levantam questões da parte conceitual e todas as pessoas que vão participar do evento e afins.
-
+<p align="justify">
  O problema enfrentado hoje para a realização das reuniões é a falta de uma unificação na comunicação dos coordenadores, pois os mesmos se comunicam por diversas maneiras e há uma dificuldade em promover um diálogo mais eficiente. A equipe de coordenação técnica dos decanatos é responsável por listar os coordenadores de cada curso e estabelecer as reuniões mensais. Eles possuem uma lista com o nome, matrícula e e-mail de cada coordenador. As reuniões são abertas para todos os coordenadores.
-
+<p align="justify">
  Em cada reunião, é entregue aos coordenadores um formulário, onde há campos para fala e afins em que eles poderão se expressar durante a reunião. Esse formulário segue uma metodologia desenvolvida pela empresa IDO, porém ela ainda não está completamente inserida no contexto da UnB.
-
+<p align="justify">
  A partir da problemática mostrada, viu-se a oportunidade de construir um software para unificar e automatizar o processo e organização das reuniões que ocorrem no Decanato. Com isso, em conversa com o cliente, viu-se também que seria interessante realizar toda essa organização por meio de uma aplicação mobile, e tanto a organização e definição das reuniões quanto a votação sobre temas, preenchimento de formulários e as demais atividades que ocorrem nas reuniões.
+</p>
 
 # 4. Requisitos de alto nível
 * O sistema será desenvolvido em plataforma mobile, sendo disponível para dispositivos Android e IOS;
@@ -53,22 +58,30 @@ As restições do presente projeto são:
 * Projeto restrito aos recursos de alunos e ferramentas da disciplina de GPP/MDS.
 
 # 6. Riscos do Projeto
+<p align="justify">
 O principais riscos do projeto são a capacitação técnica dos membros da equipe em relação às tecnologias utilizadas e a falta de recursos para o desenvolvimento do projeto.
 A distância em que o projeto será implantado e nossos respectivos clientes se encontram, juntamente com a disponibilidade dos mesmos para reuniões e afins é um fator de suma importância e um risco eminente ao projeto.
+<p/>
 
 # 7. Resumo do cronograma de marcos
-O projeto e seu cronograma seguem o planejamento da disciplina de Gerência de Projetos e Portifólios de _Software_. Sendo assim o projeto tem inicio no dia 07 de Março e termino no dia 04 de Julho de 2017, totalizando 119 dias de projeto. Tal período é demarcado por duas partes: a primeira sendo composta de 56 dias, onde o pruduto é desenvolvido com uma visão tradicional e ao termino desse período ocorre a entrega inicial do produto, e na segunda parte, composta de 63 dias, adota-se uma perspectiva ágil no desenvolvimento do projeto e ao final ocorrerá a entrega do produto final.
+<p align="justify">
+O projeto e seu cronograma seguem o planejamento da disciplina de Gerência de Projetos e Portifólios de <i>Software</i>. Sendo assim o projeto tem início no dia 07 de Março e término no dia 04 de Julho de 2017, totalizando 119 dias de projeto. Tal período é demarcado por duas partes: a primeira sendo composta de 56 dias, onde o produto é desenvolvido com uma visão tradicional e ao término desse período ocorre a entrega inicial do produto, e na segunda parte, composta de 63 dias, adota-se uma perspectiva ágil no desenvolvimento do projeto e ao final ocorrerá a entrega do produto final.
+<p/>
 
 # 8. Custo do Projeto
 ## 8.1 Recursos Humanos
+<p align="justify">
 O projeto se estenderá por 17 semanas, sendo 8 semanas para a primeira release, executada utilizando o Processo Unificado e 9 semanas para a segunda release, utilizando métodos ágeis.  
-Tendo como referência o [Relatório de Gestão da UnB (2015)](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf), o custo anual de um aluno do curso de Engenharia de Software é de R$ 11020,00. Assim, levando em consideração o tempo do projeto e a estimativa média de créditos anuais cursados pelos alunos, 48, e que cada crédito corresponde a 15 horas de aula por semestre tem-se: 
+Tendo como referência o <a href="http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf"> Relatório de Gestão da UnB</a>, o custo anual de um aluno do curso de Engenharia de Software é de R$ 11020,00. Assim, levando em consideração o tempo do projeto e a estimativa média de créditos anuais cursados pelos alunos, 48, e que cada crédito corresponde a 15 horas de aula por semestre tem-se: 
+</p>
 
 **FÓRMULA:** CUSTO_TOTAL / (MÉDIA_DE_CRÉDITOS_ANUAIS * CRÉDITO_HORA)
 
 **APLICAÇÃO:** 11020.00 / (48.0 * 15.00) ≃ **R$ 15,30** por hora.
 
+<p align="justify">
 Com base na fórmula aplicada, tem-se que o aluno custa em média R$ 15,30 por hora. Dentro do escopo da disciplina e do projeto a ser desenvolvido que conta com 12 integrantes da Engenharia de Software. As horas semanais de trabalho por integrante da equipe de desenvolvedores se estima em 14 horas, na primeira parte e 10 horas na segunda parte do projeto. Já para a equipe de gerência se estima 12 horas de trabalho para a primeira parte e 10 horas para a segunda. E em ambos os momentos do projeto e considerando as 17 semanas da fase inicial tem-se:
+</p>
 
 ### 8.1.1 1ª Release
 * Custo por aluno (Equipe Desenvolvedor): 1 * 14 * 8 * 15,30 = R$ 1.713,60
@@ -92,7 +105,6 @@ Notebooks dos integrantes da equipe:
 | Clarissa Borges | 2.300,00 |
 | Danilo Barros| 9.799,00 |
 | Felipe Hargreaves| 2.500,00 |
-| Lucas A. | 2.400,00 |
 | Lucas Rufino | 2.289,50 |
 | Mariana Pícolo| 2.000,00 |
 | Romeu Carvalho| 4.269,00 |
@@ -121,7 +133,7 @@ Tento em vista as variáveis que fazem parte do cálculo dos custos do projeto t
 
 # 9. Lista das Partes Interessadas
 * **Decanato de Ensino e Graduação (DEG)**
-"Supervisiona e coordena o ensino de graduação da UnB. É responsável também por desenvolver políticas estudantis - de matrícula em disciplina, de avaliação de professor e de estágio - que incentivem, garantam a qualidade do ensino e insiram os alunos no mercado de Trabalho." [Missão do DEG] (http://unb2.unb.br/administracao/decanatos/deg/missao.htm) 
+"Supervisiona e coordena o ensino de graduação da UnB. É responsável também por desenvolver políticas estudantis - de matrícula em disciplina, de avaliação de professor e de estágio - que incentivem, garantam a qualidade do ensino e insiram os alunos no mercado de Trabalho." [Missão do DEG](http://unb2.unb.br/administracao/decanatos/deg/missao.htm) 
 
 | Nome | Cargo|
 |:----:|:----:|
@@ -137,7 +149,6 @@ Alunos do curso de Engenharia de _Software_ na Universidade de Brasília, que es
 | Nome                  | E-mail                     |
 |-----------------------|----------------------------|
 | Danilo Barros           |  dan.b412@gmail.com  |
-| Lucas Andrade         |  lucasandradeunb@gmail.com   |
 | Lucas Rufino       | lucasrufinotravassos@gmail.com |
 | Thiago Moreira        | thiago.cmoreira@yahoo.com.br |
 | Vitor Bertulucci        |  vitorbertulucci@gmail.com |
