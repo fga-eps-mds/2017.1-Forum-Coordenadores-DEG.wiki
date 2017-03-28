@@ -54,13 +54,15 @@ Funpar.<a href="http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup
 
 ## 4. Visão de Casos de Uso
 ### 4.1 Atores
+#### 4.1.1 Administrador  
 <p align ="justify">
-
-#### 4.1.1 Administrador
 Este ator representa os funcionários técnicos do DEG, responsáveis pelo controle de dados do aplicativo. Suas atribuições incluem a manutenção de coordenadores cadastrados no sistema e a criação de fóruns e formulários.
+</p>  
 
-#### 4.1.2 Coordenador de Graduação
+#### 4.1.2 Coordenador de Graduação   
+<p align ="justify">
 Este ator representa os coordenadores de cursos de graduação da UnB, que usarão a aplicação para se organizarem em relação às datas e tópicos dos fóruns. Além disso, responderão via aplicativo aos formulários apresentados durante a realização de cada fórum. Não possuem acesso às funções administrativas do sistema.
+</p>
 
 ### 4.2 Diagrama de casos de uso
 
