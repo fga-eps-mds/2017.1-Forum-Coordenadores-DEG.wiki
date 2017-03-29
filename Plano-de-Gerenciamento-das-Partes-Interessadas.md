@@ -60,10 +60,6 @@ O Registro das Partes Interessadas é o resultado do processo de identificação
 | 2 |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |
 
-| ID     | Interesse | Poder | Influência | Impacto | Média da importância  |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| | | | | | | |
-
 ### 3. Análise e Avaliação das Partes Interessadas
 
 A análise e avaliação das partes interessadas é realizada pela obtenção da média da importância deste membro para o projeto. A média da importância é a média aritmética das seguintes características:
