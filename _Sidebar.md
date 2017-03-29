@@ -1,3 +1,5 @@
+![logo](http://i.imgur.com/fGmSn15.png)
+
 # _Release_ 1
 
 * [:x: Folha de Estilo]()
