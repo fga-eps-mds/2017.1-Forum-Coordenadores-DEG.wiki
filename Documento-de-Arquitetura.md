@@ -6,6 +6,7 @@
 | 27/03/2017 |   0.1    |     Visão de Casos de Uso   | Felipe Hargreaves |
 | 27/03/2017 |   0.2    |     Tamanho e Desempenho   | Romeu Carvalho |
 | 27/03/2017 |   0.3    |    Introdução  | Mariana Pícolo |
+| 29/03/2017 |   0.4    |    Representação da Arquitetura e Restrições e Metas Arquiteturais  | Mariana Pícolo |
 
 -----
 
@@ -45,12 +46,29 @@ Funpar.<a href="http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup
 ## 2. Representação da Arquitetura
 
 <p align = "justify">
+A arquitetura do projeto “Fórum de Coordenadores DEG – UnB” será feita utilizando o modelo arquitetural  MVC, onde se realiza a divisão do projeto em camadas (Model - View - Controller). 
+
+Model ou Modelo: a camada model responsável pelas regras e lógica das aplicações, realizando o gerenciamento e validação de dados bem como o estado da aplicação. 
+
+View ou Visão: view é a camada que lida com a interação com o usuário, cabe a ela exibir as informações do sistema e coletar dados.
+
+Controller ou Controladora: Através de camada controller, ocorre a interação entre as outras camadas, ela faz a gestão da aplicação determinando o comportamento das duas camadas restantes.
 
 <br>
 
 ## 3. Restrições e Metas Arquiteturais
 <p align = "justify">
+A aplicação “Fórum de Coordenadores DEG – UnB” tem como objetivo  facilitar a realização do “Fórum Permanente de Planejamento e Estratégias na Graduação” bem como coletar e analisar informações sobre o mesmo.
 
+ Esse aplicativo será desenvolvido para as plataformas Android versão 4.4(Kit Kat) e plataformas iOS versão 9 ou versões superiores , usando o ambiente de desenvolvimento Visual Studio, na plataforma Xamarin e a linguagem de programação C# .
+
+Aspectos importantes do sistema:
+
+	conter interface intuitiva permitindo que usuários não familiarizados com o sistema, não tenha dificuldade ao utilizá-lo
+
+	garantir a segurança e confidencialidade das informações.
+
+conter codigo  organizado, fazendo com que a manutenção e evolução do sistema seja mais fácil.
 <br>
 
 ## 4. Visão de Casos de Uso
