@@ -41,5 +41,5 @@ Após a realização da análise de impactos da mudança e seu registro no Relat
 ## 2.4 Implementação das Mudanças
 A gerência é responsável por aplicar as modificações causadas pela mudança nos documentos do plano de projeto de software, tais como o cronograma, e o documento de escopo. A equipe de desenvolvimento deverá realizar a implementação no período definido no cronograma.
 
-# 3. Referências
+# 4. Referências
 [Engenharia de Software na Prática - Helio Engholm Jr.](http://www.engenhariadesoftware.net.br/artigos/artigo-21-gerenciamento-e-controle-de-mudancas)  
