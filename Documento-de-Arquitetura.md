@@ -48,11 +48,11 @@ Funpar.<a href="http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup
 <p align = "justify">
 A arquitetura do projeto “Fórum de Coordenadores DEG – UnB” será feita utilizando o modelo arquitetural  MVC, onde se realiza a divisão do projeto em camadas (Model - View - Controller). 
 
-Model ou Modelo: a camada model responsável pelas regras e lógica das aplicações, realizando o gerenciamento e validação de dados bem como o estado da aplicação. 
+* <p align="justify">Model ou Modelo: a camada model responsável pelas regras e lógica das aplicações, realizando o gerenciamento e validação de dados bem como o estado da aplicação. </p>
 
-View ou Visão: view é a camada que lida com a interação com o usuário, cabe a ela exibir as informações do sistema e coletar dados.
+* <p align="justify">View ou Visão: view é a camada que lida com a interação com o usuário, cabe a ela exibir as informações do sistema e coletar dados.</p>
 
-Controller ou Controladora: Através de camada controller, ocorre a interação entre as outras camadas, ela faz a gestão da aplicação determinando o comportamento das duas camadas restantes.
+* <p align="justify">Controller ou Controladora: Através de camada controller, ocorre a interação entre as outras camadas, ela faz a gestão da aplicação determinando o comportamento das duas camadas restantes.</p>
 
 <br>
 
@@ -68,7 +68,7 @@ Aspectos importantes do sistema:
 
 	garantir a segurança e confidencialidade das informações.
 
-conter codigo  organizado, fazendo com que a manutenção e evolução do sistema seja mais fácil.
+	conter codigo  organizado, fazendo com que a manutenção e evolução do sistema seja mais fácil.
 <br>
 
 ## 4. Visão de Casos de Uso
