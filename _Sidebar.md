@@ -22,7 +22,7 @@
   * [:white_check_mark: Execução do Plano de Aquisições](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Execu%C3%A7%C3%A3o-do-Plano-de-Aquisi%C3%A7%C3%B5es)
 * [:x: Plano de Gerenciamento de Qualidade]()
 * [:x: Plano de Gerenciamento de Integração]()
-* [:x: Plano de Gerenciamento das Partes Interessadas]()
+* [:x: Plano de Gerenciamento das Partes Interessadas](Plano-de-Gerenciamento-das-Partes-Interessadas.md)
 * [:white_check_mark: Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
   * [:white_check_mark: Plano de Treinamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Treinamento)
 * [:x: Plano das Iterações]()
