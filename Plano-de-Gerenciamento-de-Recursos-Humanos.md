@@ -75,7 +75,7 @@
 # 4. Treinamento e nivelamento
 <p align="justify">Com o objetivo de nivelar o conhecimento entre os integrantes tanto de gerência como de desenvolvimento, a fim de garantir que o produto e as politicas que o englobam sejam entendidas por todos os membros, é natural a existência de treinamentos ao longo do desenvolvimento do projeto.</p>
 <p align="justify">Os treinamentos foram divididos em categorias, as quais englobam conceitos e conhecimentos que devem ser adquiridos e entendidos por todos os membros do projeto, voltados tanto para as tecnologias como para artefatos e até metodologias de desenvolvimento abordadas.</p>
-<p align="justify">O Plano de Treinamento detalha todas as atividades de treinamento que foram planejadas para serem realizadas no escopo do projeto.</p>
+<p align="justify">O [Plano de Treinamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Treinamento) detalha todas as atividades de treinamento que foram planejadas para serem realizadas no escopo do projeto.</p>
 
 # 5. Gerenciamento dos Recursos Humanos
-<p align="justiy">O gerenciamento e controle dos recursos humanos será feito mediante à reuniões presenciais, pelos softwares de comunicação descritos no Plano de Gerência das Comunicações e pelo cronograma do projeto.</p>
+<p align="justiy">O gerenciamento e controle dos recursos humanos será feito mediante à reuniões presenciais, pelos softwares de comunicação descritos no [Plano de Gerência das Comunicações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-das-Comunica%C3%A7%C3%B5es) e pelo cronograma do projeto.</p>
