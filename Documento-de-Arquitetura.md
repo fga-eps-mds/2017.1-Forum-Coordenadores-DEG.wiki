@@ -6,7 +6,7 @@
 | 27/03/2017 |   0.1    |     Visão de Casos de Uso   | Felipe Hargreaves |
 | 27/03/2017 |   0.2    |     Tamanho e Desempenho   | Romeu Carvalho |
 | 27/03/2017 |   0.3    |    Introdução  | Mariana Pícolo |
-| 29/03/2017 |   0.4    |    Representação da Arquitetura e Restrições e Metas Arquiteturais  | Mariana Pícolo |
+| 29/03/2017 |   0.4    |    Representação da Arquitetura e Restrições e Metas Arquiteturais  | Arthur Assis |
 
 -----
 
