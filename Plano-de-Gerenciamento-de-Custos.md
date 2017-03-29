@@ -26,16 +26,6 @@
 
 ## 3.2. Custo Real (CR)
 
-Custo real. Custo real (CR) é o custo realizado incorrido no trabalho executado de uma atividade,
-
-durante um período específico. É o custo total incorrido na execução do trabalho que o VA mediu.
-
-O CR deve corresponder em definição ao que foi orçado para o VP e medido no VA (por exemplo,
-
-somente horas diretas, somente custos diretos, ou todos os custos inclusive os indiretos). O CR não
-
-terá limite superior; tudo o que for gasto para atingir o VA será medido.
-
 <p align="justify">O Custo Real (CR) é definido como o custo que foi realmente incorrido na execção de determinada atividade. Ele está diretamente ligado ao Valor agregado, sendo o custo total incorrida na atividade que foi medida pela VA. Também está ligado diretamente ao Valor Planejado, correspondendo ao que foi estimado para o VP e medido no VA.</p>
 
 ## 3.3. Valor Agregado (VA)
