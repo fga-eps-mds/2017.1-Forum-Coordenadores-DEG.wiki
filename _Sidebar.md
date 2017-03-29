@@ -18,7 +18,7 @@
 * [:white_check_mark: Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [:white_check_mark: Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Riscos)
 * [:x: Plano de Gerenciamento de Custos]()
-* [:x: Plano de Gerenciamento de Aquisições]()
+* [:exclamation: Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [:x: Plano de Gerenciamento de Qualidade]()
 * [:x: Plano de Gerenciamento de Integração]()
 * [:x: Plano de Gerenciamento das Partes Interessadas]()
