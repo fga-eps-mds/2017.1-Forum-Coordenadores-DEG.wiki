@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 28/03/2017 | 1.0 | Elaboração Inicial | Vitor Borges |
+| 29/03/2017 | 1.1 | Finalização dos tópicos | Vitor Borges |
 
 # 1. Introdução
 <p align="justify"> </p>
@@ -31,6 +32,13 @@
 ## 2.4. Finalização das Aquisições
 <p align="justify">Consiste em realizar o encerramento de todas as aquisições do projeto. O foco principal da atividade é a documentação dos acordos realizados e outros artefatos relacionados, a fim de possíveis consultas futuras.</p>
 <p align="justify">Esse processo envolve também atividades administrativas, como finalizar contratos em aberto, atualizar registros a fim de coletar resutados finais para serem utilizados no futuro. Essa atividade encerra todos os contratos realizados durante a etapa de planejamento das aquisições do projeto.</p>
+
+## 3. Execução do Plano de Aquisições
+<p align="justify">Toda a execução do plano de Aquisições será descrito e explicitado no Execução do Plano de Aquisições, bem como suas etapas e as atividades realizadas.</p>
+
+## 4. Referências
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+
 
 
 <!--## 2.1. Produtos
