@@ -39,4 +39,4 @@
 * [:exclamation: Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [:x: Especificação dos Casos de Teste]()
 * [:x: Relatório de Execução dos Testes]()
-* [:exclamation: Protótipos de Alta Fidelidade]()
+* [:exclamation: Protótipos de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Prot%C3%B3tipos-de-Alta-Fidelidade)
