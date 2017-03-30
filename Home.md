@@ -30,4 +30,4 @@ O Fórum Permanente de Planejamento e Estratégias na Graduação é um projeto 
 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
-| Lucas Brilhante | GPP        |  |    |
+| Lucas Brilhante       | GPP        | lbrilhante82@gmail.com |  [@lucasBrilhante](https://github.com/lucasBrilhante)  |
