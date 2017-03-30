@@ -7,6 +7,7 @@
 | 27/03/2017 |   0.2    |     Tamanho e Desempenho   | Romeu Carvalho |
 | 27/03/2017 |   0.3    |    Introdução  | Mariana Pícolo |
 | 29/03/2017 |   0.4    |    Representação da Arquitetura e Restrições e Metas Arquiteturais  | Arthur Assis |
+| 29/03/2017 |   0.5    | Complementação dos tópicos 2 e 3 | Felipe Hargreaves |
 
 -----
 
@@ -41,6 +42,8 @@ Este documento descreve a arquitetura do aplicativo “Fórum de Coordenadores D
 
 Funpar.<a href="http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm"> Documento de Arquitetura de Software. </a> 
  Acesso em 27 de março de 2017.  
+Xamarin Developer Guides. <a href="https://developer.xamarin.com/guides/cross-platform/application_fundamentals/building_cross_platform_applications/part_2_-_architecture/"> Architecture. </a>
+Acesso em 30 de março de 2017.  
 </p> 
 
 ## 2. Representação da Arquitetura
@@ -48,11 +51,23 @@ Funpar.<a href="http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup
 <p align = "justify">
 A arquitetura do projeto “Fórum de Coordenadores DEG – UnB” será feita utilizando o modelo arquitetural  MVC, onde se realiza a divisão do projeto em camadas (Model - View - Controller). 
 
-* <p align="justify">Model ou Modelo: a camada model responsável pelas regras e lógica das aplicações, realizando o gerenciamento e validação de dados bem como o estado da aplicação. </p>
+* <p align="justify">Model ou Modelo: a camada model é responsável pelas regras e lógica das aplicações, realizando o gerenciamento e validação de dados bem como o estado da aplicação. </p>
 
 * <p align="justify">View ou Visão: view é a camada que lida com a interação com o usuário, cabe a ela exibir as informações do sistema e coletar dados.</p>
 
 * <p align="justify">Controller ou Controladora: Através de camada controller, ocorre a interação entre as outras camadas, ela faz a gestão da aplicação determinando o comportamento das duas camadas restantes.</p>
+
+O modelo de arquitetura adotado por padrão na plataforma Xamarin é o Model - View - ViewModel(MVVM). Este é uma variação do MVC, com a ViewModel realizando funções similares a da Controller atráves de um processo chamado de _Data Binding_ , que realiza a sua conexão com a View. Este modelo pode ser facilmente adaptado de volta para o MVC tradicional, sem ter impactos significativos na qualidade e desenvolvimento do _software_. As camadas _Model_ e _View_ se mantém inalteradas, e a lógica restante do código é realizada seguindo as convenções de uma Controller simples, respondendo à eventos na _View_ e realizando as respectivas mudanças de estado na _Model_.
+
+A um nível de abstração mais alto, o Xamarin considera a divisão de seis camadas (_layers_) em suas aplicações:
+* Data Layer - Persistência não-volátil de dados, normalmente um banco SQLite local.
+* Data Access Layer - Permite acesso Create-Read-Update-Delete (CRUD) aos dados da camada anterior, sem expor seus detalhes internos de implementação.
+* Business Layer - Contém as definições das entidades de negócios e sua lógica associada. De forma geral, contém as _Models_.
+* Service Access Layer -  Usada para acesso de serviços e dados remotos - Tanto para requisições de _web services_ (REST, JSON) quanto para recuperação de dados simples em bancos de dados remotos. Encapsula as ações de _network_ em uma API básica para ser utilizada pelas outras camadas da aplicação.
+* Application Layer - Possui código específico à plataforma ou à aplicação, não sendo facilmente reutilizável. Trata a conversão entre os objetos da _Business Layer_ e a interface de usuário.
+* User Interface (UI) Layer - Contém todos os elementos visuais, como telas, _widgets_ e suas ferramentas de controle.
+
+Nota-se ainda que essas camadas não são obrigatórias para todo projeto - dependendo do contexto, algumas camadas podem ser unidas ou até mesmo inexistentes.
 
 <br>
 
@@ -62,13 +77,15 @@ A aplicação “Fórum de Coordenadores DEG – UnB” tem como objetivo  facil
 
  Esse aplicativo será desenvolvido para as plataformas Android versão 4.4(Kit Kat) e plataformas iOS versão 9 ou versões superiores , usando o ambiente de desenvolvimento Visual Studio, na plataforma Xamarin e a linguagem de programação C# .
 
+A arquitetura MVC permite a organização do código de forma a preservar a separação de atividades em módulos distintos, reduzindo o acoplamento entre as diversas camadas da aplicação. 
+
 Aspectos importantes do sistema:
 
-	conter interface intuitiva permitindo que usuários não familiarizados com o sistema, não tenha dificuldade ao utilizá-lo
+	Conter interface intuitiva permitindo que usuários não familiarizados com o sistema não tenham dificuldade ao utilizá-lo
 
-	garantir a segurança e confidencialidade das informações.
+	Garantir a segurança e confidencialidade das informações.
 
-	conter codigo  organizado, fazendo com que a manutenção e evolução do sistema seja mais fácil.
+	Conter código  organizado, fazendo com que a manutenção e evolução do sistema seja mais fácil.
 <br>
 
 ## 4. Visão de Casos de Uso
