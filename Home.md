@@ -24,4 +24,10 @@ O Fórum Permanente de Planejamento e Estratégias na Graduação é um projeto 
 | Felipe Hargreaves    | MDS      | fhargreaves00@gmail.com | [@hargre](https://github.com/Hargre) | 
 | Mariana Pícolo    | MDS      | marianapicolo@hotmail.com | [@marianapicolo](https://github.com/MarianaPicolo) | 
 | Romeu Antunes    | MDS      | romeu.carvalho.antunes@gmail.com | [@romeocarvalho](https://github.com/RomeuCarvalhoAntunes) | 
-| Vitor Falcão    | MDS      | vitorfhcosta@gmail.com | [@vitorfhc](https://github.com/vitorfhc) | 
+| Vitor Falcão    | MDS      | vitorfhcosta@gmail.com | [@vitorfhc](https://github.com/vitorfhc) |     
+
+## Coaches
+
+| Nome                  | Disciplina | E-mail                     | Github              |
+|-----------------------|:----------:|----------------------------|---------------------|
+| Lucas Brilhante | GPP        |  |    |
