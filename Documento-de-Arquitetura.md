@@ -67,6 +67,8 @@ A um nível de abstração mais alto, o Xamarin considera a divisão de seis cam
 * Application Layer - Possui código específico à plataforma ou à aplicação, não sendo facilmente reutilizável. Trata a conversão entre os objetos da _Business Layer_ e a interface de usuário.
 * User Interface (UI) Layer - Contém todos os elementos visuais, como telas, _widgets_ e suas ferramentas de controle.
 
+[![](imagens/concept_arch.png)](imagens/concept_arch.png)
+
 Nota-se ainda que essas camadas não são obrigatórias para todo projeto - dependendo do contexto, algumas camadas podem ser unidas ou até mesmo inexistentes.
 
 <br>
@@ -152,6 +154,8 @@ Permite aos coordenadores de curso responder durante o fórum um formulário cri
 <p align = "justify">
 
 ### 5.1 Diagrama de Classes
+
+[![](imagens/class_diagram.png)](imagens/class_diagram.png)
 
 <p align = "justify">
 
