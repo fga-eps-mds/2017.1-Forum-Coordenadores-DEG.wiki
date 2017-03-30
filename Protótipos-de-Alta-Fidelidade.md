@@ -5,6 +5,13 @@
 | 30/03/2017 | 0.0    | Criação do Documento | Felipe Hargreaves |
 | 30/03/2017 | 0.1    | Adição das Interfaces| Felipe Hargreaves |
 
+## O Protótipo
+O protótipo da aplicação foi criado utilizando o _software_ **Adobe Experience Design** (http://www.adobe.com/br/products/experience-design.html), uma ferramenta muito intuitiva e completa para realizar tal tarefa.
+
+Considerando que o aplicativo possui tipos de usuários distintos com funções diferentes, fez-se necessária a criação de dois protótipos diferentes para uma melhor compreensão do funcionamento do aplicativo: um para a visão do administrador e um para a visão do usuário comum. As telas de cada um dos protótipos são descritas ao longo do documento e podem ser acessadas através dos links abaixo:
+* Protótipo da visão do administrador:
+* Protótipo da visão do coordenador de graduação:
+
 ## Tela Inicial/Login
 [![](imagens/prototipos/administrador/inicio.png)](imagens/prototipos/administrador/inicio.png)
 [![](imagens/prototipos/administrador/login.png)](imagens/prototipos/administrador/login.png)
