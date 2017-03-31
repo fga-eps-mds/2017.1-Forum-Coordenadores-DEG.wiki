@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 28/03/2017 | 1.0 | Elaboração Inicial | Lucas Rufino |
+| 31/03/2017 | 1.0 | Refatorando Requisitos de Comunicação das Partes Interessadas | Lucas Rufino |
 
 ----
 ## Sumário
@@ -27,13 +28,13 @@ O processo de gerenciamento das partes interessadas está representado abaixo:
 
 Descrição das atividades do processo:
 
-* **Identificar as partes interessadas**: Nesta atividade, a equipe de gerência deve identificar todas as partes interessadas do projeto.   
-* **Registrar as partes interessadas**: Após identificar todas as partes interessadas, deve-se registrá-las de acordo com as informações explicitadas no tópico Registro das Partes Interessadas.   
-* **Analisar e Avaliar as partes interessadas**: Cada parte interessada deve ser avaliada de acordo com a sua média de importância no projeto. As informações necessárias para o cálculo e o cálculo estão explicitados no tópico Análise e avaliação das Partes Interessadas.   
-* **Planejar as comunicações entre as partes interessadas**: A equipe de gerência deve identificar todas as comunicações necessárias e relacioná-las com as partes interessadas.   
-* **Planejar engajamento**: A equipe de gerência deve planejar estratégias para engajamento das partes interessadas. Essas estratégias estão descritas no [Plano de Gerenciamento de Recursos Humanos](Plano-de-Gerenciamento-de-Recursos-Humanos.md).    
-* **Planejar estratégia para quebra de resistências**: A equipe de gerência deve planejar estratégias para a quebra de resistências do projeto. Todas as possíveis resistências (riscos) e ações para saná-las estão no [Plano de Gerenciamento de Riscos](Plano-de-Gerenciamento-de-Riscos.md).
-* **Controlar**: Nessa atividade, a equipe de gerência deve monitorar o relacionamento, a comunicação e o engajamento das partes interessadas.
+* **Identificar as partes interessadas**: Nesta atividade, a equipe de gerência deverá identificar todas as partes interessadas do projeto.
+* **Registrar as partes interessadas**: Deve-se registrar as partes interessadas de acordo com as informações contidas no Registro das Partes Interessadas.
+* **Analisar e Avaliar as partes interessadas**: Cada parte interessada deve ser avaliada de acordo com a média de importância estipulada no projeto. O cálculo para a média de importância está estipulado no tópico de Análise e avaliação das Partes Interessadas.
+* **Planejar as comunicações entre as partes interessadas**: A equipe de gerência deve identificar e estipular todas as comunicações necessárias e relacioná-las com as partes interessadas.   
+* **Planejar engajamento**: A equipe de gerência é responsável por elaborar estratégias para o engajamento das partes interessadas, estas devem ser descritas no [Plano de Gerenciamento de Recursos Humanos](Plano-de-Gerenciamento-de-Recursos-Humanos.md).
+* **Planejar estratégia para quebra de resistências**: A equipe de gerência deve planejar estratégias para a transpor obstáculos encontrados durante o projeto. Os riscos e medidas para contê-los deveram ser descritos no [Plano de Gerenciamento de Riscos](Plano-de-Gerenciamento-de-Riscos.md).
+* **Controlar**: A equipe de gerência deve monitorar a comunicação, engajamento e interação de todas as partes interessadas.
 
 ### 2. Identificação e Registro das Partes Interessadas
 
@@ -62,13 +63,13 @@ O Registro das Partes Interessadas é o resultado do processo de identificação
 
 ### 3. Análise e Avaliação das Partes Interessadas
 
-A análise e avaliação das partes interessadas é realizada pela obtenção da média da importância deste membro para o projeto. A média da importância é a média aritmética das seguintes características:
+A análise e avaliação das partes interessadas é obtida pela média da importância do membro para o projeto. A média da importância é a média das seguintes características:
 * **Interesse**: representa a preocupação em relação aos objetivos do projeto.
 * **Poder**: representa o nível de autoridade no projeto.
-* **Influência**: representa o engajamento ativo (efetuação dos serviços ou atividades com empenho) no projeto.
+* **Influência**: representa o engajamento ativo (efetuação dos serviços ou atividades) no projeto.
 * **Impacto**: representa o nível do impacto nas decisões de mudanças no planejamento e/ou na execução do projeto.   
 
-Todos esses valores possuem um intervalo limite de 0 á 10. A análise e avaliação das partes interessadas do projeto estão descritas para cada membro na tabela abaixo:   
+Para todos os itens, seus valores possuem um intervalo limite de 0 á 10. A análise e avaliação das partes interessadas do projeto estão descritas para cada membro na tabela abaixo:   
 
 | ID     | Interesse | Poder | Influência | Impacto | Média da importância  |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -84,47 +85,13 @@ Todos esses valores possuem um intervalo limite de 0 á 10. A análise e avalia�
 
 ### 4. Requisitos de Comunicação das Partes Interessadas
 
-Todos as comunicações possuem as seguintes informações:
+Para comunicações serão utilizados 3 ferramentas:
 
-* **ID**: letra identificadora da comunicação.
-* **Descrição**: descrição da informação.
-* **Idioma**: idioma que será utilizado na comunicação.
-* **Canal**: canal utilizado na comunicação.
-* **Periocidade**: frequência da realização da comunicação.
-* **Armazenamento**: como a comunicação é armazenada.
+* **Telegram:** Utilizado pela equipe de desenvolvimento e a equipe de gerência para comunicação rápida e levantamento das atividades recorrentes.
+* **Whatsapp:** Utilizado pela equipe de desenvolvimento, a equipe de gerência e pela cliente, Célia Matsunaga para resolução de dúvidas rápidas relacionadas aos requisitos e funcionalidades do projeto.
+* **Hangouts:** Utilizado pela equipe de desenvolvimento, e a equipe de gerência para reuniões remotas e realização de atividades em conjunto.
 
-As informações das comunicações estão representadas na tabela abaixo:    
-
-| ID | Descrição | Idioma | Canal | Periocidade | Recursos Alocados      | Armazenamento |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **A** | | | | | | |
-| **A** | | | | | | |
-| **A** | | | | | | |
-| **A** | | | | | | |
-| **A** | | | | | | |
-| **A** | | | | | | |
-| **A** | | | | | | |
-| **A** | | | | | | |
-| **A** | | | | | | |
-| **A** | | | | | | |
-| **A** | | | | | | |
-
-A relação entre as partes interessadas é representada por um tabela onde o número identificador (ID das partes interessadas) encontra-se na vertical e a letra identificadora (ID da comunicação) encontra-se na horizontal. Na tabela abaixo, os campos do relacionamento descrevem o papel que a parte interessada possui na comunicação, caso o membro não participe daquela comunicação é descrito como **.
-
-| | **A** | **B** | **C** | **D** | **E** | **F** | **G** | **H** |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
-| **01** | | |  | | | | | |
+Para a comunicação da equipe de desenvolvimento com o restante das partes interessadas são realizadas reuniões presenciais para levantamento de requisitos, apresentação das funcionalidades prontas, dúvidas recorrentes, entre outros assuntos relevantes ao projeto. As reuniões são gravadas para serem analizadas novamente.
 
 ### 5. Inter-relações e Hierarquia entre Partes Interessadas
 
