@@ -3,6 +3,8 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 29/03/2017 | 1.0 | Elaboração Inicial | Thiago |
+| 30/03/2017 | 1.1 | GQM Objetivo 1 | Thiago |
+| 31/03/2017 | 1.2 | GQM Objetivo 2 | Thiago |
 
 # 1. Introdução
 
@@ -32,3 +34,127 @@
 <p align="justify">O GQM consiste em uma abordagem sistemática orientada a metas, atribuída em contextos de desenvolvimento de software para gerar um processo adequado e  aplicável de medições e análises. É uma abordagem top-down (de cima para baixo), onde inicialmente é definido metas organizacionais de medições (Nível Conceitual), seguido de questões relevantes para a busca da solução das metas (Nível Operacional), e por fim pela definição das métricas que irão satisfazer as questões levantadas (Nível Quantitativo)</p>
 
 <p align="justify">O uso dessa abordagem sistemática implica em benefícios como o compreendimento e acompanhamento geral dos processos de software, inserção de novas tecnologias de software no uso cotidiano dos integrantes dos projetos e a avaliação do andamento das atividades realizadas.</p>
+
+## 4.1 Objetivos Estratégicos
+
+### O.1 - Qualidade do Código
+
+| **Analisar** | **Com o propósito de** | **Com respeito** | **Sobre o ponto de vista** | **Contexto** |
+|:------:|:----------------:|:----------:|:--------------------:|:------:|
+| O produto de software | Conhecer, entender e melhorar | Qualidade do código | Membros do projeto | Fórum de Coordenadores - DEG |
+
+|Foco da Qualidade|Fatores de Variação|
+|---------------|-----------------|
+| **Q1.** Qual a eficácia da Gerencia de Configuração de Software no projeto?<br/> **Q2.** Qual a frequencia da aplicação dos padrões de desenvolvimento no projeto? | **Padrão de Projeto:** Mantém o entendimento do código nivelado entre a equipe e evita refatoração do mesmo<br/> **Configuração:** Mantém a integridade do código<br/> |
+| **Hipóteses de Baseline** | **Impacto na Hipótese de Baselines** |
+| **Q1.** Manter a equipe gestora atualizada sobre as ferramentas de análise e integração<br/> **Q2.** Manter as boas práticas de programação entre equipe de desenvolvimento, além de aplicar a folha de estilo |  **Padrão de Projeto:** Um Padrão de Projeto ruim ocasiona retrabalho, desperdício e aumento de custos</br> **Configuração:** Uma Gerencia de Configuração de Software ruim pode romper a integridade do software |
+
+#### (G) Objetivo
+
+<p align="justify">Analisar o produto de software com o propósito de cohecer, entender e melhorar com respeito a qualidade do código sobre o ponto de vista dos membros do projeto no contexto do Fórum de Coordenadores DEG.<p/>
+
+#### (Q) Questões
+
+|  **ID**  | **Questão**                       |
+|------|-------------------------------|
+| O2Q1 | O código apresenta um bom índice de manutenibilidade? |
+| O2Q2 | O código apresenta boas práticas de programação? |
+
+#### (M) Métricas
+
+<b> O2Q1M1 - Índice de Manutenibilidade</b>
+
+| **Objetivo da Medição** | Calcula um valor de índice que representa a facilidade relativa de manter o código |
+|---|---|
+| **Fórmula** |  |
+| **Escala da Medição** |  |
+| **Coleta** |  |
+| **Análise** |  |
+| **Meta** |  |
+
+<b> O2Q1M2 - Complexidade Ciclomática</b>
+
+| **Objetivo da Medição** | Medir a complexidade estrutural do código e a facilidade de mante-lo |
+|---|---|
+| **Fórmula** |  |
+| **Escala da Medição** |  |
+| **Coleta** |  |
+| **Análise** |  |
+| **Meta** |  |
+
+<b> O2Q1M3 - Acoplamento de Classe</b>
+
+| **Objetivo da Medição** | Identificar os elementos que possam impactar na qualidade e na manutenibilidade do código |
+|---|---|
+| **Fórmula** |  |
+| **Escala da Medição** |  |
+| **Coleta** |  |
+| **Análise** |  |
+| **Meta** |  |
+
+<b> O2Q2M1 - Tamanho da Hierarquia</b>
+
+| **Objetivo da Medição** | Indicar a profundidade da herança das classes do projeto |
+|---|---|
+| **Fórmula** |  |
+| **Escala da Medição** |  |
+| **Coleta** |  |
+| **Análise** |  |
+| **Meta** |  |
+
+<b> O2Q2M2 - Linhas de Código</b>
+
+| **Objetivo da Medição** | Indicar o número aproximado de linhas no código e, consequentemente, atomicidade dos métodos |
+|---|---|
+| **Fórmula** |  |
+| **Escala da Medição** |  |
+| **Coleta** |  |
+| **Análise** |  |
+| **Meta** |  |
+
+### O.2 - Satisfação do Cliente
+
+|Analisar|Com o propósito de|Com respeito|Sobre o ponto de vista|Contexto|
+|:---:|:---:|:---:|:---:|:---:|
+| O produto de software | Entender | A satisfação | Do cliente | Fórum de Coordenadores - DEG |
+
+|**Foco da Qualidade**|**Fatores de Variação**|
+|---------------|-----------------|
+| <p> **Q1.** A funcionalidade está sendo entregue na data prevista?</p>   <p> **Q2.** Qual o valor real do software entregue?</p> <p>**Q3.** Qual o nível de agrado da cliente em relação ao software?</p>| <p> **Prazo:​** É um fator determinante que implica diretamente com as datas em que o software vai agregar valor ao clente.</p> <p> **Motivação:** ​A motivação da equipe implica diretamente na qualidade do código. Além disso, a motivação da cliente em cooperar com a equipe de gerencia/desenvolvimento facilita todo o processo</p> <p>**Planejamento:** ​Priorização das partes do software que vão agregar mais valor ao cliente, dentro do tempo previsto e com seu devido custo |
+| **Hipóteses de Baseline** | **Impacto na Hipótese de Baselines** |
+| <p> **Q1.** ​É esperado que ao menos 75% das funcionalidades sejam entregues dentro do prazo que foi estimado.</p>   <p> **Q2.** É esperado que o Valor Real esteja dentro do valor previsto no planejamento.</p> <p> **Q3.** Espera-se que o indice de satisfação do cliente seja no mínimo "Satisfeito"</p>| <p> **Prazo:** ​Atrasos na entrega das funcionalidades ocasiona em um menor valor agregado ao cliente e aumento de custos.</p> <p> **Motivação:​** Baixa motivação por parte da equipe de desenvolvimento ocasiona em um código mal elaborado e com atrasos, e por parte do cliente, insatisfação em relação ao trabalho feito e pouca colaboração.</p> <p> **Planejamento:​** Um mau planejamento do projeto traz à tona todos os riscos previstos, aumentando a probabilidade de falha do mesmo.</p>
+
+#### (G) Objetivo
+
+<p align="justify">Analisar o produto de software com o propósito de entender a satisfação sobre o ponto de vista do cliente no contexto do Fórum de Coordenadores DEG<p/>
+
+#### (Q) Questões
+
+|  ID  | Questão                       |
+|------|-------------------------------|
+| O2Q1 | Qual a percepção do cliente em relação ao software entregue, levando em conta os prazos? |
+
+#### (M) Métricas
+
+<b> O2Q1M1 - Taxa de Cumprimento do Caso de Uso</b>
+
+| **Objetivo da Medição** | Obter conhecimento sobre a taxa de entrega dos Casos de Uso |
+|---|---|
+| **Fórmula** | (VA do Caso de Uso na Iteração / VE do Caso de Uso na Iteração) * 100 |
+| **Escala da Medição** | Absoluta |
+| **Coleta** | **Responsável​:** Lucas Rufino<br/> **Periodicidade ou Evento​:** Ao fim de cada iteração<br/> **Procedimentos​:** Calcular o Valor Agregado e o Valor Estimado<br/> **Armazenamento:** ​Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. |
+| **Análise** | **Responsável​:** Thiago Moreira <br/> **Procedimentos​:** Calcular a taxa de cumprimento de acordo com a fórmula |
+| **Meta** | **Limites de Especificação:** <br/>**- Inferior:​** 90%<br/> **- Superior:** ​100%<br/>**Limites de Controle:**<br/>**- Inferior:** ​60%<br/>**-  Superior:** ​NA |
+
+<b> O2Q1M2 - Satisfação do Cliente</b>
+
+| **Objetivo da Medição** | Saber como o cliente avalia o produto de software entregue |
+|---|---|
+| **Fórmula** | Não se Aplica |
+| **Escala da Medição** | Ordinal (Insatisfeito / Pouco Satisfeito / Satisfeito / Bem Satisfeito / Extremamente Satisfeito) |
+| **Coleta** | **Responsável​:** Cliente<br/> **Periodicidade ou Evento​:** Na reunião de avaliação da sprint<br/> **Procedimentos​:** Solicitando a resposta por meio de um questionário, com questões definidas<br/> **Armazenamento:** ​Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. |
+| **Análise** | **Responsável​:** Lucas Rufino <br/> **Procedimentos​:** Analisar dados preenchidos no questionário, e avaliar quais questões tiveram menor e maior satisfação, a fim de saber quais quesitos do software estão mais fracos e quais estão mais fortes em relação à percepção do cliente. |
+| **Meta** | **Limites de Especificação:** <br/>**- Inferior:​** Satisfeito<br/> **- Superior:** ​NA<br/>**Limites de Controle:**<br/>**- Inferior:** ​NA<br/>**-  Superior:** ​Pouco Satisfeito |
+
+
+
