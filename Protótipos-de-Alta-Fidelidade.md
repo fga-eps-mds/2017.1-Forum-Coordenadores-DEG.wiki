@@ -19,6 +19,7 @@ Considerando que o aplicativo possui tipos de usuários distintos com funções 
 
 ## Tela Inicial/Login
 A tela de início é a tela exibida assim que o aplicativo é aberto, quando está sendo carregado.
+
 [![](imagens/prototipos/administrador/inicio.png)](imagens/prototipos/administrador/inicio.png)
 
 Depois de carregado, o app mostra ao usuário os campos de usuário e senha do login e o botão para que o usuário seja identificado e tenha acesso ao sistema.
@@ -34,17 +35,23 @@ No menu principal do administrador existem quatro botões. Em cada um dos três 
 O menu expandido mostra os botões que envolvem criar novos formuários, cadastrar novos coordenadores e criar novos formulários.
 
 [![](imagens/prototipos/administrador/menu_expandido.png)](imagens/prototipos/administrador/menu_expandido.png)
+
 ## Manutenção de Coordenadores
 Nessa tela, o administrador deverá preencher os dados do coordenador para gerar um novo cadastro.
+
 [![](imagens/prototipos/administrador/cadastrar_coordenador.png)](imagens/prototipos/administrador/cadastrar_coordenador.png)
 
 O administrador poderá também ver uma lista com o nome de cada um dos coordenadores já cadastrados no sistema. Além de poder ver os detalhes de um coordenador específico selecionando o nome dele na lista, o administrador também poderá selecionar a opção de editar o cadastro de um coordenador ou removê-lo do sistema.
+
 [![](imagens/prototipos/administrador/listar_usuarios.png)](imagens/prototipos/administrador/listar_usuarios.png)
 
 Selecionando um coordenador específico, o administrador verá mais detalhes sobre o mesmo.
+
 [![](imagens/prototipos/administrador/perfil_coordenador.png)](imagens/prototipos/administrador/perfil_coordenador.png)
+
 ## Manutenção de Fóruns
 Ao criar um novo fórum, o administrador passa por uma sequência de telas para selecionar as opções de definição de um novo fórum, como dia, hora, assunto da reunião e pautas. Ao final, o aplicativo exibe na tela uma confirmação dizendo que o fórum foi criado com sucesso.
+
 [![](imagens/prototipos/administrador/criar_reuniao1.png)](imagens/prototipos/administrador/criar_reuniao1.png)
 
 [![](imagens/prototipos/administrador/criar_reuniao2.png)](imagens/prototipos/administrador/criar_reuniao2.png)
@@ -54,9 +61,12 @@ Ao criar um novo fórum, o administrador passa por uma sequência de telas para 
 [![](imagens/prototipos/administrador/criar_reuniao3_1.png)](imagens/prototipos/administrador/criar_reuniao3_1.png)
 
 Haverá também uma opção que permitirá que uma lista de fóruns já criados seja exibida, junto com um botão que dá acesso aos detalhes de cada fórum em específico. 
+
 [![](imagens/prototipos/administrador/listar_reunioes.png)](imagens/prototipos/administrador/listar_reunioes.png)
+
 ## Manutenção de Formulários
 Na tela de criar um novo formulário, haverá opções que permitirão que o administrador crie mais de um tipo de pergunta. Por exemplo, ele poderá adicionar, em um mesmo formulário, uma pergunta que permita ao coordenador escolher apenas uma opção, uma pergunta que permita escolher mais de uma opção e uma pergunta dissertativa.
+
 [![](imagens/prototipos/administrador/criar_formulario.png)](imagens/prototipos/administrador/criar_formulario.png)
 
 [![](imagens/prototipos/administrador/lista_formularios.png)](imagens/prototipos/administrador/lista_formularios.png)
@@ -65,16 +75,23 @@ Na tela de criar um novo formulário, haverá opções que permitirão que o adm
 # 2. Visão de Coordenador de Curso
 ## Notificações
 O exemplo do protótipo mostra como devem aparecer as notificações do aplicativo enquanto o coordenador navega em algum outro aplicativo qualquer de seu aparelho. Essa notificação indica ao usuário que um novo fórum foi agendado.
+
 [![](imagens/prototipos/coordenador/notificacao1.png)](imagens/prototipos/coordenador/notificacao1.png)
 
 A outra notificação alerta ao coordenador que haverá um fórum no dia. Ela só deverá aparecer caso o coordenador não tenha manifestado no aplicativo que não comparecerá.
+
 [![](imagens/prototipos/coordenador/notificacao2.png)](imagens/prototipos/coordenador/notificacao2.png)
+
 ## Fórum
 Na tela onde o coordenador tem acesso ao fórum, ele poderá ver os detalhes de um fórum específico.
+
 [![](imagens/prototipos/coordenador/visao_forum.png)](imagens/prototipos/coordenador/visao_forum.png)
+
 ## Formulários
 O formulário criado pelo administrador deverá ser preenchido e enviado durante o fórum.
+
 [![](imagens/prototipos/coordenador/responder_formulario.png)](imagens/prototipos/coordenador/responder_formulario.png)
 
 Depois da apuração dos formulários, os resultados obtidos poderão ser vistos pelo coordenador.
+
 [![](imagens/prototipos/coordenador/resultados_formulario.png)](imagens/prototipos/coordenador/resultados_formulario.png)
