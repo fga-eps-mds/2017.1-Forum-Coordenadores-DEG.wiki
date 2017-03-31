@@ -50,12 +50,6 @@ O Registro das Partes Interessadas é o resultado do processo de identificação
 | ID | Nome | Tipo | Organização | Posição na organização | Principal papel no projeto | Principal responsabilidade no projeto |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | Célia Matsunaga Meneses | Externo | Decanato de Ensino e Graduação | Técnica Administrativa | Cliente | Estabelecer conexão direta entre equipe de desenvolvimento e decanato; Levantar e validar requisitos; Testar aplicação |
-| 2 | Thiago Canabrava Moreira |  |  |  |  |  |
-| 2 | Danilo Barros Mendes |  |  |  |  |  |
-| 2 | Vitor Bertulucci Borges |  |  |  |  |  |
-| 2 | Lucas Andrade Oliveira |  |  |  |  |  |
-| 2 | Lucas Rufino Travassos |  |  |  |  |  |
-| 2 | Arthur José B. O. Assis |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |
@@ -63,6 +57,18 @@ O Registro das Partes Interessadas é o resultado do processo de identificação
 | 2 |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |
+| 2 | Thiago Canabrava Moreira | Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
+| 2 | Danilo Barros Mendes |  Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
+| 2 | Vitor Bertulucci Borges | Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
+| 2 | Lucas Rufino Travassos | Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
+| 2 | Arthur José B. O. Assis | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
+| 2 | Felipe de O. Hargreaves | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
+| 2 | Mariana Nunes Pícolo | Interno | MDS | Estudante | Desenvolvedora | Arquitetar e desenvolver projeto. |
+| 2 | Breno Mariz de P. Martins | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
+| 2 | Clarissa Lima Borges | Interno | MDS | Estudante | Desenvolvedora | Arquitetar e desenvolver projeto. |
+| 2 | Vitor Falcao H Costa | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
+| 2 | Romeu Carvalho Antunes | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
 
 ### 3. Análise e Avaliação das Partes Interessadas
 
@@ -72,11 +78,11 @@ A análise e avaliação das partes interessadas é obtida pela média da import
 * **Influência**: representa o engajamento ativo (efetuação dos serviços ou atividades) no projeto.
 * **Impacto**: representa o nível do impacto nas decisões de mudanças no planejamento e/ou na execução do projeto.   
 
-Para todos os itens, seus valores possuem um intervalo limite de 0 á 10. A análise e avaliação das partes interessadas do projeto estão descritas para cada membro na tabela abaixo:   
+Para todos os itens, seus valores possuem um intervalo limite de 0 á 5. A análise e avaliação das partes interessadas do projeto estão descritas para cada membro na tabela abaixo:   
 
-| ID     | Interesse | Poder | Influência | Impacto | Média da importância  |
+| ID | Interesse | Poder | Influência | Impacto | Média da importância |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **01** | | | | | |
+| **01** | 5 | 3 | 5 | 5 | |
 | **01** | | | | | |
 | **01** | | | | | |
 | **01** | | | | | |
@@ -99,7 +105,6 @@ Para a comunicação da equipe de desenvolvimento com o restante das partes inte
 ### 5. Inter-relações e Hierarquia entre Partes Interessadas
 
 As relações entre as organizações e a hierarquia dentro das mesmas estão ilustradas abaixo. Para facilitar a ilustração, as partes interessadas foram representadas como:
-
 
 
 As hierarquias das duas organizações participantes do projeto estão ilustradas abaixo:   
