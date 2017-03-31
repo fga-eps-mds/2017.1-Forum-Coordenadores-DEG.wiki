@@ -83,14 +83,14 @@ Para todos os itens, seus valores possuem um intervalo limite de 0 á 5. A anál
 | ID | Interesse | Poder | Influência | Impacto | Média da importância |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **01** | 5 | 3 | 5 | 5 | |
-| **01** | | | | | |
-| **01** | | | | | |
-| **01** | | | | | |
-| **01** | | | | | |
-| **01** | | | | | |
-| **01** | | | | | |
-| **01** | | | | | |
-| **01** | | | | | |
+| **02** | | | | | |
+| **03** | | | | | |
+| **04** | | | | | |
+| **05** | | | | | |
+| **06** | | | | | |
+| **07** | | | | | |
+| **08** | | | | | |
+| **09** | | | | | |
 
 ### 4. Requisitos de Comunicação das Partes Interessadas
 
