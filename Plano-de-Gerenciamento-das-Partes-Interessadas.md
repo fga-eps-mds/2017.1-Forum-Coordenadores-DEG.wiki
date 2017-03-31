@@ -50,9 +50,12 @@ O Registro das Partes Interessadas é o resultado do processo de identificação
 | ID | Nome | Tipo | Organização | Posição na organização | Principal papel no projeto | Principal responsabilidade no projeto |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | Célia Matsunaga Meneses | Externo | Decanato de Ensino e Graduação | Técnica Administrativa | Cliente | Estabelecer conexão direta entre equipe de desenvolvimento e decanato; Levantar e validar requisitos; Testar aplicação |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
+| 2 | Thiago Canabrava Moreira |  |  |  |  |  |
+| 2 | Danilo Barros Mendes |  |  |  |  |  |
+| 2 | Vitor Bertulucci Borges |  |  |  |  |  |
+| 2 | Lucas Andrade Oliveira |  |  |  |  |  |
+| 2 | Lucas Rufino Travassos |  |  |  |  |  |
+| 2 | Arthur José B. O. Assis |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |
