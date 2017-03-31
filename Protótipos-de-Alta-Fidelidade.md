@@ -60,7 +60,7 @@ Ao criar um novo fórum, o administrador passa por uma sequência de telas para 
 
 [![](imagens/prototipos/administrador/criar_reuniao3_1.png)](imagens/prototipos/administrador/criar_reuniao3_1.png)
 
-Haverá também uma opção que permitirá que uma lista de fóruns já criados seja exibida, junto com um botão que dá acesso aos detalhes de cada fórum em específico. 
+Haverá também uma opção que permitirá que uma lista de fóruns já criados seja exibida, junto com um botão que dará acesso aos detalhes de cada fórum em específico. 
 
 [![](imagens/prototipos/administrador/listar_reunioes.png)](imagens/prototipos/administrador/listar_reunioes.png)
 
