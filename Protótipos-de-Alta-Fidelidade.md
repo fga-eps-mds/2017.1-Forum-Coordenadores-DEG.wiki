@@ -28,9 +28,11 @@ Depois de carregado, o app mostra ao usuário os campos de usuário e senha do l
 # 1. Visão de Administrador
 ## Menu Principal
 No menu principal do administrador existem quatro botões. Em cada um dos três primeiros botões é possível ter acesso a uma lista correspondente ao que é descrito em cada botão e, no botão **"+"**, o usuário tem acesso ao menu expandido.
+
 [![](imagens/prototipos/administrador/menu.png)](imagens/prototipos/administrador/menu.png)
 
 O menu expandido mostra os botões que envolvem criar novos formuários, cadastrar novos coordenadores e criar novos formulários.
+
 [![](imagens/prototipos/administrador/menu_expandido.png)](imagens/prototipos/administrador/menu_expandido.png)
 ## Manutenção de Coordenadores
 Nessa tela, o administrador deverá preencher os dados do coordenador para gerar um novo cadastro.
