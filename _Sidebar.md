@@ -11,7 +11,7 @@
 
 * [:white_check_mark: Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Termo-de-Abertura-de-Projeto)
 * [:white_check_mark: Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-do-Projeto)
-  * [:white_check_mark: EAP](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Estrutura-Analitica-de-Projeto)
+  * [:x: EAP](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Estrutura-Analitica-de-Projeto)
 * [:exclamation: Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 * [:white_check_mark: Plano de Gerenciamento de Mudanças]()
 * [:white_check_mark: Plano de Gerenciamento das Comunicações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-das-Comunica%C3%A7%C3%B5es)
@@ -36,6 +36,6 @@
   * [:white_check_mark: Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 * [:exclamation: Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Documento-de-Arquitetura)
 * [:exclamation: Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
-* [:x: Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
+* [:exclamation: Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
 * [:x: Relatório de Execução dos Testes]()
 * [:white_check_mark: Protótipos de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Prot%C3%B3tipos-de-Alta-Fidelidade)
