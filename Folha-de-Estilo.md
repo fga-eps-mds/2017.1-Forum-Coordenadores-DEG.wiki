@@ -2,6 +2,31 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 12/03/2017 | 1.0 | Introdução | Lucas Rufino |
+| 01/04/2017 | 1.0 | Introdução | Lucas Rufino |
 
 -----
+
+## Sumário
+
+[1. Introdução](#1-introdução)  
+[2. Nomenclatura](#1-nomenclatura)
+[3. Formatação](#1-formatação)  
+[4. Boas Práticas](#1-boas-praticas)  
+
+-----
+
+## 1. Introdução
+
+<p align="justify">A folha de estilo define as convenções de linguagem e boas práticas que o projeto deverá possuir. A linguagem C#, que será a utilizada no projeto, não há um padrão de codificação especificado. No entanto, a Microsoft elaborou uma documentação voltada a estabelecer certos padrões, estes os quais serão utilizados neste projeto.
+
+## 2. Nomenclatura
+
+<p align="justify">
+
+## 3. Formatação
+
+<p align="justify">
+
+## 4. Boas Práticas
+
+<p align="justify">
