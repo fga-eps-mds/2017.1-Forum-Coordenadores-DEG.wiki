@@ -200,6 +200,34 @@
 </table>
 
 # TC3 - Editar Usuário
+### TC 3.1 - Confirmar a edição de dados válidos de um usuário.
+<b>Descrição:</b> Este caso de teste serve para testar se os dados inseridos durante a edição de um usuário são válidos.
+<b>Pré-condições:</b> O usuário deve estar logado no sistema e deve estar na tela de edição de usuário.  
+<b>Pós-condições:</b> Os dados do usuário a serem alterados devem ser modificados no sistema.   
+<b>Dados requeridos:</b> Os novos dados são exibidos nas especificações do coordenador.  
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>A partir da tela de listagem de usuários, selecionar a opção "Editar" para o usuário desejado.</td>
+        <td>O sistema exibe uma tela que permite edição de dados de um coordenador específico.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Selecionar a opção de confirmação de exclusão do usuário selecionado.</td>
+        <td>O sistema remove os dados do usuário selecionado, exibe uma mensagem confirmando a ação e retorna para a listagem de usuários. O usuário removido não aparece mais na listagem.</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Editar os dados desejados e selecionar "Submeter".</td>
+        <td>O sistema edita os dados que o administrador modificou e exibe a tela detalhada de um coordenador.</td>
+    </tr>
+</table>
 
 [Início](#Índice)
 
