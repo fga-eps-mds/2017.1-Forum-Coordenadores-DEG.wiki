@@ -378,11 +378,11 @@
     </tr>
 </table>
 
-### TC 8.4 - Criar uma reunião com choque de horário com outra previamente cadastrada. 
-<b>Descrição:</b> Este caso tem como objetivo impedir a criação de uma reunião na mesma data e horário de outra reunião
+### TC 8.4 - Criar uma reunião com choque de horário com outra previamente cadastrada.
+<b>Descrição:</b> Este caso tem como objetivo impedir a criação de uma reunião na mesma data e horário de outra reunião.    
 <b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
 <b>Pós-condições:</b> O sistema não deve criar a reunião e redireciona para a página da reunião.    
-<b>Dados requeridos:</b> Dados da reunião    
+<b>Dados requeridos:</b> Dados da reunião       
 
 <table>
     <tr>
@@ -482,10 +482,10 @@
 </table>
   
 ### TC 9.2 -Visualizar Reunião inativa.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar uma reunião que já ocorreu.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar uma reunião que já ocorreu.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema.    
 <b>Pós-condições:</b> O sistema mostrar a página da reunião.    
-<b>Dados requeridos:</b> Nenhum.    
+<b>Dados requeridos:</b> Nenhum.   
 
 <table>
     <tr>
@@ -512,10 +512,10 @@
 
 # TC12 - Listar Reuniões 
 ### TC 12.1 -Mostrar Histórico de reuniões.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar o histórico de reuniões. 
-<b>Pré-condições:</b> O usuário deve estar autenticado no sistema.    
-<b>Pós-condições:</b> O sistema deve mostrar a lista de reuniões.    
-<b>Dados requeridos:</b> Nenhum.    
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar o histórico de reuniões.   
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
+<b>Pós-condições:</b> O sistema deve mostrar o histórico de reuniões.    
+<b>Dados requeridos:</b> Nenhum.     
 
 <table>
     <tr>
@@ -525,7 +525,7 @@
     </tr>
     <tr>
         <td>1</td>
-        <td>Acessar a aplicação com o login e senha. </td>
+        <td>Acessar a aplicação com o login e senha de administrador. </td>
         <td>Ser Autenticado.</td>
     </tr>
     <tr>
@@ -541,9 +541,9 @@
 </table>
  
 ### TC 12.2 - Mostrar Histórico de reuniões para não administradores.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é incapaz de visualizar o histórico de reuniões. 
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é incapaz de visualizar o histórico de reuniões.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema.    
-<b>Pós-condições:</b> O sistema não deve mostrar a lista de reuniões.    
+<b>Pós-condições:</b> O sistema não deve mostrar o histórico de reuniões.    
 <b>Dados requeridos:</b> Nenhum.    
 
 <table>
