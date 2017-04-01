@@ -94,6 +94,9 @@ assim como os requisitos relacionados à cada um e sua descrição.
 ## 5. Interfaces
 
 ### 5.1 Interfaces do usuário
+<p align= "justify">  
+Os protótipos de alta fidelidade podem ser encontrados <a href="https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Prot%C3%B3tipos-de-Alta-Fidelidade">aqui.</a>  
+</p>  
 
 ### 5.2 Interfaces de *hardware*
 * Celulares Smartphones
