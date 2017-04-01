@@ -476,7 +476,7 @@ O sistema será desenvolvido na linguagem C#, através do Xamarin, ambiente de d
 <p align="justify">
 O <i>software</i> deve ser executado por qualquer dispositivo móvel que possua os sistemas operacionais <i>Android</i> ou <i>iOS</i>.
 
-### 7.2 Requisitos de Desempenho
+### 7.2 Requisitos de Design
 <p align="justify">
 A aplicação deverá possuir um <i>design</i> intuitivo e confortável que possa ser facilmente utilizado por qualquer tipo de usuário. 
 A aplicação deverá apresentar um <i>layout</i> uniforme através de ambas plataformas, preservando a identidade visual da Universidade de Brasília.
