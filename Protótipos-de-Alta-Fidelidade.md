@@ -19,9 +19,9 @@ Considerando que o aplicativo possui tipos de usuários distintos com funções 
 
 ## Tela Inicial/Login
 A tela de início é a tela exibida assim que o aplicativo é aberto, quando está sendo carregado.
-
+<image align = "center">
 [![](imagens/prototipos/administrador/inicio.png)](imagens/prototipos/administrador/inicio.png)
-
+</image>
 Depois de carregado, o app mostra ao usuário os campos de usuário e senha do login e o botão para que o usuário seja identificado e tenha acesso ao sistema.
 
 [![](imagens/prototipos/administrador/login.png)](imagens/prototipos/administrador/login.png)    
