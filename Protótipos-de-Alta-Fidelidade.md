@@ -5,10 +5,17 @@
 | 30/03/2017 | 0.0    |                         Criação do Documento                       | Felipe Hargreaves |
 | 30/03/2017 | 0.1    |                         Adição das Interfaces                      | Felipe Hargreaves |
 | 31/03/2017 | 1.0    | Inserção de comentários explicativos sobre as telas dos protótipos | Clarissa Borges   |
+| 01/04/2017 | 1.0    | Índice | Mariana Pícolo   |
+    
+----- 
+# Índice    
+[1. Visão de Administrador](#1-visão-de-administrador)    
+[2. Visão de Coordenador de Curso](#2-visão-de-coordenador-de-curso)    
+-----
 
 ## O Protótipo
 <p align="justify">     
-O protótipo da aplicação foi criado utilizando o <i>software</i> <a href="http://www.adobe.com/br/products/experience-design.html"> Adobe Experience Design.</a>, uma ferramenta muito intuitiva e completa para realizar tal tarefa.    
+O protótipo da aplicação foi criado utilizando o <i>software</i> <a href="http://www.adobe.com/br/products/experience-design.html"> Adobe Experience Design</a>, uma ferramenta muito intuitiva e completa para realizar tal tarefa.    
 <p align="justify">      
 Considerando que o aplicativo possui tipos de usuários distintos com funções diferentes, fez-se necessária a criação de dois protótipos diferentes para uma melhor compreensão do funcionamento do aplicativo: um para a visão do administrador e um para a visão do usuário comum. As telas de cada um dos protótipos são descritas ao longo do documento e podem ser acessadas através dos links abaixo:
 <ul>   
@@ -33,7 +40,7 @@ Depois de carregado, o app mostra ao usuário os campos de usuário e senha do l
 # 1. Visão de Administrador
 ## Menu Principal
 <p align = "justify">
-No menu principal do administrador existem quatro botões. Em cada um dos três primeiros botões é possível ter acesso a uma lista correspondente ao que é descrito em cada botão e, no botão **"+"**, o usuário tem acesso ao menu expandido.
+No menu principal do administrador existem quatro botões. Em cada um dos três primeiros botões é possível ter acesso a uma lista correspondente ao que é descrito em cada botão e, no botão <b>"+"</b>, o usuário tem acesso ao menu expandido.
 </p>
 
 [![](imagens/prototipos/administrador/menu.png)](imagens/prototipos/administrador/menu.png)
@@ -91,6 +98,8 @@ Na tela de criar um novo formulário, haverá opções que permitirão que o adm
 
 [![](imagens/prototipos/administrador/lista_formularios.png)](imagens/prototipos/administrador/lista_formularios.png)
 
+[Início](#Índice)    
+
 # 2. Visão de Coordenador de Curso
 ## Notificações
 <p align = "justify">
@@ -123,4 +132,6 @@ O formulário criado pelo administrador deverá ser preenchido e enviado durante
 Depois da apuração dos formulários, os resultados obtidos poderão ser vistos pelo coordenador.
 </p>
 
-[![](imagens/prototipos/coordenador/resultados_formulario.png)](imagens/prototipos/coordenador/resultados_formulario.png)
+[![](imagens/prototipos/coordenador/resultados_formulario.png)](imagens/prototipos/coordenador/resultados_formulario.png)   
+
+[Início](#Índice)    
