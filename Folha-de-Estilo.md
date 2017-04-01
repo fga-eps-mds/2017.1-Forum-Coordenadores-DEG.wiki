@@ -21,7 +21,44 @@
 
 ## 2. Nomenclatura
 
-<p align="justify">
+<p align="justify">Para declaração de atributos, será utilizado o padrão Camel Case:<\p>
+
+``` C#
+ // Certo
+ var currentPerformanceCounterCategory;
+
+ // Errado
+ var CurrentperformancecounterCategory;
+```
+
+<p align="justify">Para declaração de métodos, será utilizado o padrão Pascal Case:<\p>
+
+``` C#
+ // Certo
+ public void ExampleMethod();
+
+ // Errado
+ public void exampleMethod();
+```
+
+<p align="justify">Para declaração de classes, também será utilizado o padrão Pascal Case:<\p>
+
+``` C#
+ // Certo
+ class ExampleClass
+ {
+    ...
+ }
+
+ // Errado
+ class Exampleclass
+ {
+    ...
+ }
+```
+
+
+<p align="justify"><\p>
 
 ## 3. Formatação
 
