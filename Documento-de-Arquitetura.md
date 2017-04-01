@@ -18,7 +18,6 @@
 [4. Visão de Casos de Uso](#4-visão-de-casos-de-uso)  
 [5. Visão Lógica](#5-visão-lógica)  
 [6. Tamanho e Desempenho](#6-tamanho-e-desempenho)  
-[7. Qualidade](#7-qualidade)  
 
 ------------------------------------
 
@@ -57,7 +56,8 @@ A arquitetura do projeto “Fórum de Coordenadores DEG – UnB” será feita u
 
 * <p align="justify">Controller ou Controladora: Através de camada controller, ocorre a interação entre as outras camadas, ela faz a gestão da aplicação determinando o comportamento das duas camadas restantes.</p>
 
-O modelo de arquitetura adotado por padrão na plataforma Xamarin é o Model - View - ViewModel(MVVM). Este é uma variação do MVC, com a ViewModel realizando funções similares a da Controller atráves de um processo chamado de _Data Binding_ , que realiza a sua conexão com a View. Este modelo pode ser facilmente adaptado de volta para o MVC tradicional, sem ter impactos significativos na qualidade e desenvolvimento do _software_. As camadas _Model_ e _View_ se mantém inalteradas, e a lógica restante do código é realizada seguindo as convenções de uma Controller simples, respondendo à eventos na _View_ e realizando as respectivas mudanças de estado na _Model_.
+<p align="justify">
+O modelo de arquitetura adotado por padrão na plataforma Xamarin é o Model - View - ViewModel(MVVM). Este é uma variação do MVC, com a ViewModel realizando funções similares a da Controller atráves de um processo chamado de _Data Binding_ , que realiza a sua conexão com a View. Este modelo pode ser facilmente adaptado de volta para o MVC tradicional, sem ter impactos significativos na qualidade e desenvolvimento do <i>software</i>. As camadas <i>Model</i> e <i>View</i> se mantém inalteradas, e a lógica restante do código é realizada seguindo as convenções de uma Controller simples, respondendo à eventos na <i>View</i> e realizando as respectivas mudanças de estado na <i>Model</i>.</p>
 
 A um nível de abstração mais alto, o Xamarin considera a divisão de seis camadas (_layers_) em suas aplicações:
 * Data Layer - Persistência não-volátil de dados, normalmente um banco SQLite local.
@@ -180,7 +180,3 @@ Permite aos coordenadores de curso responder durante o fórum um formulário cri
 <p align ="justify">A aplicação não deve ocupar muito espaço no armazenamento do <i>smartphone</i> do usuário, pois não possui funcionalidades que exigem demasiado poder de processamento, que por consequência aumentaria o consumo de bateria. Por ser considerada “leve”, deve fluir sem travamentos, e consumir o mínimo de dados móveis possível, em qualquer <i>smartphone</i> <i>Android</i> (versão 4.4+) ou <i>iOS</i> (versão 9+).
 
 </p>
-
-## 7. Qualidade  
-
-<p align ="justify"> 
