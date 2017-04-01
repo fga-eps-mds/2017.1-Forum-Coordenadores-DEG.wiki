@@ -5,8 +5,7 @@
 | 27/03/2017 |   0.0    |      Início do documento    |  Vitor Falcão |
 | 27/03/2017 |   0.1    |      Suportabilidade, Restrições de Design e Interfaces    |  Vitor Falcão |
 | 27/03/2017 |   0.2    |      Introdução e Usabilidade    |  Romeu Antunes |
-| 01/04/2017 |   0.3    |  Requisitos de licenciamento | Felipe Hargreaves |
-
+| 01/04/2017 |   0.3    |  Requisitos de licenciamento | Felipe Hargreaves |     
 
 ----
 ## Índice
@@ -17,21 +16,18 @@
 [5. Interfaces](#5-interfaces)  
 [6. Requisitos de Licenciamento](#6-funcionalidade)  
 
-
 --------
 
 ## 1. Introdução
 ### 1.1. Finalidade
 <p align ="justify">A finalidade deste documento é listar os requisitos do Fórum de coordenadores DEG que não 
-estão explicitamente expostos no Documento de Arquitetura ou no Documento de Especificação de Casos de Uso.
-
+estão explicitamente expostos no Documento de Arquitetura ou no Documento de Especificação de Casos de Uso.    
 
 ### 1.2. Escopo
 
 <p align ="justify">Os requisitos não funcionais aqui descritos são referentes ao Fórum de Coordenadores DEG , 
  o Fórum tem por objetivo criar um meio de discussão constante sobre as necessidades e dificuldades enfrentadas
- pelos diversos cursos da UnB.
-
+ pelos diversos cursos da UnB.   
 
 ### 1.3. Definições, Acrônimos e Abreviações
  * <p align ="justify">UnB - Universidade de Brasília 
@@ -49,8 +45,7 @@ estão explicitamente expostos no Documento de Arquitetura ou no Documento de Es
 ### 1.5 Visão Geral
 <p align ="justify">O documento de Especificação Suplementar está dividido da seguinte 
 maneira: em cada secção são apresentados os aspectos de usabilidade, confiabilidade e suportabilidade, 
-assim como os requisitos relacionados à cada um e sua descrição. 
-
+assim como os requisitos relacionados à cada um e sua descrição.    
 
 <br/>
 
@@ -106,9 +101,7 @@ Os protótipos de alta fidelidade podem ser encontrados <a href="https://github.
 * Sistema Android 4.4 (KitKat) ou superior.
 * Sistema Mobile iOS 9 ou superior.
 * Xamarin
-* Visual Studio Community
-
-<br>
+* Visual Studio Community   
 
 ## 6. Requisitos de Licenciamento
 <p align = "justify">
