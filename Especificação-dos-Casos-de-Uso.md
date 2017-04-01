@@ -791,12 +791,12 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
       2. O sistema passa para o 3° passo do fluxo principal.  
 **Pontos de Extensão:**
 
-* PE01 - Listar Usuários
+* PE01 - Listar Formulários
 
     Para selecionar a opção de visualizar resultados e o caso de uso ser realizado, deverá ser extendido o caso de uso UC16 - Visualizar formulários.
 
 
-## UC19 - Criar Reunião
+## UC19 - Responder Formulário
 [Clique aqui para voltar ao índice](#Índice)
 <br />
 
