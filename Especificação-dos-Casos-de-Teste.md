@@ -127,8 +127,8 @@ Dados requeridos: O nome do usuário a se selecionar.
 
 ### TC 2.3 - Clicar na opção "editar" de um usuário leva a sua janela de edição
 Descrição: Este caso de teste tem como objetivo verificar se a janela de edição de um usuário específico é selecionada a partir da listagem geral.   
-Pré-Condições: O usuário deve ter realizado login no sistema.
-Pós-Condições: O sistema exibe a tela de edição do usuário selecionado.
+Pré-Condições: O usuário deve ter realizado login no sistema.     
+Pós-Condições: O sistema exibe a tela de edição do usuário selecionado.    
 Dados requeridos: O nome do usuário a se editar, as informações a serem editadas.
 
 <table>
