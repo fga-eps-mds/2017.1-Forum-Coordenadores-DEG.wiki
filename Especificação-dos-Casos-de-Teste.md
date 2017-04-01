@@ -384,26 +384,7 @@
         <td>Selecionar a opção de visualizar formulários.</td>
         <td>O sistema exibe com sucesso todos os formulários existentes.</td>
     </tr>
-</table>
-
-### TC 15.2 -  Visualizar Resultados dos Formulários   
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se os resultados de um formulário cadastrado no sistema estão sendo exibidos com sucesso.     
-<b>Pré-condições:</b> O usuário deve estar autenticado no sistema.   
-<b>Pós-condições:</b> O sistema deve mostrar os resultados de um formulário já respondido.      
-<b>Dados requeridos:</b> Não se aplica.        
-  
-<table>
-    <tr>
-        <td align='center'><b>Passo</b></td>
-        <td align='center'><b>Ações do Passo</b></td>
-        <td align='center'><b>Resultados esperados</b></td>
-    </tr>
-    <tr>
-        <td>1</td>
-        <td>Selecionar a opção de visualizar resultados de um formulário.</td>
-        <td>O sistema exibe com sucesso todos os resultados de um formulário já respondido.</td>
-    </tr>
-</table>
+</table>     
 
 [Início](#Índice)
 
