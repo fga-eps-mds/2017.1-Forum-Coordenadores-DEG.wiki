@@ -5,6 +5,8 @@
 | 16/03/2017 | 0.0    | Criação do Documento | Felipe Hargreaves |
 | 21/03/2017 | 1.0    | Documento de Visão   |     Equipe MDS    |
 | 26/03/2017 | 1.1    | Referências   |     Mariana Pícolo    |
+| 01/04/2017 | 1.2    | Refatorando "Alternativas e Concorrência"   |    Arthur Assis
+    |
 
 ------
 ## Índice
@@ -362,8 +364,12 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
 </table>
 
 ### 3.7 Alternativas e Concorrência
-#### 3.7.1 Métodos de comunicação tradicionais
-Atualmente, o DEG realiza a comunicação com coordenadores participantes dos Fóruns através de serviços de email.
+#### 3.7.1 Email
+Atualmente, o DEG realiza a comunicação com coordenadores participantes dos Fóruns através de serviços de email, esse método não atende as necessidades do cliente, pois nem todos os coordenadores acessam o email regularmente, essa ferramenta se diferencia da solução proposta por ser mais acessível e mais automatizado.
+
+#### 3.7.2 Doodle
+O Doodle é uma ferramenta de agendamento de reuniões, tornando esse processo mais pratico. a diferença entre o "Fórum de Coordenadores DEG - UnB" e o "doodle" é que o "Fórum" é um aplicativo voltado para o problema do cliente. 
+
 
 [Início](#Índice)
 
