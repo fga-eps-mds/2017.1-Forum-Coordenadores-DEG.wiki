@@ -9,7 +9,7 @@
 ## Sumário
 
 [1. Introdução](#1-introdução)  
-[2. Nomenclatura](#1-nomenclatura)
+[2. Nomenclatura](#1-nomenclatura)  
 [3. Formatação](#1-formatação)  
 [4. Boas Práticas](#1-boas-praticas)  
 
