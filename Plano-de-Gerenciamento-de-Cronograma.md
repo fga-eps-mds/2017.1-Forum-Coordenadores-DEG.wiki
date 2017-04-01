@@ -51,7 +51,7 @@
 
 <p align="justify"> &emsp;&emsp; A análise das atividades a serem relizadas e suas unidades de medidas serão por meio de sua duração em dias ou horas.
 <p align="justify">
-&emsp;&emsp;A medida em dias define o prazo em que a atividade sera desenvolvida, dessa forma especificando uma data de começo e uma de termino. Já a medida em horas tem como objetico definir uma medição mais minunciosa da realização das tarefas, para que dessa forma o cálculo dos custos seja mais preciso. É possível visualizar tais medidas de forma mais detalhada no <a href="https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Cronograma">Cronograma</a>.</p>
+&emsp;&emsp;A medida em dias define o prazo em que a atividade sera desenvolvida, dessa forma especificando uma data de começo e uma de termino. Já a medida em horas tem como objetico definir uma medição mais minunciosa da realização das tarefas, para que dessa forma o cálculo dos custos seja mais preciso. É possível visualizar tais medidas de forma mais detalhada no <a href="https://docs.google.com/spreadsheets/d/1clVDx4y_hfg1jNFferZGLET8KvC2lXvmjC_KZQSLhy4/edit#gid=1752697095">Cronograma</a>.</p>
 
 ## 4. Procedimentos organizacionais relacionados
 
