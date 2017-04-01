@@ -6,8 +6,9 @@
 | 01/04/2017 | 0.1    | Testes dos UC2 e UC4 | Felipe Hargreaves |
 | 01/04/2017 | 0.2    | Testes dos UC14, UC15, UC16 | Mariana Pícolo |
 | 01/04/2017 | 0.3    | Testes dos UC17, UC18, UC19 | Arthur Assis |
-| 01/04/2017 | 0.4    | Testes dos UC8, UC9, UC12 | Romeu Carvalho |
-| 01/04/2017 | 0.5    | Testes dos UC10 | Romeu Carvalho |
+| 01/04/2017 | 0.4    | Testes dos UC8, UC9, UC10 | Romeu Carvalho |
+| 01/04/2017 | 0.5    | Testes dos UC11 | Romeu Carvalho |
+| 01/04/2017 | 0.6    | Testes dos UC12 e UC13 | Vitor Falcão |
 # Índice
 
  [**Sistema de Usuários**](#sistema-de-usuários)
@@ -615,7 +616,105 @@
 </table>
 
 
+# TC11 - Remover Reuniões
+### TC 11.1 - Remover Reunião com Antecedência
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se a reunião foi excluída com sucesso.   
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.   
+<b>Pós-condições:</b> O sistema deve excluir a reunião.     
+<b>Dados requeridos:</b> Nenhum.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Clicar em uma reunião marcada.</td>
+        <td>Redirecionar o usuário para a página da reunião.</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Excluir a reunião após entrar na página de edição.</td>
+        <td>Redirecionar o usuário para a página da reunião, confirmando exclusão.</td>
+    </tr>    
+</table>
+
+### TC 11.2 - Remover Reunião após Acontecimento
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se a reunião não foi excluída.   
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.   
+<b>Pós-condições:</b> O sistema deve não excluir a reunião.       
+<b>Dados requeridos:</b> Nenhum.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Clicar em uma reunião que já aconteceu.</td>
+        <td>Redirecionar o usuário para a página da reunião.</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Excluir a reunião após entrar na página de edição.</td>
+        <td>Redirecionar o usuário para a página da reunião, confirmando exclusão.</td>
+    </tr>    
+</table>
+
 # TC12 - Listar Reuniões 
+### TC 12.1 -Mostrar Histórico de reuniões.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar o histórico de reuniões.   
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
+<b>Pós-condições:</b> O sistema deve mostrar o histórico de reuniões.    
+<b>Dados requeridos:</b> Nenhum.     
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha de administrador. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Clicar em Listar reuniões. </td>
+        <td>Histórico completo de Reuniões. </td>
+    </tr>
+</table>
+
 ### TC 12.1 -Mostrar Histórico de reuniões.
 <b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar o histórico de reuniões.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
@@ -671,6 +770,40 @@
         <td>3</td>
         <td>Clicar em Listar reuniões. </td>
         <td>Sistema retornará a mensagem: “Usuário não é um administrador.</td>
+    </tr>
+</table>
+
+# TC13 - Confirmar Presença 
+<b>Descrição:</b> Este caso verifica se o sistema atualizou a confirmação do usuário no Fórum.  
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador e ainda não confirmado no Fórum.    
+<b>Pós-condições:</b> O sistema deve mostrar o usuário como confirmado na reunião.    
+<b>Dados requeridos:</b> Nenhum.     
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha de coordenador. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Selecionar a reunião. </td>
+        <td>Ser direcionado à página da reunião. </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Pressionar botão de confirmação. </td>
+        <td>Sistema atualizar relação do usuário com a reunião específica para confirmado. </td>
     </tr>
 </table>
    
