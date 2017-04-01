@@ -5,8 +5,7 @@
 | 16/03/2017 | 0.0    | Criação do Documento | Felipe Hargreaves |
 | 21/03/2017 | 1.0    | Documento de Visão   |     Equipe MDS    |
 | 26/03/2017 | 1.1    | Referências   |     Mariana Pícolo    |
-| 01/04/2017 | 1.2    | Refatorando "Alternativas e Concorrência"   |    Arthur Assis
-    |
+| 01/04/2017 | 1.2    | Refatorando "Alternativas e Concorrência"   |    Arthur Assis|
 
 ------
 ## Índice
@@ -139,6 +138,11 @@ O aplicativo foi idealizado pela docente Célia Matsunaga, quando percebeu o pro
     <td align='center'>Cliente</td>
     <td align='justify'>Membros do DEG responsáveis pelo fórum.</td>
     <td  align='justify'>Fornecer informações necessárias para a definição dos requisitos.</td>
+  </tr>
+<tr>
+    <td align='center'>Orientação</td>
+    <td align='justify'>Professora e <i>coaches</i> da matéria</td>
+    <td align='justify'>Avaliar o desempenho dos times ao longo da disciplina, provendo auxílio necessário.</td>
   </tr>
 </table>
 
@@ -275,6 +279,42 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
   <tr>
     <td><b>Comentários ou Problemas</b></td>
     <td>Requisição de funcionalidades inviáveis e a fuga da identidade visual da UnB.</td>
+  </tr>
+</table>
+
+#### 3.4.4 Orientação
+<table style="width: 100%">
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>
+      Professora Dra. Carla Rocha <br/>
+      Coaches de GPP <br/>
+      Coaches de MDS <br/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Equipe de orientação e avaliação dos times de gestão e desenvolvimento.</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Professor e <i>coaches</i>.</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Fornecer apoio técnico e metodológico nos assuntos relacionados à ambas disciplinas, provendo os meios para o desenvolvimento correto do projeto proposto.</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>A compreensão dos métodos ensinados durante a disciplina por parte dos alunos orientados, culminando no sucesso da aplicação desenvolvida.</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Médio</td>
+  </tr>
+  <tr>
+    <td><b>Comentários ou Problemas</b></td>
+    <td>-</td>
   </tr>
 </table>
 
@@ -432,7 +472,7 @@ O sistema será desenvolvido na linguagem C#, através do Xamarin, ambiente de d
 
 ### 7.1 Requisitos do Sistema
 <p align="justify">
-O <i>software</i> deve ser executado por qualquer dispositivo móvel que possua os sistemas operacionais <i>Android<i> ou <i>iOS</i>.
+O <i>software</i> deve ser executado por qualquer dispositivo móvel que possua os sistemas operacionais <i>Android</i> ou <i>iOS</i>.
 
 ### 7.2 Requisitos de Desempenho
 <p align="justify">
