@@ -17,7 +17,8 @@
 <p align="justify">     
 O protótipo da aplicação foi criado utilizando o <i>software</i> <a href="http://www.adobe.com/br/products/experience-design.html"> Adobe Experience Design</a>, uma ferramenta muito intuitiva e completa para realizar tal tarefa.    
 <p align="justify">      
-Considerando que o aplicativo possui tipos de usuários distintos com funções diferentes, fez-se necessária a criação de dois protótipos diferentes para uma melhor compreensão do funcionamento do aplicativo: um para a visão do administrador e um para a visão do usuário comum. As telas de cada um dos protótipos são descritas ao longo do documento e podem ser acessadas através dos links abaixo:
+Considerando que o aplicativo possui tipos de usuários distintos com funções diferentes, fez-se necessária a criação de dois protótipos diferentes para uma melhor compreensão do funcionamento do aplicativo: um para a visão do administrador e um para a visão do usuário comum. O protótipo foi apresentado à cliente durante reunião, revisado e validado.
+As telas de cada um dos protótipos são descritas ao longo do documento e podem ser acessadas através dos links abaixo:
 <ul>   
  <li><a href="https://xd.adobe.com/view/72c874ed-ffd2-49a6-9598-30aec048b5a0">Protótipo da visão do administrador</a></li>
  <li><a href="https://xd.adobe.com/view/36d09d88-1f8b-4e58-8b23-ddc294649816">Protótipo da visão do coordenador de curso</a></li>   
