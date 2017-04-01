@@ -2,7 +2,8 @@
 
 |    Data    | Versão |                     Descrição                     |             Autor             |
 |:----------:|:------:|:-------------------------------------------------:|:-----------------------------:|
-| 28/03/2017 |   1.0  |                Estrutura de Tópicos               |         Vitor Borges          |
+| 28/03/2017 |   1.0  | Estrutura de Tópicos |         Vitor Borges          |
+| 01/04/2017 |   1.1  | Aplicar modificações propostas pelo monitor |         Vitor Borges          |
 
 ----
 
@@ -153,19 +154,16 @@ Com base na matriz elaborada é possível definir a faixa de peso para as priori
 | Mudanças no escopo | RN06 | Mudanças no escopo de acordo com a necessidade do cliente ou alterações na equipe | Muito Alto |
 | Atraso nas entregas | RN07 | Dificuldade nas tecnologias impossibilitar as entregas nas datas | Médio |
 | Erros de estimativas | RN08 | Superestimar a capacidade da equipe em relação à tecnologias e gerência errar nas estimativas de custo e tempo | Alto |
-| Dificuldade na utilização das ferramentas | RN09 | Tecnologia nova e com uma ferramenta muito pesada, o que pode vir a ser prejudicial | Baixo |
-| Cliente não sabe da solução | RN10 | Cliente não sabe ao certo qual deve ser a solução implementada | Muito Alto |
 
 ## 6.2 Riscos Positivos
 
 | Causa | ID Risco | Descrição | Impacto |
 |:-----:|:--------:|:---------:|:-------:|
-| Cliente conhece bem o assunto | RP01 | Facilidade de transparecer o processo para a equipe de desenvolvimento | Alto |
-| Motivação da equipe | RP02 | Equipe motivada em desenvolver o sistema | Alto |
-| Integração da equipe | RP03 | Equipe bem integrada sobre o tema e artefatos | Alto |
-| Comunicação com o cliente | RN04 | Cliente disponível para comunicações e dúvidas | Baixo |
-| Equie nivelada | RN05 | Equipe no mesmo semestre e alinhada no conhecimento | Médio |
-
+| Motivação da equipe | RP01 | Equipe motivada em desenvolver o sistema | Alto |
+| Integração da equipe | RP02 | Equipe bem integrada sobre o tema e artefatos | Alto |
+| Comunicação com o cliente | RN03 | Cliente disponível para comunicações e dúvidas | Baixo |
+| Equie nivelada | RN04 | Equipe no mesmo semestre e alinhada no conhecimento | Médio |
+| Membros ganharem bolsas de extensão | RN05 | Propostas de bolsas pelo projeto | Alto |
 
 # 7. Análise e Resposta aos Riscos
 
@@ -181,14 +179,13 @@ Com base na matriz elaborada é possível definir a faixa de peso para as priori
 | RN06 | Muito Alta  | Muito Alto |  Muito Alta | Replanejar o escopo, custos e tempo |
 | RN07 | Média | Médio | Baixo | Paralelizar as dívidas técnicas com o que deve ser implementado |
 | RN08 | Alto | Alto | Alta | Refazer e analisar o cronograma ou renegociar escopo |
-| RN09 | Médio | Baixo | Baixo | Mitigar - estudo controlado |
-| RN10 | Muito Alto | Muito Alto | Muito Alta | Propor soluções ou criar oportunidades de solução nas fases de elicitação |
 
 ## 7.2 Riscos Posistivos
 
 | Risco | Probabilidade | Impacto | Prioridade |               Ação               |
 |:-----:|:-------------:|:-------:|:----------:|:--------------------------------:|
-| RP01 | Alto | Alto | Alta | Explorar - extrair o máximo de informações |
-| RP02 | Alto | Alto | Alta | Manter - continuar motivando |
+| RP01 | Alto | Alto | Alta | Manter - continuar motivando |
+| RP02 | Alto | ALto | Alta | Manter - continuar integrado, comunicar sempre |
 | RP03 | Alto | Baixo | Médio | Explorar - retirar dúvidas assim que surgirem |
 | RP04 | Alto | Médio | Média | Manter - transmitir conhecimento à todos |
+| RP05 | Alto | Alto | Alto | Explorar - aceitar as propostas de bolsa |
