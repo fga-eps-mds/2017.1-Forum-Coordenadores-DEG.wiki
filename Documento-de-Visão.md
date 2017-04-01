@@ -6,6 +6,8 @@
 | 21/03/2017 | 1.0    | Documento de Visão   |     Equipe MDS    |
 | 26/03/2017 | 1.1    | Referências   |     Mariana Pícolo    |
 | 01/04/2017 | 1.2    | Refatorando "Alternativas e Concorrência"   |    Arthur Assis|
+| 01/04/2017 | 1.3    | Refatorando Descrição das Partes Interessadas | Felipe Hargreaves |
+
 
 ------
 ## Índice
