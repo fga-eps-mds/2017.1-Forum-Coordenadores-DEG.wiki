@@ -117,8 +117,6 @@ As hierarquias do DEG e da reitoria estão ilustradas abaixo:
 [![](imagens/hierarquia_reitoria.png)](imagens/hierarquia_reitoria.png)
 [![](imagens/hierarquia_deg.png)](imagens/hierarquia_deg.png)
 
-O relacionamento direto entre as partes interessadas estão ilustradas abaixo, a parte interessada que está ligada com o fim da seta comunica-se diretamente com as partes interessadas ligadas com a ponta da seta. Todas as partes interessadas se comunicam indiretamente no projeto.
-
 ### 7. Referências Bibliográficas
 
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
