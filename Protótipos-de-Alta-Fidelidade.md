@@ -84,7 +84,7 @@ Haverá também uma opção que permitirá que uma lista de fóruns já criados 
 
 ## Manutenção de Formulários
 <p align = "justify">
-Na tela de criar um novo formulário, haverá opções que permitirão que o administrador crie mais de um tipo de pergunta. Por exemplo, ele poderá adicionar, em um mesmo formulário, uma pergunta que permita ao coordenador escolher apenas uma opção, uma pergunta que permita escolher mais de uma opção e uma pergunta dissertativa.
+Na tela de criar um novo formulário, haverá opções que permitirão que o administrador crie mais de um tipo de pergunta. Por exemplo, ele poderá adicionar, em um mesmo formulário, uma pergunta que permita ao coordenador responder selecionando apenas uma opção, uma pergunta que permita a resposta com mais de uma opção e uma pergunta com resposta dissertativa.
 </p>
 
 [![](imagens/prototipos/administrador/criar_formulario.png)](imagens/prototipos/administrador/criar_formulario.png)
