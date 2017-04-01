@@ -9,11 +9,11 @@
 ## Sumário
 
 [1. Introdução](#1-introdução)   
-[2. Processo de Gerenciamento das Partes Interessadas](#6-processo-de-gerenciamento-das-partes-interessadas)   
-[3. Identificação e Registro das Partes Interessadas](#2-registro-das-partes-interessadas)    
-[4. Análise e Avaliação das Partes Interessadas](#3-análise-e-avaliação-das-partes-interessadas)      
-[5. Requisitos de comunicação das Partes Interessadas](#4-requisitos-de-comunicação-das-partes-interessadas)   
-[6. Inter-relações e Hierarquia entre Partes Interessadas](#5-inter-relações-e-hierarquia-entre-partes-interessadas)
+[2. Processo de Gerenciamento das Partes Interessadas](#2-processo-de-gerenciamento-das-partes-interessadas)   
+[3. Identificação e Registro das Partes Interessadas](#3-registro-das-partes-interessadas)    
+[4. Análise e Avaliação das Partes Interessadas](#4-análise-e-avaliação-das-partes-interessadas)      
+[5. Requisitos de comunicação das Partes Interessadas](#5-requisitos-de-comunicação-das-partes-interessadas)   
+[6. Inter-relações e Hierarquia entre Partes Interessadas](#6-inter-relações-e-hierarquia-entre-partes-interessadas)  
 [7. Referências Bibliográficas](#7-referências-bibliográficas)   
 
 -----
@@ -36,7 +36,7 @@ Descrição das atividades do processo:
 * **Planejar estratégia para quebra de resistências**: A equipe de gerência deve planejar estratégias para a transpor obstáculos encontrados durante o projeto. Os riscos e medidas para contê-los deveram ser descritos no [Plano de Gerenciamento de Riscos](Plano-de-Gerenciamento-de-Riscos.md).
 * **Controlar**: A equipe de gerência deve monitorar a comunicação, engajamento e interação de todas as partes interessadas.
 
-### 2. Identificação e Registro das Partes Interessadas
+### 3. Identificação e Registro das Partes Interessadas
 
 O Registro das Partes Interessadas é o resultado do processo de identificação destas, ele contém todos os detalhes a respeito das partes identificadas, tais como:
 
@@ -46,31 +46,32 @@ O Registro das Partes Interessadas é o resultado do processo de identificação
 
 * **Classificação das partes interessadas:** Interna ou externa; de apoio, neutra.
 
-#### 2.1 Registro das Partes Interessadas
+#### 3.1 Registro das Partes Interessadas
 | ID | Nome | Tipo | Organização | Posição na organização | Principal papel no projeto | Principal responsabilidade no projeto |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | Célia Matsunaga Meneses | Externo | Decanato de Ensino e Graduação | Técnica Administrativa | Cliente | Estabelecer conexão direta entre equipe de desenvolvimento e decanato; Levantar e validar requisitos; Testar aplicação |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 | Thiago Canabrava Moreira | Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
+| 1 | Thiago Canabrava Moreira | Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
 | 2 | Danilo Barros Mendes |  Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
-| 2 | Vitor Bertulucci Borges | Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
-| 2 | Lucas Rufino Travassos | Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
-| 2 | Arthur José B. O. Assis | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
-| 2 | Felipe de O. Hargreaves | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
-| 2 | Mariana Nunes Pícolo | Interno | MDS | Estudante | Desenvolvedora | Arquitetar e desenvolver projeto. |
-| 2 | Breno Mariz de P. Martins | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
-| 2 | Clarissa Lima Borges | Interno | MDS | Estudante | Desenvolvedora | Arquitetar e desenvolver projeto. |
-| 2 | Vitor Falcao H Costa | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
-| 2 | Romeu Carvalho Antunes | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
+| 3 | Vitor Bertulucci Borges | Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
+| 4 | Lucas Rufino Travassos | Interno | GPP | Estudante | Gerente | Gerenciar o projeto e a equipe de desenvolvimento. |
+| 5 | Arthur José B. O. Assis | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
+| 6 | Felipe de O. Hargreaves | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
+| 7 | Mariana Nunes Pícolo | Interno | MDS | Estudante | Desenvolvedora | Arquitetar e desenvolver projeto. |
+| 8 | Breno Mariz de P. Martins | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
+| 9 | Clarissa Lima Borges | Interno | MDS | Estudante | Desenvolvedora | Arquitetar e desenvolver projeto. |
+| 10 | Vitor Falcao H Costa | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
+| 11 | Romeu Carvalho Antunes | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
+| 12 | Célia Matsunaga Meneses | Externo | Decanato de Ensino e Graduação | Técnica Administrativa | Cliente | Estabelecer conexão direta entre equipe de desenvolvimento e decanato; Levantar e validar requisitos; Testar aplicação |
+| 2 |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |
 
-### 3. Análise e Avaliação das Partes Interessadas
+
+### 4. Análise e Avaliação das Partes Interessadas
 
 A análise e avaliação das partes interessadas é obtida pela média da importância do membro para o projeto. A média da importância é a média das seguintes características:
 * **Interesse**: representa a preocupação em relação aos objetivos do projeto.
@@ -82,7 +83,7 @@ Para todos os itens, seus valores possuem um intervalo limite de 0 á 5. A anál
 
 | ID | Interesse | Poder | Influência | Impacto | Média da importância |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **01** | 5 | 3 | 5 | 5 | |
+| **01** | 4 | 3 | 3 | 5 | |
 | **02** | | | | | |
 | **03** | | | | | |
 | **04** | | | | | |
@@ -91,8 +92,11 @@ Para todos os itens, seus valores possuem um intervalo limite de 0 á 5. A anál
 | **07** | | | | | |
 | **08** | | | | | |
 | **09** | | | | | |
+| **10** | | | | | |
+| **11** | | | | | |
+| **12** | | | | | |
 
-### 4. Requisitos de Comunicação das Partes Interessadas
+### 5. Requisitos de Comunicação das Partes Interessadas
 
 Para comunicações serão utilizados 3 ferramentas:
 
@@ -102,13 +106,16 @@ Para comunicações serão utilizados 3 ferramentas:
 
 Para a comunicação da equipe de desenvolvimento com o restante das partes interessadas são realizadas reuniões presenciais para levantamento de requisitos, apresentação das funcionalidades prontas, dúvidas recorrentes, entre outros assuntos relevantes ao projeto. As reuniões são gravadas para serem analizadas novamente.
 
-### 5. Inter-relações e Hierarquia entre Partes Interessadas
+### 6. Inter-relações e Hierarquia entre Partes Interessadas
 
 As relações entre as organizações e a hierarquia dentro das mesmas estão ilustradas abaixo. Para facilitar a ilustração, as partes interessadas foram representadas como:
 
+[![](imagens/hierarquia_projeto.png)](imagens/hierarquia_projeto.png)
 
-As hierarquias das duas organizações participantes do projeto estão ilustradas abaixo:   
+As hierarquias do DEG e da reitoria estão ilustradas abaixo:   
 
+[![](imagens/hierarquia_reitoria.png)](imagens/hierarquia_reitoria.png)
+[![](imagens/hierarquia_deg.png)](imagens/hierarquia_deg.png)
 
 O relacionamento direto entre as partes interessadas estão ilustradas abaixo, a parte interessada que está ligada com o fim da seta comunica-se diretamente com as partes interessadas ligadas com a ponta da seta. Todas as partes interessadas se comunicam indiretamente no projeto.
 
