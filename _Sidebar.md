@@ -36,6 +36,6 @@
   * [:white_check_mark: Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 * [:exclamation: Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Documento-de-Arquitetura)
 * [:exclamation: Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
-* [:exclamation: Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
+* [:white_check_mark: Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
 * [:x: Relatório de Execução dos Testes]()
 * [:white_check_mark: Protótipos de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Prot%C3%B3tipos-de-Alta-Fidelidade)
