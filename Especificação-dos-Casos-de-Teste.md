@@ -220,12 +220,40 @@
     <tr>
         <td>2</td>
         <td>Selecionar a opção de confirmação de exclusão do usuário selecionado.</td>
-        <td>O sistema remove os dados do usuário selecionado, exibe uma mensagem confirmando a ação e retorna para a listagem de usuários. O usuário removido não aparece mais na listagem.</td>
+        <td>O sistema edita os dados do coordenador, exibe uma mensagem confirmando a ação e volta para a lista de usuários.</td>
     </tr>
     <tr>
         <td>3</td>
         <td>Editar os dados desejados e selecionar "Submeter".</td>
         <td>O sistema edita os dados que o administrador modificou e exibe a tela detalhada de um coordenador.</td>
+    </tr>
+</table>
+### TC 3.2 - Cancelar a edição do usuário.
+<b>Descrição:</b> Este caso de teste serve para verificar se a edição de um usuário é cancelada ao selecionar a opção de "Cancelar".
+<b>Pré-condições:</b> O usuário deve estar logado no sistema e deve estar na tela de edição de usuário.  
+<b>Pós-condições:</b> Os dados do usuário devem ser mantidos sem edição.   
+<b>Dados requeridos:</b> Os dados sem alteração são exibidos nos detalhes do coordenador.  
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>A partir da tela de listagem de usuários, selecionar a opção "Editar" para o usuário desejado.</td>
+        <td>O sistema exibe uma tela que permite edição de dados de um coordenador específico.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Selecionar a opção de cancelar exclusão do usuário selecionado.</td>
+        <td>O sistema exibe uma confirmação perguntando ao usuário se ele realmente deseja cancelar a edição.</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Confirmar o cancelamento das edições.</td>
+        <td>O sistema mostra os dados específicos do cooordenador sem edição.</td>
     </tr>
 </table>
 
