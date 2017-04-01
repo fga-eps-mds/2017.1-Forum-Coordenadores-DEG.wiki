@@ -5,7 +5,7 @@
 | 31/03/2017 | 0.0    | Criação do Documento | Felipe Hargreaves |
 | 01/04/2017 | 0.1    | Testes dos UC2 e UC4 | Felipe Hargreaves |
 | 01/04/2017 | 0.2    | Testes dos UC14, UC15, UC16 | Mariana Pícolo |
-
+| 01/04/2017 | 0.3    | Testes dos UC17, UC18, UC19 | Arthur Assis |
 # Índice
 
  [**Sistema de Usuários**](#sistema-de-usuários)
@@ -274,6 +274,7 @@
 
 [Início](#Índice)
 
+# Sistema de Formulários
 # TC14 - Criar Formulário
 ### TC 14.1 - Criar um novo formulário
 <b>Descrição:</b> Este caso de teste tem como objetivo verificar se o formulário foi criado com sucesso no sistema.    
@@ -492,6 +493,177 @@
         <td>6</td>
         <td>Clicar no botão “Submeter”</td>
         <td>O sistema valida as opções, exibe uma mensagem de erro de que não é possível editar um formulário sem Título ou Descrição, ou campos de perguntas vazios.</td>
+    </tr>
+</table>
+
+[Início](#Índice)
+# TC17 - Remover Formulário
+### TC 17.1 -  remover um formulário do sistema
+<b>Descrição:</b>  Esse caso de teste tem como objetivo conferir se o administrador consegue remover um formulário de sistema com sucesso.         
+<b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
+<b>Pós-condições:</b> O formulário e suas informações devem ser removidos do banco de dados.        
+<b>Dados requeridos:</b> O formulário a ser removido.     
+  
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>O usuário realiza log in.</td>
+        <td align='center'>Usuário inicia a sessão e é redirecionado para página inicial</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Usuário escolhe um formulário e clica em remover.</td>
+        <td align='center'>O sistema retorna uma mensagem requerendo confirmação da ação.</td>
+    </tr>
+   <tr>
+        <td>3</td>
+        <td>O usuário confirma a remoção. </td>
+        <td align='center'>O sistema retorna uma mensagem informando que o formulário foi removido com sucesso.</td>
+    </tr>
+</table>
+
+### TC 17.2 -   iniciar a remoção de formulário do sistema e cancelar a mesma
+<b>Descrição:</b> Esse caso de teste tem como objetivo conferir se o usuário consegue cancelar a remoção de um formulário do sistema.         
+<b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
+<b>Pós-condições:</b>  O formulário e suas informações devem ser mantidas do banco de dados.        
+<b>Dados requeridos:</b> O formulário escolhido.     
+  
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>O usuário realiza log in.</td>
+        <td align='center'>Usuário inicia a sessão e é redirecionado para página inicial</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Usuário escolhe um formulário e clica em remover.</td>
+        <td align='center'>O sistema retorna uma mensagem requerendo confirmação da ação.</td>
+    </tr>
+   <tr>
+        <td>3</td>
+        <td>O usuário cancela remoção. </td>
+        <td align='center'>O sistema retorna uma mensagem informando a remoção foi cancelada.</td>
+    </tr>
+</table>
+
+[Início](#Índice)
+# TC18 - Visualizar Resultados
+### TC 18.1 -   Exibir resultado de um formulário
+<b>Descrição:</b>  Este caso de teste tem como objetivo verificar se o resultado de um formulário foi exibido de forma correta.  
+<b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
+<b>Pós-condições:</b>  O sistema exibe o resultado do formulário.       
+<b>Dados requeridos:</b> O formulário escolhido.     
+  
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>O usuário realiza log in.</td>
+        <td align='center'>Usuário inicia a sessão e é redirecionado para página inicial</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Usuário Na janela principal, o usuário seleciona a opção "Formulários".</td>
+        <td align='center'>O sistema redireciona o usuário para a listagem de formulários.</td>
+    </tr>
+   <tr>
+        <td>3</td>
+        <td>Na listagem de formulários, o usuário seleciona a opção “Resultados” no formulário escolhido. </td>
+        <td align='center'>
+O sistema exibe gráficos e tabelas com os resultados das perguntas deste formulário escolhido. 
+</td>
+    </tr>
+</table>
+
+[Início](#Índice)
+# TC19 - Responder Formulário
+### TC 19.1 - Responder formulário de forma correta
+<b>Descrição:</b>  Este caso de teste tem como objetivo verificar se as informações de formulário respondido corretamente são salvas no sistema.  
+<b>Pré-condições:</b> O usuário precisa estar logado.    
+<b>Pós-condições:</b>  O O sistema grava as respostas daquele usuário no banco de dados.       
+<b>Dados requeridos:</b> O formulário a ser respondido.     
+  
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>O usuário realiza log in.</td>
+        <td align='center'>Usuário inicia a sessão e é redirecionado para página inicial</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Usuário Na janela principal, o usuário seleciona a opção "Formulários".</td>
+        <td align='center'>O sistema redireciona o usuário para a listagem de formulários.</td>
+    </tr>
+   <tr>
+        <td>3</td>
+        <td>Na listagem de formulários, o usuário seleciona a opção “Responder” no formulário escolhido. </td>
+        <td align='center'>
+O sistema redireciona o usuário para a tela de resposta de formulário. 
+</td>
+    </tr>
+ <tr>
+        <td>4</td>
+        <td>O usuário responde todas as questões do formulário e clica em enviar. </td>
+        <td align='center'>
+O sistema exibe uma mensagem para o usuário confirmando o envio das respostas.  
+</td>
+    </tr>
+</table>
+
+### TC 19.2 -  Responder formulário de forma incorreta.
+<b>Descrição:</b>  Este caso de teste tem como objetivo verificar se as informações de formulário é respondido incorretamente são descartadas pelo sistema.  
+<b>Pré-condições:</b> O usuário precisa estar logado.    
+<b>Pós-condições:</b>  O sistema informará o usuário sobre o erro.       
+<b>Dados requeridos:</b> O formulário a ser respondido.     
+  
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>O usuário realiza log in.</td>
+        <td align='center'>Usuário inicia a sessão e é redirecionado para página inicial</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Usuário Na janela principal, o usuário seleciona a opção "Formulários".</td>
+        <td align='center'>O sistema redireciona o usuário para a listagem de formulários.</td>
+    </tr>
+   <tr>
+        <td>3</td>
+        <td>Na listagem de formulários, o usuário seleciona a opção “Responder” no formulário escolhido. </td>
+        <td align='center'>
+O sistema redireciona o usuário para a tela de resposta de formulário. 
+</td>
+    </tr>
+ <tr>
+        <td>4</td>
+        <td>O usuário responde questões do formulário deixando algumas em branco e clica em enviar. </td>
+        <td align='center'>
+O sistema exibe uma mensagem informando algumas questões não foram respondidas.  
+</td>
     </tr>
 </table>
 
