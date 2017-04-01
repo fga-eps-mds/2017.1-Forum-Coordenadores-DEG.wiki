@@ -39,7 +39,7 @@
 * **Definir atividades:** Essa atividade se concentra em definir quais são as atividades a serem cumpridas durante o projeto e listá-las. Essa atividade deve ser realizada em equipe, pela gerência, para que em comum acordo as atividades sejam definidas. Para o projeto essa atividade se baseará na metodologia tradicional RUP.
 * **Definir marcos:** Essa atividade consiste em colocar marcos importantes do projeto, como entregas de software, no cronograma, para que a equipe se baseie nesses marcos para que possa atingir os objetivos especificos de cada marco.
 * **Sequenciar atividades:** Representa o esforço alocado para colocar as atividades listadas em ordem de prioridade para execução, levando em conta os marcos encontrados.
-* **Estimar duração e recursos:** A equipe de gerência deve estimar a duração e recursos das atividades listadas, baseando-se nas experiências e opiniões especializadas. A estimação dos recursos está principalmente ligada a quantas pessoas serão necessárias para realizar dada tarefa, assim atribui-se responsáveis para realizar as tarefas listadas, que podem ser tanto da equipe de gerência, quanto da de  desenvolvimento. Já para a estimação da duração, a equipe de gerência deve estimar a duração com base na experiência especializada de projetos semelhantes, assim como na análise PERT, que estima durações otimistas, pessimistas e esperadas, e ao final gera a média ponderada de tais durações. Após definida a duração, deve-se então definir datas para início das atividades.]
+* **Estimar duração e recursos:** A equipe de gerência deve estimar a duração e recursos das atividades listadas, baseando-se nas experiências e opiniões especializadas. A estimação dos recursos está principalmente ligada a quantas pessoas serão necessárias para realizar dada tarefa, assim atribui-se responsáveis para realizar as tarefas listadas, que podem ser tanto da equipe de gerência, quanto da de  desenvolvimento. Já para a estimação da duração, a equipe de gerência deve estimar a duração com base na experiência especializada de projetos semelhantes, assim como na análise PERT, que estima durações otimistas, pessimistas e esperadas, e ao final gera a média ponderada de tais durações. Após definida a duração, deve-se então definir datas para início das atividades.
 * **Desenvolver cronograma:** Com as atividades listadas, sequenciadas, estimadas e alocadas para responsáveis, deve-se construir o cronograma com base nessas informações.
 * **Controlar cronograma:** Tal atividade consiste em analisar o cumprimento e execução das atividades definidas no cronograma criado. Também deve-se analisar se os recursos alocados para as atividades estão corretos, assim como a duração estimada. Caso haja divergência entre o executado e o estimado, deve-se então solicitar mudança no cronograma, que será realizada pela equipe de gerência durante a manutenção do cronograma.
 
@@ -50,13 +50,13 @@
 ## 3. Precisão e unidades de medidas
 
 <p align="justify"> &emsp;&emsp; A análise das atividades a serem relizadas e suas unidades de medidas serão por meio de sua duração em dias ou horas.
-
-&emsp;&emsp;A medida em dias define o prazo em que a atividade sera desenvolvida, dessa forma especificando uma data de começo e uma de termino. Já a medida em horas tem como objetico definir uma medição mais minunciosa da realização das tarefas, para que dessa forma o cálculo dos custos seja mais preciso. É possível visualizar tais medidas de forma mais detalhada no [Cronograma](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Cronograma). </p>
+<p align="justify">
+&emsp;&emsp;A medida em dias define o prazo em que a atividade sera desenvolvida, dessa forma especificando uma data de começo e uma de termino. Já a medida em horas tem como objetico definir uma medição mais minunciosa da realização das tarefas, para que dessa forma o cálculo dos custos seja mais preciso. É possível visualizar tais medidas de forma mais detalhada no <a href="https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Cronograma">Cronograma</a>.</p>
 
 ## 4. Procedimentos organizacionais relacionados
 
 <p align="justify"> &emsp;&emsp; Para controlar o cronograma, se tomará por base o <a href="https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-do-Projeto">Plano de Gerenciamento do Projeto</a>, o <a href="https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Cronograma">Cronograma</a> e as informações de desempenho coletadas durante a execução ao longo do projeto.
-
+<p align="justify">   
 &emsp;&emsp; Com Plano de Gerenciamento do Projeto, a linha base do cronograma e usando como base a <a href="https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/EAP">EAP</a>, que descreve as atividades a serem realizadas e em qual momento do projeto isso deve ocorrer, se compara com dados reais com o objetivo de julgar se é necessário a tomada de uma ação corretiva, preventiva ou uma mundança. </p>
 
 ## 5. Processos para definição e manutenção do cronograma
