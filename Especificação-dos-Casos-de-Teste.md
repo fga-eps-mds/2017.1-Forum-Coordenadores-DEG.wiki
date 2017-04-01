@@ -67,6 +67,189 @@
 
 [Início](#Índice)
 
+### TC 1.1 - Um novo usuário é cadastrado corretamente
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o novo usuário foi cadastrado no sistema de forma correta.     
+<b>Pré-Condições:</b> O usuário deve ter realizado login no sistema, e o novo usuário não ser cadastrado no sistema.    
+<b>Pós-Condições:</b> O sistema cadastra o novo usuário.   
+<b>Dados requeridos:</b> Nome, senha, e-mail, matrícula, tipo de usuário e curso quando o tipo é coordenador.  
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a página inicial do app.</td>
+        <td>Ser exibida a página inicial.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Acessar a página de cadastro de usuários.</td>
+        <td>Ser exibida a página de cadastro de usuários.</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher o campo  "Nome de usuário".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Preencher o campo  "Matrícula usuário".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Preencher o campo  "Senha".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Preencher o campo  "E-mail".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>Marcar a opção  "Tipo de usuário".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>Preencher o campo  "Curso".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>Clicar no botão  "Cadastrar usuário".</td>
+        <td> Um novo usuário é cadastrado corretamente.</td>
+    </tr>
+
+</table>
+
+### TC 1.2 - Um novo usuário é cadastrado com campos não preenchidos.
+<b>Descrição:</b> Este caso de teste tem como objetivo impedir a criação de um novo usuário com dados ausentes.     
+<b>Pré-Condições:</b> O usuário deve ter realizado login no sistema, e o novo usuário não ser cadastrado no sistema.    
+<b>Pós-Condições:</b> O sistema informará o usuário de um erro.   
+<b>Dados requeridos:</b> Nome, senha, e-mail, matrícula, tipo de usuário e curso quando o tipo é coordenador.  
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a página inicial do app.</td>
+        <td>Ser exibida a página inicial.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Acessar a página de cadastro de usuários.</td>
+        <td>Ser exibida a página de cadastro de usuários.</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher o campo  "Nome de usuário".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Preencher o campo  "Matrícula usuário".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Preencher o campo  "Senha".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Preencher o campo  "E-mail".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>Marcar a opção  "Tipo de usuário".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>Preencher o campo  "Curso".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>Clicar no botão  "Cadastrar usuário" deixando algum campo em branco.</td>
+        <td> O sistema exibe uma mensagem informando que um ou mais campos não foram preenchidos .</td>
+    </tr>
+
+</table>
+
+
+### TC 1.3 - Um novo usuário é cadastrado com campos preenchidos incorretamente.
+<b>Descrição:</b> Este caso de teste tem como objetivo impedir a criação de um novo usuário com dados inválidos.     
+<b>Pré-Condições:</b> O usuário deve ter realizado login no sistema, e o novo usuário não ser cadastrado no sistema.    
+<b>Pós-Condições:</b> O sistema informará o usuário de um erro.   
+<b>Dados requeridos:</b> Nome, senha, e-mail, matrícula, tipo de usuário e curso quando o tipo é coordenador.  
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a página inicial do app.</td>
+        <td>Ser exibida a página inicial.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Acessar a página de cadastro de usuários.</td>
+        <td>Ser exibida a página de cadastro de usuários.</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher o campo  "Nome de usuário".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Preencher o campo  "Matrícula usuário".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Preencher o campo  "Senha".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Preencher o campo  "E-mail".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>Marcar a opção  "Tipo de usuário".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>Preencher o campo  "Curso".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>Clicar no botão  "Cadastrar usuário" deixando algum campo preenchido incorretamente.</td>
+        <td> O sistema exibe uma mensagem informando que um ou mais campos foram preenchidos de forma incorreta.</td>
+    </tr>
+
+</table>
+
+[Início](#Índice)
+
 # TC2 - Listar Usuários
 ### TC 2.1 - Todos os usuários são exibidos corretamente
 <b>Descrição:</b> Este caso de teste tem como objetivo verificar se todos os usuários cadastrados no sistema são listados de forma correta.     
@@ -329,6 +512,170 @@
         <td>Selecionar a opção de confirmação.</td>
         <td>O sistema remove os dados do usuário, exibe uma mensagem confirmando a ação e retorna para a página de login do aplicativo. Caso o usuário tente realizar login novamente, a ação falhará. </td>
     </tr>
+</table>
+
+# TC6 - Efetuar login
+[Início](#Índice)
+### TC 6.1 - Um usuário efetua login no sistema
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se um usuário efetuou login no sistema de forma correta.     
+<b>Pré-Condições:</b> O usuário deve ser cadastrado no sistema.
+<b>Pós-Condições:</b> O usuário efetua login no sistema.   
+<b>Dados requeridos:</b> Matrícula e senha.  
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a página inicial do app sem estar logado.</td>
+        <td>Ser exibida a página de login.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Preencher o campo  "Matrícula".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher o campo  "Senha".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Clicar no botão  "Login".</td>
+        <td> O usuário efetua login corretamente.</td>
+    </tr>
+
+</table>
+
+### TC 6.2 - Um usuário tenta efetuar login no sistema com dados preenchidos de forma inválida 
+<b>Descrição:</b> Este caso de teste tem como objetivo impedir que um usuário efetue login no sistema com dados que não correspondem a um usuário cadastrado.     
+<b>Pré-Condições:</b> O usuário deve ser cadastrado no sistema.
+<b>Pós-Condições:</b> O sistema exibe uma mensagem de erro.   
+<b>Dados requeridos:</b> Matrícula e senha.  
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a página inicial do app sem estar logado.</td>
+        <td>Ser exibida a página de login.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Preencher o campo  "Matrícula".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher o campo  "Senha".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Clicar no botão  "Login" com campos preenchidos de forma incorreta.</td>
+        <td> O sistema exibe uma mensagem informando que o usuário preencheu um ou mais campos incorretamente.</td>
+    </tr>
+</table>
+
+# TC7 - Alterar senha
+[Início](#Índice)
+### TC 7.1 - Um usuário altera a própria senha
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se um usuário alterou a senha no sistema de forma correta. 
+<b>Pré-Condições:</b> O usuário deve estar logado no sistema.
+<b>Pós-Condições:</b> O usuário altera a própria senha no sistema.   
+<b>Dados requeridos:</b> Senha antiga e senha nova.  
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a página inicial do app.</td>
+        <td>Ser exibida a página inicial do app.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Selecionar a opção de alterar senha.</td>
+        <td>Ser exibida a página de alteração de senha.</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher o campo  "Senha atual".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Preencher o campo  "Senha nova".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Preencher o campo  "Confirmar senha nova".</td>
+        <td align='center'> - </td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Clicar no botão  "Alterar senha".</td>
+        <td> O sistema altera a senha do usuário.</td>
+    </tr>
+
+</table>
+
+
+### TC 7.2 - Um usuário altera a própria senha com dados inválidos
+<b>Descrição:</b> Este caso de teste tem como objetivo impedir que um usuário alteroe a senha no sistema com dados inválidos. 
+<b>Pré-Condições:</b> O usuário deve estar logado no sistema.
+<b>Pós-Condições:</b> O exibe uma mensagem de erro.   
+<b>Dados requeridos:</b> Senha antiga e senha nova.  
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a página inicial do app.</td>
+        <td>Ser exibida a página inicial do app.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Selecionar a opção de alterar senha.</td>
+        <td>Ser exibida a página de alteração de senha.</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher o campo  "Senha atual".</td>
+        <td align='center'> - .</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Preencher o campo  "Senha nova".</td>
+        <td align='center'> - .</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Preencher o campo  "Confirmar senha nova".</td>
+        <td align='center'> - .</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Clicar no botão  "Alterar senha" com dados inválidos.</td>
+        <td> O informa o usuário que os campos foram preenchidos de forma incorreta.</td>
+    </tr>
+
 </table>
 
 # Sistema de Reuniões
