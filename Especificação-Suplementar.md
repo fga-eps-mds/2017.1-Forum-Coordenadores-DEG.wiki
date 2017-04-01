@@ -5,6 +5,7 @@
 | 27/03/2017 |   0.0    |      Início do documento    |  Vitor Falcão |
 | 27/03/2017 |   0.1    |      Suportabilidade, Restrições de Design e Interfaces    |  Vitor Falcão |
 | 27/03/2017 |   0.2    |      Introdução e Usabilidade    |  Romeu Antunes |
+| 01/04/2017 |   0.3    |  Requisitos de licenciamento | Felipe Hargreaves |
 
 
 ----
@@ -111,3 +112,5 @@ Os protótipos de alta fidelidade podem ser encontrados <a href="https://github.
 
 ## 6. Requisitos de Licenciamento
 <p align = "justify">
+Será utilizada a licença <i>GNU General Public License v3.0</i> - GPLv3.
+</p>
