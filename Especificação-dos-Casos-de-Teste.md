@@ -6,6 +6,7 @@
 | 01/04/2017 | 0.1    | Testes dos UC2 e UC4 | Felipe Hargreaves |
 | 01/04/2017 | 0.2    | Testes dos UC14, UC15, UC16 | Mariana Pícolo |
 | 01/04/2017 | 0.3    | Testes dos UC17, UC18, UC19 | Arthur Assis |
+| 01/04/2017 | 0.4    | Testes dos UC8, UC9, UC12 | Romeu Carvalho |
 # Índice
 
  [**Sistema de Usuários**](#sistema-de-usuários)
@@ -272,9 +273,305 @@
     </tr>
 </table>
 
+# Sistema de Reuniões
 [Início](#Índice)
+# TC8 - Criar Reunião
+### TC 8.1 - Criar uma reunião preenchendo todos os campos
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se a reunião foi cadastrada com sucesso no sistema.    
+<b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
+<b>Pós-condições:</b> O sistema cria a reunião e redireciona para a página da reunião.    
+<b>Dados requeridos:</b> Dados da reunião.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha de administrador.</td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na página de criação de reunião.</td>
+        <td>Ser exibida a página de criação de reuniões. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher campos 1,2,3...</td>
+        <td> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Clicar em “Criar Reunião”</td>
+        <td>O Sistema redireciona para o calendário mostrando a mensagem: “Reunião Criada com Sucesso”.</td>
+    </tr>
+</table>
+
+### TC 8.2 - Criar uma reunião preenchendo somente campos obrigatórios
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se a reunião foi cadastrada com sucesso no sistema.    
+<b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
+<b>Pós-condições:</b> O sistema cria a reunião e redireciona para a página da reunião.    
+<b>Dados requeridos:</b> Dados da reunião.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha de administrador.</td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na página de criação de reunião.</td>
+        <td>Ser exibida a página de criação de reuniões. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher campos obrigatórios 1,2,3...</td>
+        <td> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Clicar em “Criar Reunião”</td>
+        <td>O Sistema redireciona para o calendário mostrando a mensagem: “Reunião Criada com Sucesso”.</td>
+    </tr>
+</table>
+
+### TC 8.3 - Criar uma reunião deixando de preencher os campos obrigatórios
+<b>Descrição:</b> Este caso tem como objetivo impedir a criação de uma reunião sem o preenchimento dos campos obrigatórios.    
+<b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
+<b>Pós-condições:</b> O sistema não deve criar a reunião e redireciona para a página da reunião.    
+<b>Dados requeridos:</b> Dados da reunião    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha de administrador.</td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na página de criação de reunião.</td>
+        <td>Ser exibida a página de criação de reuniões. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher campos obrigatórios em branco 1,2,3...</td>
+        <td> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Clicar em “Criar Reunião”</td>
+        <td>O Sistema exibe a mensagem: “Campos Obrigatórios em Branco”.</td>
+    </tr>
+</table>
+
+### TC 8.4 - Criar uma reunião com choque de horário com outra previamente cadastrada. 
+<b>Descrição:</b> Este caso tem como objetivo impedir a criação de uma reunião na mesma data e horário de outra reunião
+<b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
+<b>Pós-condições:</b> O sistema não deve criar a reunião e redireciona para a página da reunião.    
+<b>Dados requeridos:</b> Dados da reunião    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha de administrador.</td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na página de criação de reunião.</td>
+        <td>Ser exibida a página de criação de reuniões. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher campo data e hora. </td>
+        <td> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Preencher campos obrigatórios em branco 1,2,3...</td>
+        <td> - </td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Clicar em “Criar Reunião”</td>
+        <td>O Sistema exibe a mensagem: “Choque de Horário com outra reunião”.</td>
+    </tr>
+</table>
+
+### TC 8.5 - Este caso tem como objetivo impedir a criação de uma reunião por membros que não administradores
+<b>Descrição:</b> Este caso tem como objetivo impedir a criação de uma reunião sem o preenchimento dos campos obrigatórios.    
+<b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
+<b>Pós-condições:</b> O sistema não deve criar a reunião e redireciona para a página da reunião.    
+<b>Dados requeridos:</b> Dados da reunião    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha.</td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na página de criação de reunião.</td>
+        <td>Ser exibida a página de criação de reuniões. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Preencher campos 1,2,3...</td>
+        <td> - </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Clicar em “Criar Reunião”</td>
+        <td>O Sistema exibe a mensagem: “Permissão Insuficiente”.</td>
+    </tr>
+</table>
+
+# TC9 - Visualizar Reunião
+### TC 9.1 -Visualizar Reunião ativa.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar uma reunião que está marcada.   
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema.    
+<b>Pós-condições:</b> O sistema mostrar a página da reunião.    
+<b>Dados requeridos:</b> Nenhum.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões.. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Clicar em uma reunião marcada.</td>
+        <td>Redirecionar o usuário para a página da reunião.</td>
+    </tr>
+</table>
+  
+### TC 9.2 -Visualizar Reunião inativa.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar uma reunião que já ocorreu.
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema.    
+<b>Pós-condições:</b> O sistema mostrar a página da reunião.    
+<b>Dados requeridos:</b> Nenhum.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões.. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Clicar em uma reunião marcada.</td>
+        <td>Redirecionar o usuário para a página da reunião.</td>
+    </tr>
+</table>
+
+# TC12 - Listar Reuniões 
+### TC 12.1 -Mostrar Histórico de reuniões.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar o histórico de reuniões. 
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema.    
+<b>Pós-condições:</b> O sistema deve mostrar a lista de reuniões.    
+<b>Dados requeridos:</b> Nenhum.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões.. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Clicar em Listar reuniões. </td>
+        <td>Histórico completo de Reuniões. </td>
+    </tr>
+</table>
+ 
+### TC 12.2 - Mostrar Histórico de reuniões para não administradores.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é incapaz de visualizar o histórico de reuniões. 
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema.    
+<b>Pós-condições:</b> O sistema não deve mostrar a lista de reuniões.    
+<b>Dados requeridos:</b> Nenhum.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões.. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Clicar em Listar reuniões. </td>
+        <td>Sistema retornará a mensagem: “Usuário não é um administrador.</td>
+    </tr>
+</table>
+   
 
 # Sistema de Formulários
+[Início](#Índice)
 # TC14 - Criar Formulário
 ### TC 14.1 - Criar um novo formulário
 <b>Descrição:</b> Este caso de teste tem como objetivo verificar se o formulário foi criado com sucesso no sistema.    
