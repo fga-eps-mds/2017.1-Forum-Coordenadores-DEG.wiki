@@ -9,59 +9,59 @@
 
  [**Sistema de Usuários**](#sistema-de-usuários)
 
-- [UC1 - Cadastrar Usuário](#uc1---cadastrar-usuário)
+- [TC1 - Cadastrar Usuário](#tc1---cadastrar-usuário)
 
-- [UC2 - Listar Usuários](#uc2---listar-usuários)
+- [TC2 - Listar Usuários](#tc2---listar-usuários)
 
-- [UC3 - Editar Usuário](#uc3---editar-usuário)
+- [TC3 - Editar Usuário](#tc3---editar-usuário)
 
-- [UC4 - Remover Usuário](#uc4---remover-usuário)
+- [TC4 - Remover Usuário](#tc4---remover-usuário)
 
-- [UC5 - Visualizar Usuário](#uc5---visualizar-usuário)
+- [TC5 - Visualizar Usuário](#tc5---visualizar-usuário)
 
-- [UC6 - Efetuar Login](#uc6---efetuar-login)
+- [TC6 - Efetuar Login](#tc6---efetuar-login)
 
-- [UC7 - Alterar Senha](#uc7---alterar-senha)
+- [TC7 - Alterar Senha](#tc7---alterar-senha)
 
 <br />
 
 [**Sistema de Reuniões**](#sistema-de-reuniões)
 
-- [UC8 - Criar Reunião](#uc8---criar-reunião)
+- [TC8 - Criar Reunião](#tc8---criar-reunião)
 
-- [UC9 - Visualizar Reunião](#uc9---visualizar-reunião)
+- [TC9 - Visualizar Reunião](#tc9---visualizar-reunião)
 
-- [UC10 - Editar Reunião](#uc10---editar-reunião)
+- [TC10 - Editar Reunião](#tc10---editar-reunião)
 
-- [UC11 - Remover Reunião](#uc11---remover-reunião)
+- [TC11 - Remover Reunião](#tc11---remover-reunião)
 
-- [UC12 - Listar Reuniões](#uc12---listar-reuniões)
+- [TC12 - Listar Reuniões](#tc12---listar-reuniões)
 
-- [UC13 - Confirmar Presença](#uc13---confirmar-presença)
+- [TC13 - Confirmar Presença](#tc13---confirmar-presença)
 
 
 <br />
 
 [**Sistema de Formulários**](#sistema-de-formulários)
 
-- [UC14 - Criar Formulário](#uc14---criar-formulário)
+- [TC14 - Criar Formulário](#tc14---criar-formulário)
 
-- [UC15 - Visualizar Formulários](#uc15---visualizar-formulários)
+- [TC15 - Visualizar Formulários](#tc15---visualizar-formulários)
 
-- [UC16 - Editar Formulário](#uc16---editar-formulário)
+- [TC16 - Editar Formulário](#tc16---editar-formulário)
 
-- [UC17 - Remover Formulário](#uc17---remover-formulário)
+- [TC17 - Remover Formulário](#tc17---remover-formulário)
 
-- [UC18 - Visualizar Resultados](#uc18---visualizar-resultados)
+- [TC18 - Visualizar Resultados](#tc18---visualizar-resultados)
 
-- [UC19 - Responder Formulário](#uc19---responder-formulário)
+- [TC19 - Responder Formulário](#tc19---responder-formulário)
 
 -----
 
 # Sistema de Usuários
-## UC1 - Cadastrar Usuário
+## TC1 - Cadastrar Usuário
 
-## UC2 - Listar Usuários
+## TC2 - Listar Usuários
 ### TC 2.1 - Todos os usuários são exibidos corretamente
 Descrição: Este caso de teste tem como objetivo verificar se todos os usuários cadastrados no sistema são listados de forma correta.   
 Pré-Condições: O usuário deve ter realizado login no sistema.  
@@ -193,9 +193,9 @@ Dados requeridos: O nome do usuário a ser removido.
     </tr>
 </table>
 
-## UC3 - Editar Usuário
+## TC3 - Editar Usuário
 
-## UC4 - Remover Usuário
+## TC4 - Remover Usuário
 ### TC 4.1 - Confirmar a remoção de um usuário do sistema
 Descrição: Este caso de teste tem por objetivo averiguar a remoção de um usuário e suas informações associadas do sistema.  
 Pré-condições: O usuário deve ter realizado login no sistema. O usuário deve se encontrar na tela de listagem de usuários.  
