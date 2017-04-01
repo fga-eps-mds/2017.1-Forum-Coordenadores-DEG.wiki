@@ -7,6 +7,7 @@
 | 01/04/2017 | 0.2    | Testes dos UC14, UC15, UC16 | Mariana Pícolo |
 | 01/04/2017 | 0.3    | Testes dos UC17, UC18, UC19 | Arthur Assis |
 | 01/04/2017 | 0.4    | Testes dos UC8, UC9, UC12 | Romeu Carvalho |
+| 01/04/2017 | 0.5    | Testes dos UC10 | Romeu Carvalho |
 # Índice
 
  [**Sistema de Usuários**](#sistema-de-usuários)
@@ -509,6 +510,110 @@
         <td>Redirecionar o usuário para a página da reunião.</td>
     </tr>
 </table>
+
+# TC10 - Editar Reunião
+### TC 10.1 -Editar Reunião ativa.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de editar uma reunião que está marcada.   
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
+<b>Pós-condições:</b> O sistema deve editar a reunião.    
+<b>Dados requeridos:</b> Nenhum.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões.. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Clicar em uma reunião marcada.</td>
+        <td>Redirecionar o usuário para a página da reunião.</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Editar a Reunião, preenchendo os campos que forem ser editados.</td>
+        <td>Redirecionar o usuário para a página da reunião, confirmando alteração.</td>
+    </tr>    
+</table>
+
+### TC 10.2 -Editar Reunião inativa.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de editar uma reunião que já ocorreu.   
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
+<b>Pós-condições:</b> O sistema não deve editar a reunião.    
+<b>Dados requeridos:</b> Nenhum.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões.. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Clicar em uma reunião marcada.</td>
+        <td>Redirecionar o usuário para a página da reunião.</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Editar a Reunião, preenchendo os campos que forem ser editados.</td>
+        <td>Retornar a mensagem:"Reunião já realizada, impossivel alterar."</td>
+    </tr>    
+</table>
+
+### TC 10.3 -Editar Reunião para uma data passada.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de editar uma reunião para uma data passada.   
+<b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
+<b>Pós-condições:</b> O sistema não deve editar a reunião.    
+<b>Dados requeridos:</b> Nenhum.    
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Acessar a aplicação com o login e senha. </td>
+        <td>Ser Autenticado.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Entrar na agenda.</td>
+        <td>Ser exibida a página de agenda de reuniões.. </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Clicar em uma reunião marcada.</td>
+        <td>Redirecionar o usuário para a página da reunião.</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Editar a Reunião, preenchendo os campos que forem ser editados.</td>
+        <td>Retornar a mensagem:"Data já passada."</td>
+    </tr>    
+</table>
+
 
 # TC12 - Listar Reuniões 
 ### TC 12.1 -Mostrar Histórico de reuniões.
