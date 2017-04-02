@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 01/04/2017 | 1.0 | Introdução | Lucas Rufino |
+| 01/04/2017 | 1.1 | Edição de Nomenclatura, Formatação e Boas Práticas | Lucas Rufino |
 
 -----
 
@@ -17,7 +18,7 @@
 
 ## 1. Introdução
 
-<p align="justify">A folha de estilo define as convenções de linguagem e boas práticas que o projeto deverá possuir. A linguagem C#, que será a utilizada no projeto, não há um padrão de codificação especificado. No entanto, a Microsoft elaborou uma documentação voltada a estabelecer certos padrões, estes os quais serão utilizados neste projeto.
+<p align="justify">A folha de estilo define as convenções de linguagem e boas práticas que o projeto deverá possuir. A linguagem C#, que será a utilizada no projeto, não há um padrão de codificação especificado. No entanto, a Microsoft elaborou uma documentação voltada a estabelecer certos padrões, estes os quais serão utilizados neste projeto, assim como padrões definidos pela equipe de desenvolvimento.
 
 ## 2. Nomenclatura
 
@@ -29,6 +30,16 @@
 
  // Errado
  var CurrentperformancecounterCategory;
+```
+
+<p align="justify">Em atributos de classe, tanto públicas quanto privadas, deverá ser acrescentado o caractere underscore (_) para que esta possa ser diferenciada dos atributos declarados em métodos.<\p>
+
+``` C#
+ public var _atribute;
+ public void Method()
+ {
+  var atribute = _atribute;
+ }
 ```
 
 <p align="justify">Para declaração de métodos, será utilizado o padrão Pascal Case:<\p>
@@ -62,8 +73,112 @@
 
 ## 3. Formatação
 
-<p align="justify">
+<p align="justify">Uma linha de código deverá possuir o espaçamento máximo de 80 caracteres, caso a declaração seja maior que a linha, esta poderá ser interrompida após um caractere especial.<\p>
+
+``` C#
+ // Certo
+ var currentPerformanceCounterCategory = new System.Diagnostics.
+                PerformanceCounterCategory();
+
+ // Certo
+ string displayName = nameList[n].LastName + 
+                ", " + nameList[n].FirstName;
+```
+
+<p align="justify"> A Microsoft recomenda as seguintes regras de layout:
+* Gravar apenas uma instrução por linha.
+* Gravar apenas uma declaração por linha.
+* Se as linhas de continuação não devem recuar automaticamente, recue-as uma tabulação (quatro espaços).
+* Adicione pelo menos uma linha em branco entre as definições de método e de propriedade.
+* Use parênteses para criar cláusulas em uma expressão aparente, conforme mostrado no código a seguir.
+<\p>
+
+``` C#
+ if ((val1 > val2) && (val1 > val3))
+ {
+     // Take appropriate action.
+ }
+```
+<p align="justify"> Para comentários:
+* Coloque o comentário em uma linha separada, não no final de uma linha de código.
+* Comece o texto do comentário com uma letra maiúscula.
+* Termine o texto do comentário com um ponto final.
+* Insira um espaço entre o delimitador de comentário (/ /) e o texto do comentário, conforme mostrado no exemplo a seguir.
+<\p>
+
+``` C#
+ // The following declaration creates a query. It does not run
+ // the query.
+```
 
 ## 4. Boas Práticas
 
-<p align="justify">
+<p align="justify">Use digitação implícita para variáveis locais quando o tipo da variável for óbvio do lado direito da atribuição ou quando o tipo exato não for importante.<\p>
+
+``` C#
+ var var1 = "This is clearly a string.";
+ var var2 = 27;
+ var var3 = Convert.ToInt32(Console.ReadLine());
+```
+
+<p align="justify">Não use var quando o tipo não estiver aparente no lado direito da atribuição.<\p>
+
+``` C#
+ int var4 = ExampleClass.ResultSoFar();
+```
+
+<p align="justify">Não se baseie no nome da variável para especificar o tipo dela. Ele pode não estar correto.<\p>
+
+``` C#
+ // Errado
+ var inputInt = Console.ReadLine(); // Eh uma string
+ Console.WriteLine(inputInt); 
+```
+
+<p align="justify">Use a digitação implícita para determinar o tipo da variável de loop em loops for e foreach.<\p>
+
+``` C#
+ var syllable = "ha";
+ var laugh = "";
+
+ for (var i = 0; i < 10; i++)
+ {
+     laugh += syllable;
+     Console.WriteLine(laugh);
+ }
+```
+
+<p align="justify">Para matrizes, use a sintaxe concisa ao inicializar matrizes na linha da declaração. Para instanciação explícita, pode ser utilizado var.<\p>
+
+``` C#
+ // Certo
+ string[] vowels = { "a", "e", "i", "o", "u" };
+
+ var vowelsExplicit = new string[] { "a", "e", "i", "o", "u" };
+
+ // Errado
+ var vowels = { "a", "e", "i", "o", "u" };
+```
+
+<p align="justify">Use uma instrução try-catch para a maioria da manipulação de exceção.<\p>
+
+``` C#
+ static string GetValueFromArray(string[] array, int index)
+ {
+     try
+     {
+         return array[index];
+     }
+     catch (System.IndexOutOfRangeException ex)
+     {
+         Console.WriteLine("Index is out of range: {0}", index);
+         throw;
+     }
+ }
+```
+
+<p align="justify"><\p>
+
+``` C#
+
+```
