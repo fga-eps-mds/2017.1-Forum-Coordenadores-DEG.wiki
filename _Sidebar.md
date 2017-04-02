@@ -11,7 +11,7 @@
 
 * [:white_check_mark: Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Termo-de-Abertura-de-Projeto)
 * [:white_check_mark: Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-do-Projeto)
-  * [:x: EAP](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Estrutura-Analitica-de-Projeto)
+  * [::white_check_mark: EAP](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Estrutura-Analitica-de-Projeto)
 * [:exclamation: Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 * [:white_check_mark: Plano de Gerenciamento de Mudanças]()
 * [:white_check_mark: Plano de Gerenciamento das Comunicações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-das-Comunica%C3%A7%C3%B5es)
