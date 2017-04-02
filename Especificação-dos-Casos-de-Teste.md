@@ -9,6 +9,7 @@
 | 01/04/2017 | 0.4    | Testes dos UC8, UC9, UC10 | Romeu Carvalho |
 | 01/04/2017 | 0.5    | Testes dos UC11 | Romeu Carvalho |
 | 01/04/2017 | 0.6    | Testes dos UC12 e UC13 | Vitor Falcão |
+| 02/04/2017 | 0.7    | Testes dos UC3 e UC5  | Clarissa Borges |
 # Índice
 
  [**Sistema de Usuários**](#sistema-de-usuários)
@@ -387,7 +388,7 @@
 <b>Descrição:</b> Este caso de teste serve para testar se os dados inseridos durante a edição de um usuário são válidos.  
 <b>Pré-condições:</b> O usuário deve estar logado no sistema e deve estar na tela de edição de usuário.  
 <b>Pós-condições:</b> Os dados do usuário a serem alterados devem ser modificados no sistema.   
-<b>Dados requeridos:</b> Os novos dados são exibidos nas especificações do coordenador.  
+<b>Dados requeridos:</b> O nome do coordenador que terá os dados editados.  
 
 <table>
     <tr>
@@ -402,13 +403,8 @@
     </tr>
     <tr>
         <td>2</td>
-        <td>Selecionar a opção de confirmação de exclusão do usuário selecionado.</td>
-        <td>O sistema edita os dados do coordenador, exibe uma mensagem confirmando a ação e volta para a lista de usuários.</td>
-    </tr>
-    <tr>
-        <td>3</td>
         <td>Editar os dados desejados e selecionar "Submeter".</td>
-        <td>O sistema edita os dados que o administrador modificou e exibe a tela detalhada de um coordenador.</td>
+        <td>O sistema edita os dados que o administrador modificou e exibe a tela detalhada do coordenador com os dados atualizados.</td>
     </tr>
 </table>
 
@@ -416,7 +412,7 @@
 <b>Descrição:</b> Este caso de teste serve para verificar se a edição de um usuário é cancelada ao selecionar a opção de "Cancelar".  
 <b>Pré-condições:</b> O usuário deve estar logado no sistema e deve estar na tela de edição de usuário.  
 <b>Pós-condições:</b> Os dados do usuário devem ser mantidos sem edição.  
-<b>Dados requeridos:</b> Os dados sem alteração são exibidos nos detalhes do coordenador.  
+<b>Dados requeridos:</b> O nome do coordenador que terá os dados editados.  
 
 <table>
     <tr>
@@ -515,11 +511,31 @@
     </tr>
 </table>
 
+# TC5 - Visualizar Usuário
+### TC 4.1 - As informações detalhadas do usuário são exibidas corretamente.  
+<b>Descrição:</b> Este caso de teste serve para testar se os dados específicos de um usuário são mostrados corretamente.  
+<b>Pré-condições:</b> O usuário deve estar logado no sistema, deve ser uma conta de administrador e deve estar na tela de ver detalhes de um coordenador.  
+<b>Pós-condições:</b> Os dados específicos do usuário devem ser mostrados.   
+<b>Dados requeridos:</b> O nome do usuário que será detalhado.  
+
+<table>
+    <tr>
+        <td align='center'><b>Passo</b></td>
+        <td align='center'><b>Ações do Passo</b></td>
+        <td align='center'><b>Resultados esperados</b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>A partir da tela de listagem de usuários, selecionar o nome do usuário que se deseja detalhar.</td>
+        <td>O sistema exibe uma tela que mostra os dados específicos do usuário selecionado.</td>
+    </tr>
+</table>
+
 # TC6 - Efetuar login
 [Início](#Índice)
 ### TC 6.1 - Um usuário efetua login no sistema
 <b>Descrição:</b> Este caso de teste tem como objetivo verificar se um usuário efetuou login no sistema de forma correta.     
-<b>Pré-Condições:</b> O usuário deve ser cadastrado no sistema.
+<b>Pré-Condições:</b> O usuário deve ser cadastrado no sistema.  
 <b>Pós-Condições:</b> O usuário efetua login no sistema.   
 <b>Dados requeridos:</b> Matrícula e senha.  
 
