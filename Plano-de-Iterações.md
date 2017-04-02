@@ -5,23 +5,25 @@
 | 28/03/2017 | 1.0 | Definição do Template | Danilo Barros |
 | 30/03/2017 | 1.1 | Criação do tópico 2.2 | Danilo Barros |
 | 01/04/2017 | 1.2 | Criação do tópico 2.3 | Danilo Barros |
+
+
 **Sumário**
 
 1.  [Objetivo](#objetivo)
 2.  [Plano da Iteração](#plano-da-itera%C3%A7%C3%A3o)
-   * [2.1 Iteração 1](#itera%C3%A7%C3%A3o-1-09082016-a-22082016)
+   * [2.1 Iteração 1](#itera%C3%A7%C3%A3o-1-07032017-a-20032017)
       * [2.1.1 Atividades da Iteração](#atividades-da-itera%C3%A7%C3%A3o)
       * [2.1.2 Recursos](#recursos)
       * [2.1.3 Casos de Uso](#casos-de-uso)
       * [2.1.4 Critérios de Avaliação](#crit%C3%A9rios-de-avalia%C3%A7%C3%A3o)
       * [2.1.5 Planejamento da Próxima Iteração](#planejamento-da-pr%C3%B3xima-itera%C3%A7%C3%A3o)
-   * [2.2 Iteração 2](#itera%C3%A7%C3%A3o-2-22082016-a-05092016)
+   * [2.2 Iteração 2](#itera%C3%A7%C3%A3o-2-21032017-a-03042017)
       * [2.2.1 Atividades da Iteração](#atividades-da-itera%C3%A7%C3%A3o-1)
       * [2.2.2 Recursos](#recursos-humanos)
       * [2.2.3 Casos de Uso]()
       * [2.2.4 Critérios de Avaliação]()
       * [2.2.5 Planejamento da Próxima Iteração]()
-   * [2.3 Iteração 3]()
+   * [2.3 Iteração 3](#itera%C3%A7%C3%A3o-3-04042017-a-22042017)
       * [2.3.1 Atividades da Iteração]()
       * [2.3.2 Recursos]()
       * [2.3.3 Casos de Uso]()
@@ -139,11 +141,11 @@
 
 * **Elaborar Documento de Arquitetura:** Será criado o documento de arquitetura, que tem como objetivo estabelecer a arquitetura do sistema e como será desenvolvida ao logo do projeto. Além disso será especificado o diagrama de classes e os casos de uso da solução.
 
-* **Planejar o Gerenciamento da Qualidade:** Será redigido o plano de gerenciamento da qualidade, que segundo o PMBOK 5ª edição, tem como objetivo determinar as políticas de qualidade, os objetivos e as responsabilidades, de modo que o projeto satisfaça às necessidades para as quais foi empreendido.
+* **Planejar o Gerenciamento da Qualidade:** Será redigido o plano de gerenciamento da qualidade, que segundo o PMBOK 5ª edição, tem como objetivo determinar as políticas de qualidade, os objetivos e as responsabilidades, de modo que o projeto satisfaça às necessidades para as quais foi empreendido.
 
 * **Planejar o Gerenciamento dos Recursos Humanos:** Será criado o plano de gerenciamento dos recursos humanos com o propósito de identificar e documentar papeis, responsabilidades e habilidades necessárias.
 
-* **Planejar o Gerenciamento das Comunicações:** Será elaborado e documentado o planejamento de gerenciamento das comunicações para desenvolver uma abordagem de comunicação com base nas necessidades de informação e requisitos das partes interessadas.
+* **Planejar o Gerenciamento das Comunicações:** Será elaborado e documentado o planejamento de gerenciamento das comunicações para desenvolver uma abordagem de comunicação com base nas necessidades de informação e requisitos das partes interessadas.
 
 * **Planejar o Gerenciamento de Riscos:** Será elaborado o plano de gerenciamento de riscos para definição de como será conduzida as atividades de gerenciamento dos riscos de um projeto.
 
@@ -190,7 +192,7 @@
 * Realizar deploy contínuo
 * Realizar Rastreabilidade de Requisitos
 
-## Iteração 3 (04/04/2017 a 22/04/2016)
+## Iteração 3 (04/04/2017 a 22/04/2017)
 
 ### Atividades da Iteração
 
