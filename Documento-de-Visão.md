@@ -7,6 +7,7 @@
 | 26/03/2017 | 1.1    | Referências   |     Mariana Pícolo    |
 | 01/04/2017 | 1.2    | Refatorando "Alternativas e Concorrência"   |    Arthur Assis|
 | 01/04/2017 | 1.3    | Refatorando Descrição das Partes Interessadas | Felipe Hargreaves |
+| 02/04/2017 | 1.4    | Refatorando Outros Requisitos  | Clarissa Borges  |
 
 
 ------
@@ -474,7 +475,7 @@ O sistema será desenvolvido na linguagem C#, através do Xamarin, ambiente de d
 
 ### 7.1 Requisitos do Sistema
 <p align="justify">
-O <i>software</i> deve ser executado por qualquer dispositivo móvel que possua os sistemas operacionais <i>Android</i> ou <i>iOS</i>.
+O <i>software</i> deve ser executado por qualquer dispositivo móvel que possua os sistemas operacionais <i>Android</i> (4.4 ou superior) ou <i>iOS</i> (9 ou superior).
 
 ### 7.2 Requisitos de Design
 <p align="justify">
@@ -483,11 +484,11 @@ A aplicação deverá apresentar um <i>layout</i> uniforme através de ambas pla
 
 ### 7.3 Requisitos de Desempenho
 <p align="justify">
-As notificações devem ser enviadas ao usuário instantaneamente após a criação ou modificação de uma reunião. A resposta do sistema a ações do usuário (toques na tela, mudanças de janela, preenchimento de informações) deve ser rápida o bastante para não interromper a fluidez da aplicação e comprometer a experiência do usuário.
+As notificações devem ser enviadas ao usuário instantaneamente após a criação ou modificação de uma reunião, caso ele tenha acesso a internet. A resposta do sistema a ações do usuário (toques na tela, mudanças de janela, preenchimento de informações) deve ser rápida o bastante para não interromper a fluidez da aplicação e nem comprometer a experiência do usuário.
 
 ### 7.4 Requisitos de Confiabilidade
 <p align="justify">
-As informações transmitidas através do aplicativo terão garantia de confiabilidade, por serem definidas pela própria coordenação técnica do DEG.
+As informações transmitidas através do aplicativo terão garantia de confiabilidade, por serem definidas pela própria equipe responsável por administrar o aplicativo do Fórum do DEG.
 </p>
 
 [Início](#Índice)
