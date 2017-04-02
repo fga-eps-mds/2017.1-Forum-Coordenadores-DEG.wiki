@@ -28,7 +28,7 @@
       * [2.3.2 Recursos]()
       * [2.3.3 Casos de Uso]()
       * [2.3.4 Critérios de Avaliação]()
-      * [2.3.5 Planejamento da Próxima Iteração]()
+      * [2.3.5 Planejamento da Próxima Iteração](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Iterações#planejamento-da-próxima-iteração-2)
 
 
 # Objetivo
