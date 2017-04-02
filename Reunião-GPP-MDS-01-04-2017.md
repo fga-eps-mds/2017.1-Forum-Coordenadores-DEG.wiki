@@ -37,7 +37,11 @@ Vitor Falcão       |    :white_check_mark:
 * Finalizar os documentos e começar a construção do software.
 
 ## 7. Relatos da Reunião
-* Os documentos foram refinados com a orientação do _coach_, e algumas questões de arquitetura foram resolvidas, porém o tempo não foi suficiente para começar a construção do software. 
+<p align="justify">
+<ul>
+<li>Os documentos foram refinados com a orientação do <i>coach</i>, e algumas questões de arquitetura foram resolvidas, porém o tempo não foi suficiente para começar a construção do software.</li>  
+</ul>
+</p>
 
 ## 8. Pendências
 * Revisar tópico 3 e 4 Especificação Suplementar;
