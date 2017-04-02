@@ -384,7 +384,7 @@
 
 # TC3 - Editar Usuário
 ### TC 3.1 - Confirmar a edição de dados válidos de um usuário.
-<b>Descrição:</b> Este caso de teste serve para testar se os dados inseridos durante a edição de um usuário são válidos.
+<b>Descrição:</b> Este caso de teste serve para testar se os dados inseridos durante a edição de um usuário são válidos.  
 <b>Pré-condições:</b> O usuário deve estar logado no sistema e deve estar na tela de edição de usuário.  
 <b>Pós-condições:</b> Os dados do usuário a serem alterados devem ser modificados no sistema.   
 <b>Dados requeridos:</b> Os novos dados são exibidos nas especificações do coordenador.  
@@ -411,10 +411,11 @@
         <td>O sistema edita os dados que o administrador modificou e exibe a tela detalhada de um coordenador.</td>
     </tr>
 </table>
+
 ### TC 3.2 - Cancelar a edição do usuário.
-<b>Descrição:</b> Este caso de teste serve para verificar se a edição de um usuário é cancelada ao selecionar a opção de "Cancelar".
+<b>Descrição:</b> Este caso de teste serve para verificar se a edição de um usuário é cancelada ao selecionar a opção de "Cancelar".  
 <b>Pré-condições:</b> O usuário deve estar logado no sistema e deve estar na tela de edição de usuário.  
-<b>Pós-condições:</b> Os dados do usuário devem ser mantidos sem edição.   
+<b>Pós-condições:</b> Os dados do usuário devem ser mantidos sem edição.  
 <b>Dados requeridos:</b> Os dados sem alteração são exibidos nos detalhes do coordenador.  
 
 <table>
@@ -430,7 +431,7 @@
     </tr>
     <tr>
         <td>2</td>
-        <td>Selecionar a opção de cancelar exclusão do usuário selecionado.</td>
+        <td>Selecionar a opção de cancelar alterações de dados do usuário.</td>
         <td>O sistema exibe uma confirmação perguntando ao usuário se ele realmente deseja cancelar a edição.</td>
     </tr>
     <tr>
