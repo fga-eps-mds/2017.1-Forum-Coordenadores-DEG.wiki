@@ -10,7 +10,7 @@
 [1. Introdução](#1-introducao)  
 [2. Objetivos gerais e específicos do projeto](#2-objetivos-gerais)  
 [3. Processo para definição do escopo do projeto](#3-processo-escopo)  
-[4. Processos para Criação, Aprovação e Manutenção da EAP](#4-processo-eap)
+[4. Processos para Criação, Aprovação e Manutenção da EAP](#4-processo-eap)    
 [5. Plano de Gerenciamento de Mudanças de Escopo](#6-plano-escopo)  
 [6. Referências Bibliográficas](7#-referencias-bibliograficas)
 
