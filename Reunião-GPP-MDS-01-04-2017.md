@@ -1,21 +1,21 @@
 ## 1. Redator
-* 
+* Mariana Pícolo
 ## 2. Presença
 
 Nome           |   Presença
 :---:            |    :---:
-Arthur José        |    :ballot_box_with_check:
-Breno Maris        |    :ballot_box_with_check:
-Clarissa Lima      |    :ballot_box_with_check:
-Danilo Barros      |    :ballot_box_with_check:
-Felipe de Oliveira |    :ballot_box_with_check: 
-Lucas Rufino       |    :ballot_box_with_check:
-Mariana Nunes      |    :ballot_box_with_check:
-Romeu Carvalho     |    :ballot_box_with_check:
-Thiago Moreira     |    :ballot_box_with_check:
-Vitor Borges       |    :ballot_box_with_check:
-Vitor Falcão       |    :ballot_box_with_check:
-Lucas Brilhante    |    :ballot_box_with_check:
+Arthur José        |    :white_check_mark:
+Breno Maris        |    :white_check_mark:
+Clarissa Lima      |    :white_check_mark:
+Danilo Barros      |    :white_check_mark:
+Felipe de Oliveira |    :white_check_mark:  
+Lucas Brilhante    |    :white_check_mark:    
+Lucas Rufino       |    :x:   
+Mariana Nunes      |    :white_check_mark:  
+Romeu Carvalho     |    :white_check_mark:  
+Thiago Moreira     |    :white_check_mark:  
+Vitor Borges       |    :white_check_mark:  
+Vitor Falcão       |    :white_check_mark:
 
 ## 3. Local
 * Presencial (Casa do Vitor Falcao)
@@ -27,17 +27,20 @@ Lucas Brilhante    |    :ballot_box_with_check:
 
 ### 5.1 Hora de Início
 * **Previsto:** 14:00 hrs
-* **Real:**   
+* **Real:** 14:20 hrs    
 
 ### 5.2 Hora de Encerramento
 * **Previsto:** 19:00 hrs
-* **Real:** 
+* **Real:** 19:20 hrs  
 
 ## 6. Objetivos  
-* 
+* Finalizar os documentos e começar a construção do software.
 
 ## 7. Relatos da Reunião
-* 
+* Os documentos foram refinados com a orientação do _coach_, e algumas questões de arquitetura foram resolvidas, porém o tempo não foi suficiente para começar a construção do software. 
 
 ## 8. Pendências
-* 
+* Revisar tópico 3 e 4 Especificação Suplementar;
+* Revisar tópico 7 do Documento de Visão;
+* Revisar novos requisitos não documentados nos casos de uso;
+* Especificar questão web.
