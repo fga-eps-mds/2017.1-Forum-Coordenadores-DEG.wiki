@@ -36,8 +36,7 @@
 
 ``` C#
  public var _atribute;
- public void Method()
- {
+ public void Method() {
   var atribute = _atribute;
  }
 ```
@@ -56,18 +55,16 @@
 
 ``` C#
  // Certo
- class ExampleClass
- {
+ class ExampleClass {
     ...
  }
 
  // Errado
- class Exampleclass
- {
+ class Exampleclass {
     ...
  }
 ```
-
+<p align="justify">É importante salientar que métodos, atributos e classes precisam ter nomenclaturas significativas, por isso, é importante declara-las da com palavras completas.<\p>
 
 <p align="justify"><\p>
 
@@ -85,30 +82,37 @@
                 ", " + nameList[n].FirstName;
 ```
 
-<p align="justify"> A Microsoft recomenda as seguintes regras de layout:
-* Gravar apenas uma instrução por linha.
-* Gravar apenas uma declaração por linha.
-* Se as linhas de continuação não devem recuar automaticamente, recue-as uma tabulação (quatro espaços).
-* Adicione pelo menos uma linha em branco entre as definições de método e de propriedade.
-* Use parênteses para criar cláusulas em uma expressão aparente, conforme mostrado no código a seguir.
-<\p>
+<p align="justify"> A Microsoft recomenda as seguintes regras de layout: <\p>
+
+ * Gravar apenas uma instrução por linha.  
+ * Gravar apenas uma declaração por linha.  
+ * Se as linhas de continuação não devem recuar automaticamente, recue-as uma tabulação (quatro espaços).  
+ * Adicione pelo menos uma linha em branco entre as definições de método e de propriedade.  
+ * Use parênteses para criar cláusulas em uma expressão aparente.
 
 ``` C#
- if ((val1 > val2) && (val1 > val3))
- {
-     // Take appropriate action.
+ if ((val1 > val2) && (val1 > val3)) {
+     // Realize uma ação.
  }
 ```
-<p align="justify"> Para comentários:
+
+<p align="justify"> Para o projeto, a abertura de chaves em declarações será iniciada na linha ao qual a declaração foi feita, como apresentado no exemplo abaixo:<\p>
+
+``` C#
+ if (var1 == var2) {
+     // Realize uma ação.
+ }
+```
+<p align="justify"> Para comentários: <\p>
+
 * Coloque o comentário em uma linha separada, não no final de uma linha de código.
 * Comece o texto do comentário com uma letra maiúscula.
 * Termine o texto do comentário com um ponto final.
 * Insira um espaço entre o delimitador de comentário (/ /) e o texto do comentário, conforme mostrado no exemplo a seguir.
-<\p>
 
 ``` C#
- // The following declaration creates a query. It does not run
- // the query.
+ // Essa eh uma declaracao longa. Tao longa que deverah ter mais
+ // de uma linha para ser concluida.
 ```
 
 ## 4. Boas Práticas
@@ -131,7 +135,8 @@
 
 ``` C#
  // Errado
- var inputInt = Console.ReadLine(); // Eh uma string
+ var inputInt = Console.ReadLine();
+ // inputInt eh uma string
  Console.WriteLine(inputInt); 
 ```
 
