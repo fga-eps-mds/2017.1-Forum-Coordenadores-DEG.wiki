@@ -3,7 +3,8 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 01/04/2017 | 1.0 | Introdução | Lucas Rufino |
-| 01/04/2017 | 1.1 | Edição de Nomenclatura, Formatação e Boas Práticas | Lucas Rufino |
+| 02/04/2017 | 1.1 | Edição de Nomenclatura, Formatação e Boas Práticas | Lucas Rufino |
+| 02/04/2017 | 1.1 | Edição de Formatação | Lucas Rufino |
 
 -----
 
