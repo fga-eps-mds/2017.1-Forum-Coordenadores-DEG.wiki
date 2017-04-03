@@ -12,6 +12,7 @@
 | 25/03/2017 | 0.5    | UC10, UC11 e UC13    | Vitor Falcão      |
 | 25/03/2017 | 0.6    | UC1, UC6 e UC7       | Breno Mariz       |
 | 27/03/2017 | 0.7    | UC17, UC18 e UC19    | Arthur Assis      |
+| 03/04/2017 | 0.8    | Refatoração do documento | Clarissa Borges |
 
 ------
 # Introdução
@@ -88,10 +89,11 @@ Este documento possui a finalidade de detalhar os casos de uso de forma a defini
 **Ator Primário:** Administrador
 
 **Pré-condições:**
- - O ator deve estar logado no sistema.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condição:**
- - O cadastro com sucesso de um novo usuário do sistema.
+* O cadastro com sucesso de um novo coordenador no sistema.
 
 **Fluxo principal:**
 
@@ -133,10 +135,11 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 **Ator Primário:** Administrador.
 
 **Pré-Condições:**
-- O usuário deve estar logado no sistema.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condições:**
-- O sistema deve exibir a relação de todos os usuários cadastrados.
+* O sistema deve exibir a relação de todos os usuários cadastrados.
 
 **Fluxo Principal:**
 
@@ -151,10 +154,11 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 **Ator Primário:** Administrador.
 
 **Pré-condição:**
- - O ator deve estar logado no sistema.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condição:**
- - A modificação dos dados de um usuário concluída.
+* A atualização dos dados de um usuário.
 
 **Fluxo principal:**
 
@@ -200,6 +204,7 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 **Ator Primário:** Administrador.
 
 **Pré-Condições:**
+* O usuário deve ter acesso à internet;
 * O usuário deve estar logado no sistema;  
 * O usuário deve estar na exibição de listagem de usuários (Ver PE01).  
 
@@ -237,10 +242,11 @@ FA01 - O usuário cancela o procedimento
 **Ator Primário:** Administrador.
 
 **Pré-condição:**
- - O ator deve estar logado no sistema.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condição:**
- - Os dados detalhados de um usuário são exibidos ao ator pelo sistema.
+* Os dados detalhados de um usuário são exibidos ao ator pelo sistema.
 
 **Fluxo principal:**
 
@@ -280,10 +286,11 @@ O fluxo de exceção FE01 começa quando o ator busca por um usuário e os dados
 **Ator Secundário:** Administrador.
 
 **Pré-condições:**
- - O ator deve estar cadastrado no sistema.
+* O usuário deve ter acesso à internet;
+* O ator deve estar cadastrado no sistema.
 
 **Pós-condição:**
- - O usuário estará logado no sistema que exibirá a página inicial.
+* O usuário estará logado no sistema que exibirá a página inicial.
 
 **Fluxo principal:**
 
@@ -321,10 +328,11 @@ O fluxo de exceção FE01 começa quando os dados fornecidos pelo ator não corr
 **Ator Secundário:** Administrador.
 
 **Pré-condições:**
- - O ator deve estar logado no sistema.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condição:**
- - A senha do usuário será alterada no sistema.
+* A senha do usuário será alterada no sistema.
 
 **Fluxo principal:**
 
@@ -388,10 +396,11 @@ O fluxo de exceção FE02 começa quando a nova senha fornecidos pelo ator não 
 **Ator Primário:** Administradores.
 
 **Pré-condições:**
- - O Ator deve estar autenticado no sistema.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condição:**
- - A marcação de uma nova reunião com sucesso.
+* A marcação de uma nova reunião com sucesso.
 
 **Fluxo principal:**
 
@@ -447,10 +456,11 @@ O fluxo de exceção FE03 começa quando os tipos dos dados fornecidos pelo ator
 **Ator Primário:** Administrador e coordenadores.
 
 **Pré-condições:**
- - O Ator deve estar autenticado no sistema.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condição:**
- - O Aplicativo deve mostrar todas as reuniões que ainda estão para acontecer.
+* O aplicativo deve mostrar todas as reuniões que ainda estão para acontecer.
 
 **Fluxo principal:**
 
@@ -474,10 +484,11 @@ O fluxo principal começa quando o ator seleciona a opção de visualizar reuni�
 **Ator Primário:** Administrador.
 
 **Pré-condições:**
- - Estar autenticado no sistema como administrador.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condição:**
- - Edição nas informações da reunião.
+* Edição nas informações da reunião.
 
 **Fluxo principal:**
 O fluxo começa quando o coordenador está visualizando uma reunião.
@@ -514,10 +525,11 @@ O fluxo de exceção FE01 caso as edições feitas pelo ator sejam canceladas ao
 **Ator Primário:** Administrador.
 
 **Pré-condições:**
- - Estar autenticado no sistema como administrador.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condição:**
- - Exclusão da reunião.
+* Exclusão da reunião.
 
 **Fluxo principal:**
 O fluxo começa quando o administrador está visualizando uma reunião.
@@ -555,10 +567,11 @@ O fluxo de exceção FE01 caso a exclusão seja cancelada ao invés de confirmad
 **Ator Primário:** Administradores.
 
 **Pré-condições:**
- - O Ator deve estar autenticado no sistema.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condição:**
- - A visualização do histórico com sucesso.
+* A visualização do histórico com sucesso.
 
 **Fluxo principal:**
 
@@ -592,10 +605,11 @@ O fluxo de exceção FE01 começa o usuário tenta acessar a página de históri
 **Ator Primário:** Coordenador de Graduação.
 
 **Pré-condições:**
- - Estar autenticado no sistema.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema;
 
 **Pós-condição:**
- - Coordenador confirmado na reunião.
+* Coordenador confirmado na reunião.
 
 **Fluxo principal:**
 O fluxo começa quando o coordenador está visualizando uma reunião.
@@ -625,6 +639,8 @@ O fluxo de exceção FE01 acontece caso o coordenador já tenha se confirmado an
 [Clique aqui para voltar ao índice](#Índice)
 
 ## UC14 - Criar Formulário
+[Clique aqui para voltar ao índice](#Índice)
+
 <br />
 
 **Descrição:** Este caso de uso permite a criação de um novo formulário.   
@@ -632,12 +648,11 @@ O fluxo de exceção FE01 acontece caso o coordenador já tenha se confirmado an
 **Ator Primário:** Administrador    
 
 **Pré-condições:**    
-
-- O administrador deve estar logado no sistema.    
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.    
 
 **Pós-condição:**    
-
-- Um novo formulário adicionado e o sistema retorna ao menu principal.    
+* Um novo formulário adicionado e o sistema retorna ao menu principal.    
 
 **Fluxo principal:**    
 
@@ -658,19 +673,19 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 
 
 ## UC15 - Visualizar Formulários
+[Clique aqui para voltar ao índice](#Índice)
  <br />
 
 **Descrição:** Este caso de uso permite a visualização de formulários existentes.  
   
 **Ator Primário:** Administrador e Coordenador     
 
-**Pré-condições:**   
-
-   - O usuário deve estar autenticado no sistema.    
+**Pré-condições:**
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
 **Pós-condição:**    
-
-   - O sistema deve mostrar todos os formulários existentes.    
+* O sistema deve mostrar todos os formulários existentes.    
 
 **Fluxo principal:**    
 
@@ -694,19 +709,19 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 
 
 ## UC16 - Editar Formulário
+[Clique aqui para voltar ao índice](#Índice)
 <br />
 
-  **Descrição:** Este caso de uso permite a edição de um formulário existente.    
+**Descrição:** Este caso de uso permite a edição de um formulário existente.    
 
-  **Ator Primário:** Administrador     
+**Ator Primário:** Administrador     
 
-  **Pré-condições:**   
+**Pré-condições:**   
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.
 
-  - O administrador deve estar autenticado no sistema.    
-
-  **Pós-condição:**    
-
-  - O sistema deve verificar e validar os novos dados.    
+**Pós-condição:**    
+* O sistema deve verificar e validar os novos dados.    
 
   **Fluxo principal:**    
 
@@ -734,14 +749,13 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 **Ator Primário:** Administrador.
 
 **Pré-Condições:**
-
-- O ator deve estar logado no sistema;  
-- O ator deve estar na exibição de listagem de formulários (Ver PE01).  
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema;  
+* O usuário deve estar na tela de exibição de listagem de formulários (Ver PE01).  
 
 **Pós-Condições**
-
-- O sistema retornará à exibição de listagem de formulários.
-- As informações do formulário selecionado não existem mais no banco de dados.
+* O sistema retornará à exibição de listagem de formulários;
+* As informações do formulário selecionado não existem mais no banco de dados.
 
 **Fluxo Principal:**
 
@@ -771,12 +785,11 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 **Ator Primário:** Administrador e Coordenador     
 
 **Pré-condições:**   
-
-   - O usuário deve estar autenticado no sistema.    
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema.  
 
 **Pós-condição:**    
-
-   - O sistema deve mostrar todos os formulários existentes.    
+* O sistema deve mostrar todos os formulários existentes.
 
 **Fluxo principal:**    
 
@@ -805,11 +818,12 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 **Ator Primário:** Administradores e Coordenador.
 
 **Pré-condições:**
- - O Usuário deve estar autenticado no sistema.
- - O Usuário deve ter escolhido um formulário para responder.
+* O usuário deve ter acesso à internet;
+* O usuário deve estar logado no sistema;
+* O usuário deve ter escolhido um formulário para responder.
 
 **Pós-condição:**
- - As respostas do Usuário serão salvas no sistema.
+* As respostas do usuário serão salvas no sistema.
 
 **Fluxo principal:**
 
