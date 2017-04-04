@@ -1,0 +1,144 @@
+**Histórico de Versão**
+
+| Data | Versão | Descrição | Autor(es) |
+| :---: | :---: | --- | :---: |
+| 04/04/2017 | 1.0 | Definição do Template | Vitor Borges |
+
+----
+# **Sumário**
+
+
+
+----
+
+# 1. Introdução
+<p align="justify">A política de commits é uma técnica adotada por equipes de desenvolvimento de software que visa aumentar a maturidade e organização do projeto no que diz respeito ao produto gerado. Ela tem como objetivo alinhar e definir como deve ser feito o versionamento do código gerado.</p>
+
+# 2. Políticas
+<p align="justify">Com base na definição de Gerência e Configuração do projeto, foi definida as políticas do projeto.</p>
+
+## 2.1. Remotos
+<p align="justify">A equipe trabalhará com remotos ou forks. Cada membro possuirá um fork, onde todos os outros membros terão acesso aos forks da equipe. Os commits devem ser feios sempre ser submetidos aos forks dos membros,e os códigos só serão submetidos para o repositório oficial por meio de merge request. O trabalho com remotos deve ser feito da seguinte maneira:</p>
+
+* 1º) Criar o fork a partir do repositório oficial.
+
+<!--Colocar a imagem aqui do fork-->
+
+* 2º) Clonar o fork e acessar a pasta.
+
+``` bash
+  $ git clone git@github.com:vitorbertulucci/2017.1-Forum-Coordenadores-DEG.git
+  Cloning into '2017.1-Forum-Coordenadores-DEG'...
+  remote: Counting objects: 6, done.
+  remote: Total 6 (delta 0), reused 0 (delta 0), pack-reused 6
+  Unpacking objects: 100% (6/6), done.
+
+  $ cd 2017.1-Forum-Coordenadores-DEG/
+```
+
+* 3º) Adicionar o remoto do repositório oficial, definindo o "apelido" para o mesmo (no exemplo, o apelido é a palavra 'main') e atualize as modificações com o fetch.
+
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git remote add main https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG.git
+
+  2017.1-Forum-Coordenadores-DEG ~ $ git fetch main
+```
+
+  * Para visualizar os remotos:
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git remote -v
+  apelido	https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG.git (fetch)
+  apelido	https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG.git (push)
+  origin	https://github.com/vitorbertulucci/2017.1-Forum-Coordenadores-DEG.git (fetch)
+  origin	https://github.com/vitorbertulucci/2017.1-Forum-Coordenadores-DEG.git (push)
+```
+
+<p align="justify">Caso haja a necessidade de adicionar o remoto de um outro membro da equipe, basta adiciona-lo da mesma maneira que foi adicionado o remoto do repositório oficial.</p>
+
+## 2.2. Branches
+<p align="justify">Independente da utilização de remotos, a equipe deve trabalhar com branches. O nome da branch deve referenciar o Caso de Uso ou História de Usuário de acordo com seu id (UC01 e UH01, respectivamente) seguido do nome referente ao que está sendo implementado, como "login" por exemplo.</p>
+
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git checkout -b UC01-login
+  Switched to a new branch 'UC01-login'
+```
+
+### 2.2.1 Atualização de branches
+<p align="justify">Para atualizar a branch master do fork em relação à master do repositório oficial faça:</p>
+
+* 1º) Guarde as alterações - se existirem:
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git stash 
+```
+
+* 2º) Vá para a branch master e atualize-a em relação à master do repositório oficial 
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git checkout master
+  Switched to branch 'master'
+
+  2017.1-Forum-Coordenadores-DEG ~ $ git pull --rebase master
+```
+
+* 3º) Para atualizar a branch de trabalho criada em relação à master faça:
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git checkout UC01-login
+  Switched to branch 'UC01-login'
+
+  2017.1-Forum-Coordenadores-DEG ~ $ git rebase master
+```
+
+* 4º) Retorne com as alterações guardadas:
+
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git stash pop
+```
+
+* 5º) Continue o trabalho normalmente.
+
+## 2.3. Commits
+<p align="justify">A política de commits permite que toda a equipe entenda sobre o que o commit faz referência de maneira clara e objetiva. Os commits devem ser atômicos e com um objetivo específico. Existirá três maneiras de caracterizar o commit, explicadas adiante.</p>
+
+<p align="justify">O commit deve seguir a seguinte sequência.</p>
+
+* 1º) Visualizar as modificações:
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git status
+  On branch master
+  Your branch is ahead of 'origin/master' by 6 commits.
+    (use "git push" to publish your local commits)
+  Changes not staged for commit:
+    (use "git add <file>..." to update what will be committed)
+    (use "git checkout -- <file>..." to discard changes in working directory)
+
+    modified:   README.md
+
+  no changes added to commit (use "git add" and/or "git commit -a")
+```
+
+* 2º) Adicionar as modificações:
+  * **OBS:** Não utilize "'git add .", adicione arquivo por arquivo.
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git add README.md
+```
+
+* 3º) Verificar se as alterações foram adicionadas.
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git status
+  On branch master
+  Your branch is ahead of 'origin/master' by 6 commits.
+    (use "git push" to publish your local commits)
+  Changes to be committed:
+    (use "git reset HEAD <file>..." to unstage)
+
+	modified:   README.md
+
+```
+
+* 4º) Commite as alterações.
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git commit -m"Initial commit. Adding README.md."
+```
+### 2.3.1. Commits simples
+``` bash
+  2017.1-Forum-Coordenadores-DEG ~ $ git commit
+```
