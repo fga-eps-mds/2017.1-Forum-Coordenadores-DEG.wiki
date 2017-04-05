@@ -403,16 +403,29 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
     <td align="center">Não participação dos coordenadores de curso no fórum</td>
     <td align="center">Utilização de e-mail, para a confirmação de presença </td>
     <td align="center">Notificar os coordenadores de curso através do aplicativo, para a confirmação de presença</td>
+  </tr>   
+  <tr>
+    <td align="center">Facilitar a coleta de dados sobre a opinião dos participantes dos Fóruns e extrair temas para os próximos</td>
+    <td align="center">Alta</td>
+    <td align="center">Alto volume de dados para serem analisados por uma equipe pequena de coordenadores do Fórum</td>
+    <td align="center">A análise atual dos dados é exaustiva, feita manualmente pelos coordenadores do Fórum, nem sempre sendo precisa</td>
+    <td align="center">Criação de formulários padronizados, e análise dos dados feita no aplicativo</td>
   </tr>
 </table>
 
 ### 3.7 Alternativas e Concorrência
 #### 3.7.1 Email
-Atualmente, o DEG realiza a comunicação com coordenadores participantes dos Fóruns através de serviços de email, esse método não atende as necessidades do cliente, pois nem todos os coordenadores acessam o email regularmente, essa ferramenta se diferencia da solução proposta por ser mais acessível e mais automatizado.
+<p align="justify">
+Atualmente, o DEG realiza a comunicação com coordenadores participantes dos Fóruns através de serviços de email. Esse método não atende completamente as necessidades do cliente, pois nem todos os coordenadores acessam o email regularmente, essa ferramenta se diferencia da solução proposta por ser mais acessível e mais automatizada.
+</p>
 
 #### 3.7.2 Doodle
-O Doodle é uma ferramenta de agendamento de reuniões, tornando esse processo mais pratico. a diferença entre o "Fórum de Coordenadores DEG - UnB" e o "doodle" é que o "Fórum" é um aplicativo voltado para o problema do cliente. 
+<p align="justify">
+O <i>Doodle</i> é uma aplicação mobile, com versão web, gratuita, sem a necessidade de cadastro, ou até mesmo do próprio <i>app</i>.
+De acordo com a descrição fornecida no <i>Google Play</i>, o <i>Doodle</i> pode ser utilizado para sugerir as melhores datas para um evento, e convidar os participantes. Possui recursos como notificações <i>push</i>, <i>chat</i> e integração com calendário para a detecção de conflitos.     
 
+A diferença entre o "Fórum de Coordenadores DEG - UnB" e o "Doodle" é que o "Fórum" é um aplicativo voltado ao problema do cliente, com formulários personalizados e análise de dados das reuniões.
+</p>
 
 [Início](#Índice)
 
