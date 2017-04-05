@@ -57,7 +57,7 @@ A arquitetura do projeto “Fórum de Coordenadores DEG – UnB” será feita u
 * <p align="justify">Controller ou Controladora: Através de camada controller, ocorre a interação entre as outras camadas, ela faz a gestão da aplicação determinando o comportamento das duas camadas restantes.</p>
 
 <p align="justify">
-O modelo de arquitetura adotado por padrão na plataforma Xamarin é o Model - View - ViewModel(MVVM). Este é uma variação do MVC, com a ViewModel realizando funções similares a da Controller atráves de um processo chamado de _Data Binding_ , que realiza a sua conexão com a View. Este modelo pode ser facilmente adaptado de volta para o MVC tradicional, sem ter impactos significativos na qualidade e desenvolvimento do <i>software</i>. As camadas <i>Model</i> e <i>View</i> se mantém inalteradas, e a lógica restante do código é realizada seguindo as convenções de uma Controller simples, respondendo à eventos na <i>View</i> e realizando as respectivas mudanças de estado na <i>Model</i>.</p>
+O modelo de arquitetura adotado por padrão na plataforma Xamarin é o Model - View - ViewModel(MVVM). Este é uma variação do MVC, com a ViewModel realizando funções similares a da Controller atráves de um processo chamado de <i>Data Binding</i>, que realiza a sua conexão com a View. Este modelo pode ser facilmente adaptado de volta para o MVC tradicional, sem ter impactos significativos na qualidade e desenvolvimento do <i>software</i>. As camadas <i>Model</i> e <i>View</i> se mantém inalteradas, e a lógica restante do código é realizada seguindo as convenções de uma Controller simples, respondendo à eventos na <i>View</i> e realizando as respectivas mudanças de estado na <i>Model</i>.</p>
 
 A um nível de abstração mais alto, o Xamarin considera a divisão de seis camadas (_layers_) em suas aplicações:
 * Data Layer - Persistência não-volátil de dados, normalmente um banco SQLite local.
@@ -76,18 +76,20 @@ Nota-se ainda que essas camadas não são obrigatórias para todo projeto - depe
 ## 3. Restrições e Metas Arquiteturais
 <p align = "justify">
 A aplicação “Fórum de Coordenadores DEG – UnB” tem como objetivo  facilitar a realização do “Fórum Permanente de Planejamento e Estratégias na Graduação” bem como coletar e analisar informações sobre o mesmo.
-
- Esse aplicativo será desenvolvido para as plataformas Android versão 4.4(Kit Kat) e plataformas iOS versão 9 ou versões superiores , usando o ambiente de desenvolvimento Visual Studio, na plataforma Xamarin e a linguagem de programação C# .
-
+</p>
+<p align ="justify">
+Esse aplicativo será desenvolvido para as plataformas Android versão 4.4(Kit Kat) e superiores, e plataformas iOS versão 9 ou versões superiores, usando o ambiente de desenvolvimento Visual Studio, na plataforma Xamarin e a linguagem de programação C#.
+</p>
+<p align ="justify">
 A arquitetura MVC permite a organização do código de forma a preservar a separação de atividades em módulos distintos, reduzindo o acoplamento entre as diversas camadas da aplicação. 
+</p>
 
-Aspectos importantes do sistema:
-
-	Conter interface intuitiva permitindo que usuários não familiarizados com o sistema não tenham dificuldade ao utilizá-lo
-
-	Garantir a segurança e confidencialidade das informações.
-
-	Conter código  organizado, fazendo com que a manutenção e evolução do sistema seja mais fácil.
+Aspectos importantes do sistema:    
+<ul>
+<li>Conter interface intuitiva permitindo que usuários não familiarizados com o sistema não tenham dificuldade ao utilizá-lo;</li>
+<li>Garantir a segurança e confidencialidade das informações;</li>    
+<li>Conter código  organizado, fazendo com que a manutenção e evolução do sistema seja mais fácil.</li>    
+</ul>
 <br>
 
 ## 4. Visão de Casos de Uso
