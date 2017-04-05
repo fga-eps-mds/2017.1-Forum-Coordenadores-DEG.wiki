@@ -8,6 +8,7 @@
 | 01/04/2017 | 1.2    | Refatorando "Alternativas e Concorrência"   |    Arthur Assis|
 | 01/04/2017 | 1.3    | Refatorando Descrição das Partes Interessadas | Felipe Hargreaves |
 | 02/04/2017 | 1.4    | Refatorando Outros Requisitos  | Clarissa Borges  |
+| 04/04/2017 | 1.5    | Refatorando Recursos do Produto  | Mariana Pícolo  |
 
 
 ------
@@ -15,7 +16,7 @@
 
 [1. Introdução](#1-introdução)   
 [2. Posicionamento](#2-posicionamento)   
-[3. Descrições das Partes Envolvidas e dos Usuários](#3-descrições-envolvidas-e-usuários)   
+[3. Descrições das Partes Envolvidas e dos Usuários](#3-descrições-das-partes-envolvidas-e-usuários)   
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)   
 [5. Recursos do Produto](#5-recursos-do-produto)   
 [6. Restrições](#6-restrições)    
