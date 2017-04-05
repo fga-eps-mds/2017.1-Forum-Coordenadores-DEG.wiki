@@ -43,6 +43,7 @@
 
 * **1º)** Criar o fork a partir do repositório oficial.
 
+![DEG-Wiki](imagens/DEG-Fork.png)
 <!--Colocar a imagem aqui do fork-->
 
 * **2º)** Clonar o fork e acessar a pasta.
