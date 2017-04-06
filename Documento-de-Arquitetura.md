@@ -8,6 +8,7 @@
 | 27/03/2017 |   0.3    |    Introdução  | Mariana Pícolo |
 | 29/03/2017 |   0.4    |    Representação da Arquitetura e Restrições e Metas Arquiteturais  | Arthur Assis |
 | 29/03/2017 |   0.5    | Complementação dos tópicos 2 e 3 | Felipe Hargreaves |
+| 06/04/2017 |   0.6    | Refatoração do documento | Clarissa Borges |
 
 -----
 
@@ -34,7 +35,7 @@ Este documento descreve a arquitetura do aplicativo “Fórum de Coordenadores D
 </p>
 
 ### 1.3 Definições, Acrônimos e Abreviações    
- - MVC - _Model_, _View_, _Controller_.
+ - MVVM - _Model_, _View_, _ViewModel_.
     
 ### 1.4 Referências      
 <p align = "justify"> 
@@ -48,16 +49,16 @@ Acesso em 30 de março de 2017.
 ## 2. Representação da Arquitetura
 
 <p align = "justify">
-A arquitetura do projeto “Fórum de Coordenadores DEG – UnB” será feita utilizando o modelo arquitetural  MVC, onde se realiza a divisão do projeto em camadas (Model - View - Controller). 
+A arquitetura do projeto “Fórum de Coordenadores DEG – UnB” será feita utilizando o modelo arquitetural  MVVM, onde se realiza a divisão do projeto em camadas (Model - View - ViewModel). 
 
 * <p align="justify">Model ou Modelo: a camada model é responsável pelas regras e lógica das aplicações, realizando o gerenciamento e validação de dados bem como o estado da aplicação. </p>
 
 * <p align="justify">View ou Visão: view é a camada que lida com a interação com o usuário, cabe a ela exibir as informações do sistema e coletar dados.</p>
 
-* <p align="justify">Controller ou Controladora: Através de camada controller, ocorre a interação entre as outras camadas, ela faz a gestão da aplicação determinando o comportamento das duas camadas restantes.</p>
+* <p align="justify">ViewModel ou Modelo de Visão: é a camada que é responsável por disponibilizar para a view uma lógica de apresentação dos elementos.</p>
 
 <p align="justify">
-O modelo de arquitetura adotado por padrão na plataforma Xamarin é o Model - View - ViewModel(MVVM). Este é uma variação do MVC, com a ViewModel realizando funções similares a da Controller atráves de um processo chamado de <i>Data Binding</i>, que realiza a sua conexão com a View. Este modelo pode ser facilmente adaptado de volta para o MVC tradicional, sem ter impactos significativos na qualidade e desenvolvimento do <i>software</i>. As camadas <i>Model</i> e <i>View</i> se mantém inalteradas, e a lógica restante do código é realizada seguindo as convenções de uma Controller simples, respondendo à eventos na <i>View</i> e realizando as respectivas mudanças de estado na <i>Model</i>.</p>
+O modelo de arquitetura adotado por padrão na plataforma Xamarin é o Model - View - ViewModel (MVVM). Este é uma variação do MVC, com a ViewModel realizando funções similares a da Controller atráves de um processo chamado de <i>Data Binding</i>, que realiza a sua conexão com a View.</p>
 
 A um nível de abstração mais alto, o Xamarin considera a divisão de seis camadas (_layers_) em suas aplicações:
 * Data Layer - Persistência não-volátil de dados, normalmente um banco SQLite local.
@@ -81,7 +82,7 @@ A aplicação “Fórum de Coordenadores DEG – UnB” tem como objetivo  facil
 Esse aplicativo será desenvolvido para as plataformas Android versão 4.4(Kit Kat) e superiores, e plataformas iOS versão 9 ou versões superiores, usando o ambiente de desenvolvimento Visual Studio, na plataforma Xamarin e a linguagem de programação C#.
 </p>
 <p align ="justify">
-A arquitetura MVC permite a organização do código de forma a preservar a separação de atividades em módulos distintos, reduzindo o acoplamento entre as diversas camadas da aplicação. 
+A arquitetura MVVM permite a organização do código de forma a preservar a separação de atividades em módulos distintos, reduzindo o acoplamento entre as diversas camadas da aplicação. 
 </p>
 
 Aspectos importantes do sistema:    
@@ -165,7 +166,7 @@ Permite aos coordenadores de curso responder durante o fórum um formulário cri
 
 #### _Model_
 
-#### _Controller_
+#### _ViewModel_
 
 #### _View_
 
