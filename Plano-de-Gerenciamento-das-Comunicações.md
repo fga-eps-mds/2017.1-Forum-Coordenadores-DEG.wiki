@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 16/03/2017 | 1.0 | Elaboração Inicial | Thiago Moreira |
-| 07/03/2017 | 1.1 | Revisão Final | Thiago Moreira |
+| 01/04/2017 | 1.1 | Revisão Final | Thiago Moreira |
 
 ------
 
