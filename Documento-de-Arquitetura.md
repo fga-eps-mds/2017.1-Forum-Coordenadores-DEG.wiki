@@ -174,11 +174,11 @@ Permite aos coordenadores de curso responder durante o fórum um formulário cri
 
 #### 5.2.1 DER
 
-[![](imagens/derforum3.jpg)](imagens/derforum3.jpg)
+[![](imagens/derforum3.JPG)](imagens/derforum3.JPG)
 
 #### 5.2.2 Modelo Lógico
 
-[![](imagens/LOGICO_FORUM3.jpg)](imagens/LOGICO_FORUM3.jpg)
+[![](imagens/LOGICO_FORUM3.JPG)](imagens/LOGICO_FORUM3.JPG)
 
 <br>
 
