@@ -3,13 +3,14 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 16/03/2017 | 1.0 | Elaboração Inicial | Thiago Moreira |
+| 07/03/2017 | 1.1 | Revisão Final | Thiago Moreira |
 
 ------
 
 [1. Introdução](#1-introdução)  
-[2. Gerenciamento da Comunicação](#2-gerenciamento-da-comunicação)<br/>
-[2.1. Ferramentas de Comunicação](#21-ferramentas-de-comunicação)<br/>
-[2.2. Comunicação Interna](#22-comunicação-interna)<br/>
+[2. Gerenciamento da Comunicação](#2-gerenciamento-da-comunicação)<br />
+[2.1. Ferramentas de Comunicação](#21-ferramentas-de-comunicação)<br />
+[2.2. Comunicação Interna](#22-comunicação-interna)<br />
 [2.3. Comunicação Externa](#23-comunicação-externa)
 
 -------
