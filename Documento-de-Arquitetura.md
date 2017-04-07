@@ -9,6 +9,7 @@
 | 29/03/2017 |   0.4    |    Representação da Arquitetura e Restrições e Metas Arquiteturais  | Arthur Assis |
 | 29/03/2017 |   0.5    | Complementação dos tópicos 2 e 3 | Felipe Hargreaves |
 | 06/04/2017 |   0.6    | Refatoração do documento | Clarissa Borges |
+| 07/04/2017 |   0.7    | DER e modelo lógico| Breno Mariz |
 
 -----
 
