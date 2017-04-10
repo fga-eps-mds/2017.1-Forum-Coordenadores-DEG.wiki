@@ -3,9 +3,9 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 20/03/2017 | 1.0 | Criação da versão inicial do documento | Vitor |
+| 10/04/2017 | 1.1 | Adição de métricas | Thiago |
 
 ## Sumário
-
 
 # 1. Introdução
 <p align="justify">
@@ -33,8 +33,17 @@ A prática da Integração Contínua visa dois principais objetivos:
 
 ## 2.3 Controle de Qualidade do Código
 <p align="justify">
-Esse modelo possibilita a análise do código e consequentemente a extração de métricas sobre o mesmo. As métricas extraídas serão utilizadas para melhorar o desenvolvimento do código e permitir que o mesmo seja mais facilmente entendido e mantido nos próximos anos. (a melhorar)  
+Esse modelo possibilita a análise do código e consequentemente a extração de métricas sobre o mesmo. As métricas extraídas serão utilizadas para melhorar o desenvolvimento do código e permitir que o mesmo seja mais facilmente entendido e mantido nos próximos anos.<br />
+No contexto do projeto, a ferramenta utilizada para coleta de métricas será o próprio Visual Studio Community 2017, onde as métricas serão explicadas detalhadamente no quadro abaixo:
 </p>
+
+| Métrica | Propósito |
+|:--:|:--|
+| Índice de Manutenibilidade | Calcula um valor de índice que representa a facilidade relativa de manter o código |
+| Complexidade Ciclomática | Medir a complexidade estrutural do código e a facilidade de manutenção |
+| Acoplamento de Classe | Identificar os elementos que possam impactar na qualidade e na manutenibilidade do código, relacionados ao acoplamento |
+| Tamanho da Hierarquia | Indicar a profundidade da herança das classes do projeto |
+| Linhas de Código | Indicar o número aproximado de linhas no código e, consequentemente, atomicidade dos métodos |
 
 # 3. Ferramentas
 
@@ -68,4 +77,5 @@ Ao final de cada iteração/sprint, a equipe de gerênciamento ficará responsá
 
 # 4. Referências
 [Continuous Integration - Martin Fowler](https://www.martinfowler.com/articles/continuousIntegration.html)  
-[Git](https://git-scm.com/)
+[Git](https://git-scm.com/) <br />
+[Valores de métricas do código](https://msdn.microsoft.com/pt-br/library/bb385914.aspx)
