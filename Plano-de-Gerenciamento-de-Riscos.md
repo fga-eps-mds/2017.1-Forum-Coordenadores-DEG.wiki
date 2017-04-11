@@ -26,6 +26,8 @@
 
 > [5. Matriz de Probabilidade e Impacto](#5-matriz-de-probabilidade-e-impacto)
 
+> [6. Bibliografia](#6-bibliografia)
+
 ----
 
 # 1. Introdução
@@ -94,7 +96,7 @@ Com base na matriz elaborada é possível definir a faixa de peso para as priori
 |  Muito Alta | 21-25 |
 
 
-# 6. Bibliografias
+# 6. Bibliografia
 
 [Análise SWOT ou FOFA](https://pt.wikipedia.org/wiki/An%C3%A1lise_SWOT)
 
