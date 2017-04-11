@@ -3,7 +3,8 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 28/03/2017 | 1.0 | Elaboração Inicial | Lucas Rufino |
-| 31/03/2017 | 1.0 | Refatorando Requisitos de Comunicação das Partes Interessadas | Lucas Rufino |
+| 31/03/2017 | 1.1 | Refatorando Requisitos de Comunicação das Partes Interessadas | Lucas Rufino |
+| 11/04/2017 | 1.2 | Preenchendo as tabelas | Lucas Rufino |
 
 ----
 ## Sumário
@@ -61,15 +62,7 @@ O Registro das Partes Interessadas é o resultado do processo de identificação
 | 10 | Vitor Falcao H Costa | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
 | 11 | Romeu Carvalho Antunes | Interno | MDS | Estudante | Desenvolvedor | Arquitetar e desenvolver projeto. |
 | 12 | Célia Matsunaga Meneses | Externo | Decanato de Ensino e Graduação | Técnica Administrativa | Cliente | Estabelecer conexão direta entre equipe de desenvolvimento e decanato; Levantar e validar requisitos; Testar aplicação |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-| 2 |  |  |  |  |  |  |
-
+| 13 | Cláudia da Conceição Garcia | Externo | Decanato de Ensino e Graduação | Decana | Cliente | Levantar e validar requisitos |
 
 ### 4. Análise e Avaliação das Partes Interessadas
 
@@ -83,18 +76,19 @@ Para todos os itens, seus valores possuem um intervalo limite de 0 á 5. A anál
 
 | ID | Interesse | Poder | Influência | Impacto | Média da importância |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **01** | 4 | 3 | 3 | 5 | |
-| **02** | | | | | |
-| **03** | | | | | |
-| **04** | | | | | |
-| **05** | | | | | |
-| **06** | | | | | |
-| **07** | | | | | |
-| **08** | | | | | |
-| **09** | | | | | |
-| **10** | | | | | |
-| **11** | | | | | |
-| **12** | | | | | |
+| **01** | 5 | 3 | 4 | 5 | |
+| **02** | 5 | 3 | 4 | 5 | |
+| **03** | 5 | 3 | 4 | 5 | |
+| **04** | 5 | 3 | 4 | 5 | |
+| **05** | 5 | 3 | 3 | 5 | |
+| **06** | 5 | 3 | 3 | 5 | |
+| **07** | 5 | 3 | 3 | 5 | |
+| **08** | 5 | 3 | 3 | 5 | |
+| **09** | 5 | 3 | 3 | 5 | |
+| **10** | 5 | 3 | 3 | 5 | |
+| **11** | 5 | 3 | 3 | 5 | |
+| **12** | 4 | 4 | 4 | 5 | |
+| **13** | 4 | 5 | 5 | 5 | |
 
 ### 5. Requisitos de Comunicação das Partes Interessadas
 
