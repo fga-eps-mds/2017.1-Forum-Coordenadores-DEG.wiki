@@ -2,8 +2,9 @@
 
 |    Data    | Versão |                     Descrição                     |             Autor             |
 |:----------:|:------:|:-------------------------------------------------:|:-----------------------------:|
-| 28/03/2017 |   1.0  | Estrutura de Tópicos |         Vitor Borges          |
-| 01/04/2017 |   1.1  | Aplicar modificações propostas pelo monitor |         Vitor Borges          |
+| 28/03/2017 | 1.0 | Estrutura de Tópicos |         Vitor Borges          |
+| 01/04/2017 | 1.1 | Aplicar modificações propostas pelo monitor |         Vitor Borges          |
+| 10/04/2017 | 1.2 | Modularizar e execução do plano | Vitor Borges |
 
 ----
 
@@ -13,37 +14,17 @@
 
 > [2. Identificação dos Riscos](#2-identificação-dos-riscos)
 
->> [2.1 Categoria dos Riscos](#21-categoria-dos-riscos)
+>> [2.1. Categoria dos Riscos](#21-categoria-dos-riscos)
 
->>> [2.1.1 Detalhamento da EAR](#211-detalhamento-da-ear)
+>>> [2.1.1. Estrutura Analítica de Riscos](#211-estrutura-analítica-de-riscos)
 
->>>> [2.1.1.1 Técnico](#2111-técnico)
-
->>>> [2.1.1.2 Organizacional](#2112-organizacional)
-
->>>> [2.1.1.3 Gerência](#2113-gerência)
-
->>>> [2.1.1.4 Externo](#2114-externo)
-
->>> [2.1.2 SWOT (Forças, Fraquezas, Oportunidades e Ameaças)](#swot-for%C3%A7as-fraquezas-oportunidades-e-amea%C3%A7as)
+>> [2.2. SWOT (Forças, Fraquezas, Oportunidades e Ameaças)](#22-swot-for%C3%A7as-fraquezas-oportunidades-e-amea%C3%A7as)
 
 > [3. Análise dos Riscos](#3-análise-dos-riscos)
 
 > [4. Definições de Probabilidades e impactos de riscos](#4-definições-de-probabilidades-e-impactos-de-riscos)
 
 > [5. Matriz de Probabilidade e Impacto](#5-matriz-de-probabilidade-e-impacto)
-
-> [6. Registro dos Riscos](#6-registro-dos-riscos)
-
->> [6.1 Riscos Negativos](#61-riscos-negativos)
-
->> [6.2 Riscos Positivos](#62-riscos-positivos)
-
-> [7. Análise e Resposta aos Riscos](#7-análise-e-resposta-aos-riscos)
-
->> [7.1 Riscos Negativos](#71-riscos-negativos)
-
->> [7.2 Riscos Positivos](#72-riscos-positivos)
 
 ----
 
@@ -53,48 +34,20 @@
 
 # 2. Identificação dos Riscos
 
-<p align="justify">A identificação dos riscos é o processo pelo qual são identificados quais eventos ou condições podem afetar o projeto e onde são registradas as suas características. Como o projeto é dividido em diversas etapas, o processo de identificação de riscos é contínuo e acompanha toda a construção do produto, onde novos eventos podem ocorrer e se tornar-sem candidatos a riscos positivos e/ou negativos para o projeto.</p>
+<p align="justify">A identificação dos riscos é o processo pelo qual são identificados quais eventos ou condições podem afetar o projeto e onde são registradas as suas características. Segundo o PMI (2013), o risco é um evento ou condição incerta que se ocorrer poderá impactar o projeto de maneira positiva ou negativa nos objetos do projeto, tais como custo, tempo, prazo e qualidade.</p>
+<p align="justify">Como o projeto é dividido em diversas etapas, o processo de identificação de riscos é contínuo e acompanha toda a construção do produto, onde novos eventos podem ocorrer e se tornar-sem candidatos a riscos positivos e/ou negativos para o projeto.</p>
 
-## 2.1 Categoria dos Riscos
+## 2.1. Categoria dos Riscos
 
-<p align="justify">A divisão dos riscos por meio de categorias facilita a ter uma visão mais ampla dos pontos “fracos” do projeto e que devem possuir uma maior atenção dos gestores. Essa categorização é possível de ser feita utilizando a Estrutura Analítica de Riscos (EAR), a qual ilustra as categorias dos riscos e sua hierarquia.</p>
+<p align="justify">A divisão dos riscos por meio de categorias facilita a ter uma visão mais ampla dos pontos “fracos” do projeto e que devem possuir uma maior atenção dos gestores. Essa categorização é possível de ser feita utilizando a Estrutura Analítica de Riscos (EAR), a qual ilustra as categorias dos riscos e sua hierarquia. É possível também abstrair uma categorização dos riscos aplicando a técnica FOFA (Forças, Oportunidades, Fraquezas e Ameaças) ou SWOT em inglês, explicadas a seguir.</p>
 
-![EAR](imagens/EAR.png)
+## 2.1.1. Estrutura Analítica de Riscos
 
+<p align="justify">Segundo Hillsson (2002) e Gusmão (2007), a melhor maneira de auxiliar a compreensão, gerenciamento e comunicação de riscos dentro de projetos é representar as informações referentes aos riscos de maneira estruturada, sistemática e explícita. Com isso, tem-se o diagrama EAR, ou RBS (Risk Breakdown Structure), que visa auxiliar os gerentes de projetos a realizar a identificação e comunicação dos riscos de maneira mais clara e objetiva.</p>
 
-### 2.1.1 Detalhamento da EAR
+## 2.1.2. SWOT (Forças, Fraquezas, Oportunidades e Ameaças)
 
-#### 2.1.1.1 Técnico
-
-* **Conhecimento da tecnologia:** relacionado curva de aprendizado na tecnologia a ser utilizada;
-* **Qualidade:** relacionado ao curto período de implementação e a necessidade de entregar o projetoabstraído e elaborado;
-* **Requisitos:** relacionado aos requisitos do projeto e à suas mudanças.
-* **Complexidade da solução:** relacionado à aspectos de complexidade de desenvolvimento do produto e suas modificações.
-
-#### 2.1.1.2 Organizacional
-
-* **Disponibilidade:** grupo grande e com horários diferentes e inconstantes;
-* **Compromisso:** relacionado à motivação da equipe;
-* **Comunicação:** a comunicação pode ser afetada pelo risco de disponibilidade.
-
-#### 2.1.1.3 Gerência
-
-* **Custos:** o custo elaborado para o projeto pode ser ultrapassado;
-* **Estimativas mal elaboradas:** relacionado aos impactos de falhas de estimativa realizadas no planejamento do projeto;
-* **Planejamento:** planejamento e sua respectiva execução;
-* **Escopo mal definido:** escopo definido erroneamente pode prometer entregáveis e não cumpri-los;
-* **Controle do tempo:** relacionado aos outros riscos, o que pode comprometer o tempo estimado para o projeto.
-
-#### 2.1.1.4 Externo
-
-* **Greve Universitária:** ambiente instável da universidade pública.
-
-## SWOT (Forças, Fraquezas, Oportunidades e Ameaças)
-
-<p align="justify>">Esta técnica visa explicitar aspectos contidos em seu título, facilitando a identificação de riscos positivos e/ou negativos. A seguir, é ilustrado em forma de tabela a metodologia de identificação desses riscos relacionados aos grupos.</p>
-
-![SWOT](imagens/SWOT.png)
-
+<p align="justify>">A técnica SWOT ou FOFA é amplamente utilizada para fazer uma análise de ambiente, utilizada como base para a gestão e planejamento estratégico de uma empresa. Esta técnica visa explicitar aspectos contidos em seu título, facilitando a identificação de riscos positivos e/ou negativos.</p>
 
 # 3. Análise dos Riscos
 
@@ -140,52 +93,15 @@ Com base na matriz elaborada é possível definir a faixa de peso para as priori
 |     Alta    | 16-20 |
 |  Muito Alta | 21-25 |
 
-# 6. Registro dos Riscos
 
-## 6.1 Riscos Negativos
+# 6. Bibliografias
 
-| Causa | ID Risco | Descrição | Impacto |
-|:-----:|:--------:|:---------:|:-------:|
-| Perda de membros | RN01 | Membros sairem da equipe ou trancarem a disciplina | Médio |
-| Conhecimento da tecnologia | RN02 | Tecnologia nova para os membros da equipe | Alto |
-| Disponibilidade de horários | RN03 | Diversos membros da equipe com muitas tarefas que comprometem a disponibilidade | Médio |
-| Requisitos instáveis | RN04 | Cliente conhecedora do problema, mas não da real solução | Alto |
-| Greve da Universidade | RN05 | Universidade passa por conflitos e pode ocorrer greve em momentos inesperados | Alto |
-| Mudanças no escopo | RN06 | Mudanças no escopo de acordo com a necessidade do cliente ou alterações na equipe | Muito Alto |
-| Atraso nas entregas | RN07 | Dificuldade nas tecnologias impossibilitar as entregas nas datas | Médio |
-| Erros de estimativas | RN08 | Superestimar a capacidade da equipe em relação à tecnologias e gerência errar nas estimativas de custo e tempo | Alto |
+[Análise SWOT ou FOFA](https://pt.wikipedia.org/wiki/An%C3%A1lise_SWOT)
 
-## 6.2 Riscos Positivos
+[Análise SWOT - Conceito e Aplicação](http://www.portal-administracao.com/2014/01/analise-swot-conceito-e-aplicacao.html)
 
-| Causa | ID Risco | Descrição | Impacto |
-|:-----:|:--------:|:---------:|:-------:|
-| Motivação da equipe | RP01 | Equipe motivada em desenvolver o sistema | Alto |
-| Integração da equipe | RP02 | Equipe bem integrada sobre o tema e artefatos | Alto |
-| Comunicação com o cliente | RN03 | Cliente disponível para comunicações e dúvidas | Baixo |
-| Equie nivelada | RN04 | Equipe no mesmo semestre e alinhada no conhecimento | Médio |
-| Membros ganharem bolsas de extensão | RN05 | Propostas de bolsas pelo projeto | Alto |
+[EAR - Estrutura Analítica de Riscos ](http://www.gp4us.com.br/ear-estrutura-analitica-de-riscos/)
 
-# 7. Análise e Resposta aos Riscos
+GUSMÃO, C. M. G.; MOURA, H. P. PRIME Multiple Project Risk Management Tool. 2007 2nd IEEE/IFIP International Workshop on Business-Driven IT Management. 2007
 
-## 7.1 Riscos Negativos
-
-| Risco | Probabilidade |   Impacto  | Prioridade | Ação |
-|:-----:|:-------------:|:----------:|:----------:|:----:|
-| RN01 | Baixa | Médio | Baixa | Replanejamento do escopo e tempo |
-| RN02 | Alto |Alto | Alta | Mitigar - estudo controlado |
-| RN03 | Muito Alto |    Médio    |  Média | Realizar encontros nos finais de semana |
-| RN04 | Médio | Alto | Média | Prevenir - elicitar bem os requisitos e abstrair informações do cliente |
-| RN05 | Baixa | Alto | Média | Independe |
-| RN06 | Muito Alta  | Muito Alto |  Muito Alta | Replanejar o escopo, custos e tempo |
-| RN07 | Média | Médio | Baixo | Paralelizar as dívidas técnicas com o que deve ser implementado |
-| RN08 | Alto | Alto | Alta | Refazer e analisar o cronograma ou renegociar escopo |
-
-## 7.2 Riscos Posistivos
-
-| Risco | Probabilidade | Impacto | Prioridade |               Ação               |
-|:-----:|:-------------:|:-------:|:----------:|:--------------------------------:|
-| RP01 | Alto | Alto | Alta | Manter - continuar motivando |
-| RP02 | Alto | ALto | Alta | Manter - continuar integrado, comunicar sempre |
-| RP03 | Alto | Baixo | Médio | Explorar - retirar dúvidas assim que surgirem |
-| RP04 | Alto | Médio | Média | Manter - transmitir conhecimento à todos |
-| RP05 | Alto | Alto | Alto | Explorar - aceitar as propostas de bolsa |
+HILLSON, D. The risk breakdown structure (RBS) as an aid to effective risk management. Fifth European Project Management Conference. Cannes. 2002
