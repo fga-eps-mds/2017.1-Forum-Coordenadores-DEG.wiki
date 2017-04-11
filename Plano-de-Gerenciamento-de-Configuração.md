@@ -19,7 +19,7 @@ Este documento visa apresentar as ferramentas para a configuração do projeto, 
 
 ## 2.1 Versionamento
 <p align="justify">
-O versionamento é uma prática de desenvolvimento que possibilita a criação de versões estáveis no decorrer da construção do software. Esse modelo é aplicado em praticamente todas as empresas e é essencial para a construção de um sistema de qualidade. (a melhorar)  
+O versionamento é uma prática de desenvolvimento que possibilita a criação de versões estáveis no decorrer da construção do software. Esse modelo é aplicado em praticamente todas as empresas e é essencial para a construção de um sistema de qualidade. Com ele é possível ter o controle de versões estáveis do código sem que afete o uso do mesmo por parte do usuário final, onde o mesmo só tem acesso às versões as quais foram aceitas pela equipe de desenvolvimento como sendo estáveis e confiáveis para serem entregues como produto final.  
 </p>
 
 ## 2.2 Integração Contínua
