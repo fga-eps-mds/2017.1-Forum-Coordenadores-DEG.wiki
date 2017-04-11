@@ -98,12 +98,12 @@ Com base na matriz elaborada é possível definir a faixa de peso para as priori
 
 # 6. Bibliografia
 
-[Análise SWOT ou FOFA](https://pt.wikipedia.org/wiki/An%C3%A1lise_SWOT)
+* [Análise SWOT ou FOFA](https://pt.wikipedia.org/wiki/An%C3%A1lise_SWOT)
 
-[Análise SWOT - Conceito e Aplicação](http://www.portal-administracao.com/2014/01/analise-swot-conceito-e-aplicacao.html)
+* [Análise SWOT - Conceito e Aplicação](http://www.portal-administracao.com/2014/01/analise-swot-conceito-e-aplicacao.html)
 
-[EAR - Estrutura Analítica de Riscos ](http://www.gp4us.com.br/ear-estrutura-analitica-de-riscos/)
+* [EAR - Estrutura Analítica de Riscos ](http://www.gp4us.com.br/ear-estrutura-analitica-de-riscos/)
 
-GUSMÃO, C. M. G.; MOURA, H. P. PRIME Multiple Project Risk Management Tool. 2007 2nd IEEE/IFIP International Workshop on Business-Driven IT Management. 2007
+* GUSMÃO, C. M. G.; MOURA, H. P. PRIME Multiple Project Risk Management Tool. 2007 2nd IEEE/IFIP International Workshop on Business-Driven IT Management. 2007
 
-HILLSON, D. The risk breakdown structure (RBS) as an aid to effective risk management. Fifth European Project Management Conference. Cannes. 2002
+* HILLSON, D. The risk breakdown structure (RBS) as an aid to effective risk management. Fifth European Project Management Conference. Cannes. 2002
