@@ -12,7 +12,7 @@
 | 25/03/2017 | 0.5    | UC10, UC11 e UC13    | Vitor Falcão      |
 | 25/03/2017 | 0.6    | UC1, UC6 e UC7       | Breno Mariz       |
 | 27/03/2017 | 0.7    | UC17, UC18 e UC19    | Arthur Assis      |
-| 03/04/2017 | 0.8    | Refatoração do documento | Clarissa Borges |
+| 14/04/2017 | 0.8    | Refatoração do documento | Clarissa Borges |
 
 ------
 # Introdução
@@ -40,17 +40,17 @@ Este documento possui a finalidade de detalhar os casos de uso de forma a defini
 
 <br />
 
-[**Sistema de Reuniões**](#sistema-de-reuniões)
+[**Sistema de Fóruns**](#sistema-de-fóruns)
 
-- [UC8 - Criar Reunião](#uc8---criar-reunião)
+- [UC8 - Criar Fórum](#uc8---criar-fórum)
 
-- [UC9 - Visualizar Reunião](#uc9---visualizar-reunião)
+- [UC9 - Visualizar Fórum](#uc9---visualizar-fórum)
 
-- [UC10 - Editar Reunião](#uc10---editar-reunião)
+- [UC10 - Editar Fórum](#uc10---editar-fórum)
 
-- [UC11 - Remover Reunião](#uc11---remover-reunião)
+- [UC11 - Remover Fórum](#uc11---remover-fórum)
 
-- [UC12 - Listar Reuniões](#uc12---listar-reuniões)
+- [UC12 - Listar Fóruns](#uc12---listar-fóruns)
 
 - [UC13 - Confirmar Presença](#uc13---confirmar-presença)
 
@@ -383,15 +383,15 @@ O fluxo de exceção FE02 começa quando a nova senha fornecidos pelo ator não 
 <br />
 
 
-# Sistema de Reuniões
+# Sistema de Fóruns
 
-## UC8 - Criar Reunião
+## UC8 - Criar Fórum
 [Clique aqui para voltar ao índice](#Índice)
 
 
 <br />
 
-**Descrição:** Permite que novas reuniões sejam marcadas.
+**Descrição:** Permite que novos fóruns sejam marcados.
 
 **Ator Primário:** Administradores.
 
@@ -400,17 +400,17 @@ O fluxo de exceção FE02 começa quando a nova senha fornecidos pelo ator não 
 * O usuário deve estar logado no sistema.
 
 **Pós-condição:**
-* A marcação de uma nova reunião com sucesso.
+* A marcação de um novo fórum com sucesso.
 
 **Fluxo principal:**
 
-O fluxo principal começa quando o ator seleciona a opção de criar reunião.
+O fluxo principal começa quando o ator seleciona a opção de criar fórum.
 
     1. O ator acessa a página principal do aplicativo.
-    2. O ator acessa a página de criação de reunião.
+    2. O ator acessa a página de criação de fórum.
     3. O ator fornece as informações requisitadas pelo sistema.
     4. O sistema realiza a validação dos dados. [Ver FE01, Ver FE02, Ver FE03].
-    5. O sistema cria uma nova reunião.
+    5. O sistema cria um novo fórum.
     6. O sistema confirma a criação com sucesso.
     7. O fluxo principal termina.
 
@@ -426,11 +426,11 @@ O fluxo de exceção FE01 começa o usuário tenta acessar a página de criaçã
 
 <br />
 
-**Fluxo exceção FE02: Reunião já existente.**
+**Fluxo exceção FE02: Fórum já existente.**
 
-O fluxo de exceção FE02 começa quando os dados fornecidos pelo ator correspondem aos dados de uma reunião já cadastrada.
+O fluxo de exceção FE02 começa quando os dados fornecidos pelo ator correspondem aos dados de um fórum já cadastrado.
 
-    1. O sistema retorna uma mensagem de erro ao usuário informando que essa reunião já está agendada.
+    1. O sistema retorna uma mensagem de erro ao usuário informando que esse fórum já está agendado.
     2. O sistema passa para o 3° passo do fluxo principal.
 <br />
 
@@ -444,14 +444,14 @@ O fluxo de exceção FE03 começa quando os tipos dos dados fornecidos pelo ator
 <br />
 <br />
 
-## UC9 - Visualizar Reunião
+## UC9 - Visualizar Fórum
 
 [Clique aqui para voltar ao índice](#Índice)
 
 
 <br />
 
-**Descrição:** Permite a visualização de reuniões que estão marcadas.  
+**Descrição:** Permite a visualização de fóruns que estão marcados.  
 
 **Ator Primário:** Administrador e coordenadores.
 
@@ -460,26 +460,26 @@ O fluxo de exceção FE03 começa quando os tipos dos dados fornecidos pelo ator
 * O usuário deve estar logado no sistema.
 
 **Pós-condição:**
-* O aplicativo deve mostrar todas as reuniões que ainda estão para acontecer.
+* O aplicativo deve mostrar todos os fóruns que ainda estão para acontecer.
 
 **Fluxo principal:**
 
-O fluxo principal começa quando o ator seleciona a opção de visualizar reunião.
+O fluxo principal começa quando o ator seleciona a opção de visualizar fórum.
 
     1. O ator acessa a página principal do aplicativo.
-    2. O ator acessa a página de visualizar reunião.
-    3. O sistema mostra as reuniões que estão marcadas.
+    2. O ator acessa a página de visualizar fórum.
+    3. O sistema mostra os todos os fóruns que estão marcados.
     4. O fluxo principal termina.
 
 <br />
 <br />
 
-## UC10 - Editar Reunião
+## UC10 - Editar Fórum
 [Clique aqui para voltar ao índice](#Índice)
 
 <br />
 
-**Descrição:** Permite que o administrador edite as informações da reunião.
+**Descrição:** Permite que o administrador edite as informações do fórum.
 
 **Ator Primário:** Administrador.
 
@@ -488,15 +488,15 @@ O fluxo principal começa quando o ator seleciona a opção de visualizar reuni�
 * O usuário deve estar logado no sistema.
 
 **Pós-condição:**
-* Edição nas informações da reunião.
+* Edição nas informações do fórum.
 
 **Fluxo principal:**
-O fluxo começa quando o coordenador está visualizando uma reunião.
+O fluxo começa quando o coordenador está visualizando um fórum.
 
     1. O botão de edição é pressionado.
-    2. Acesso à página de edição da reunião.
+    2. Acesso à página de edição do fórum.
     3. As edições são confirmadas. [Ver FE01]
-    4. Usuário redirecionado para página da reunião editada.
+    4. Usuário redirecionado para página do fórum editado.
     5. Mensagem de confirmação de sucesso de alteração.
     6. Fim do fluxo principal.
 
@@ -508,19 +508,19 @@ O fluxo de exceção FE01 caso as edições feitas pelo ator sejam canceladas ao
 
     1. Não há atualização no sistema.
     2. Mensagem falando que houve cancelamento das alterações.
-    3. Retorno à página da reunião.
+    3. Retorno à página do fórum.
     4. Fim do fluxo principal.
 
 <br />
 <br />
 
-## UC11 - Remover Reunião
+## UC11 - Remover Fórum
 
 [Clique aqui para voltar ao índice](#Índice)
 
 <br />
 
-**Descrição:** Permite que o administrador remova a reunião do sistema.
+**Descrição:** Permite que o administrador remova o fórum do sistema.
 
 **Ator Primário:** Administrador.
 
@@ -529,17 +529,17 @@ O fluxo de exceção FE01 caso as edições feitas pelo ator sejam canceladas ao
 * O usuário deve estar logado no sistema.
 
 **Pós-condição:**
-* Exclusão da reunião.
+* Exclusão do fórum.
 
 **Fluxo principal:**
-O fluxo começa quando o administrador está visualizando uma reunião.
+O fluxo começa quando o administrador está visualizando um fórum.
 
     1. O administrador aperta o botão de edição.
-    2. A página para edição da reunião é acessada.
+    2. A página para edição do fórum é acessada.
     3. Botão de exclusão pressionado. [Ver FE01]
     4. Sistemas atualizados com novas informações.
-    5. Usuário redirecionado para página de visualização de reuniões.
-    6. Mensagem de confirmação de sucesso na exclusão de reunião.
+    5. Usuário redirecionado para página de visualização de fóruns.
+    6. Mensagem de confirmação de sucesso na exclusão de fórum.
     7. Fim do fluxo principal.
 
 <br />
@@ -548,23 +548,23 @@ O fluxo começa quando o administrador está visualizando uma reunião.
 
 O fluxo de exceção FE01 caso a exclusão seja cancelada ao invés de confirmada.
 
-    1. Retorno à página da reunião.
+    1. Retorno à página da fórum.
     2. Mensagem de confirmação do cancelamento.
     3. Fim do fluxo principal.
 
 <br />
 <br />
 
-## UC12 - Listar Reuniões
+## UC12 - Listar Fóruns
 
 [Clique aqui para voltar ao índice](#Índice)
 
 
 <br />
 
-**Descrição:** Permite a visualização do histórico de reuniões.   
+**Descrição:** Permite a visualização do histórico de fóruns.   
 
-**Ator Primário:** Administradores.
+**Ator Primário:** Administradores e coordenadores.
 
 **Pré-condições:**
 * O usuário deve ter acesso à internet;
@@ -575,11 +575,11 @@ O fluxo de exceção FE01 caso a exclusão seja cancelada ao invés de confirmad
 
 **Fluxo principal:**
 
-O fluxo principal começa quando o ator seleciona a opção de abrir histórico de reuniões.
+O fluxo principal começa quando o ator seleciona a opção de abrir histórico de fóruns.
 
     1. O ator acessa a página principal do aplicativo.
-    2. O ator acessa a página de visualização de histórico de reuniões. [Ver FE01]
-    3. O sistema mostra o histórico de reuniões.
+    2. O ator acessa a página de visualização de histórico de fóruns. [Ver FE01]
+    3. O sistema mostra o histórico de fóruns.
     4. O fluxo principal termina.
 
 <br />
@@ -600,7 +600,7 @@ O fluxo de exceção FE01 começa o usuário tenta acessar a página de históri
 
 <br />
 
-**Descrição:** Permite que o usuário confirme presença em uma reunião.
+**Descrição:** Permite que o usuário confirme presença em um fórum.
 
 **Ator Primário:** Coordenador de Graduação.
 
@@ -609,12 +609,12 @@ O fluxo de exceção FE01 começa o usuário tenta acessar a página de históri
 * O usuário deve estar logado no sistema;
 
 **Pós-condição:**
-* Coordenador confirmado na reunião.
+* Coordenador confirmado no fórum.
 
 **Fluxo principal:**
-O fluxo começa quando o coordenador está visualizando uma reunião.
+O fluxo começa quando o coordenador está visualizando um fórum.
 
-    1. O sistema verifica a situação do usuário em relação à reunião. [Ver FE01]
+    1. O sistema verifica a situação do usuário em relação ao fórum. [Ver FE01]
     2. O coordenador confirma a presença.
     3. O sistema atualiza as informações.
     4. Botão de confirmação altera estado para selecionado.
@@ -625,10 +625,10 @@ O fluxo começa quando o coordenador está visualizando uma reunião.
 
 **Fluxo exceção FE01: Coordenador Já Confirmado.**
 
-O fluxo de exceção FE01 acontece caso o coordenador já tenha se confirmado anteriormente à reunião selecionada.
+O fluxo de exceção FE01 acontece caso o coordenador já tenha se confirmado anteriormente ao fórum selecionado.
 
-    1. A página da reunião se mantém com o botão de confirmação já selecionado.
-    2. Mantém na página de reunião.
+    1. A página do fórum se mantém com o botão de confirmação já selecionado.
+    2. Mantém na página de fórum.
     3. Fim do fluxo principal.
 
 <br />
@@ -815,7 +815,7 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 
 **Descrição:** Permite que o usuário responda questões de um formulário.
 
-**Ator Primário:** Administradores e Coordenador.
+**Ator Primário:** Coordenador.
 
 **Pré-condições:**
 * O usuário deve ter acesso à internet;
@@ -827,14 +827,14 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 
 **Fluxo principal:**
 
-O fluxo principal começa quando o ator seleciona a opção de criar reunião.
+O fluxo principal começa quando o ator seleciona a opção de criar fórum.
 
-    1. O caso de uso começa quando o usuário seleciona a opção de visualizar "Responder" referente à um formulário do sistema.
+    1. O caso de uso começa quando o usuário seleciona a opção de "Responder" referente à um formulário do sistema.
     2. O usuário acessa a página de resposta de formulário. [Ver FE01].
     3. O usuário fornece as informações requisitadas pelo sistema.
     4. O sistema realiza a validação dos dados. [Ver FE02].
-    5. O sistema cria uma nova reunião.
-    6. O sistema confirma a criação com sucesso.
+    5. O sistema envia o formulário respondido.
+    6. O sistema confirma o envio do formulário.
     7. O fluxo principal termina.
 
 
@@ -842,7 +842,7 @@ O fluxo principal começa quando o ator seleciona a opção de criar reunião.
 
 **Fluxo exceção FE01: Formulário já respondido.**
 
-O fluxo de exceção FE01 começa quando os dados fornecidos pelo usuário correspondem aos dados de uma reunião já cadastrada.
+O fluxo de exceção FE01 começa quando o formulário já foi respondido pelo usuário.
 
     1. O sistema retorna uma mensagem de erro ao usuário informando que esse formulário já foi respondido.
     2. O sistema passa para o 7° passo do fluxo principal.
