@@ -16,7 +16,7 @@
   * [:white_check_mark: Políticas de Commits](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Pol%C3%ADtica-de-Commits)
 * [:white_check_mark: Plano de Gerenciamento de Mudanças](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Mudan%C3%A7as)
 * [:white_check_mark: Plano de Gerenciamento das Comunicações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-das-Comunica%C3%A7%C3%B5es)
-* [:white_check_mark: Plano de Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Cronograma)
+* [:white_check_mark: Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Cronograma)
   * [:white_check_mark: Cronograma](https://docs.google.com/spreadsheets/d/1clVDx4y_hfg1jNFferZGLET8KvC2lXvmjC_KZQSLhy4/edit?usp=sharing)
 * [:white_check_mark: Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [:white_check_mark: Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Riscos)
