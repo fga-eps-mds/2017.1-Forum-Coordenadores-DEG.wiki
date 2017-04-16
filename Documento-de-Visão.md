@@ -401,7 +401,7 @@ O _software_ será utilizado através de dispositivos móveis que possuam o sist
   <tr>
     <td align="center">Controle da presença dos participantes do fórum</td>
     <td align="center">Alta</td>
-    <td align="center">Não participação dos coordenadores de curso no fórum</td>
+    <td align="center">Participação dos coordenadores de curso no fórum</td>
     <td align="center">Utilização de e-mail, para a confirmação de presença </td>
     <td align="center">Notificar os coordenadores de curso através do aplicativo, para a confirmação de presença</td>
   </tr>   
