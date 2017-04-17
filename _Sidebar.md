@@ -29,7 +29,7 @@
 * [:white_check_mark: Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
   * [:white_check_mark: Plano de Treinamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Treinamento)
 * [:white_check_mark: Plano das Iterações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Iterações)
-* [:x: Relatórios de Desempenho das Iterações]()
+* [:construction_worker: Relatórios de Desempenho das Iterações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Relatorios-de-Desempenho-das-Iteracoes)
 
 ### Desenvolvimento do _Software_
 
