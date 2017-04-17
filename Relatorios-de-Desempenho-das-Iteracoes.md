@@ -43,10 +43,10 @@
 - Um integrante da gerência abandonou a equipe, resultando em um maior esforço por parte da equipe de GPP nas atividades propostas. Houve a necessidade de um replanejamento no que se refere às atividades e custos da iteração seguinte.
 - As discrepâncias quanto ao custo excedente referem-se às atividades de definição de escopo e à configuração de ambiente. Esta última atividade, em especial, durou o dobro do tempo previsto devido à falta de suporte do Xamarin em sistemas Linux.
 
-### 2.1.3 Gráfico Valor Agregado
+### 2.1.4 Gráfico Valor Agregado
 
 ![Gráfico Valor Agregado](http://i.imgur.com/LP3JSXL.png)
 
-## 2.2. Iteração 2
+## 2.2 Iteração 2
 
-## 2.3. Iteração 3
+## 2.3 Iteração 3
