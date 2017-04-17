@@ -30,15 +30,19 @@ Vitor Falcão       |    :white_check_mark:
 
 ### 5.2 Hora de Encerramento
 * **Previsto:** 20:00 hrs
-* **Real:**  hrs  
+* **Real:** 23:00 hrs  
 
 ## 6. Objetivos  
+* Finalizar Casos de Uso propostos para equipe de desenvolvimento
+* Desenvolver testes unitários 
+* Finalizar controle e planejamento de custos
+* Finalizar webservice
+* Corrigir integração contínua
 
 ## 7. Relatos da Reunião
-<p align="justify">
-<ul>
-<li></li>  
-</ul>
-</p>
+* A reunião ocorreu sem problemas
+* Reunião se prolongou por problemas ocorridos durante o desenvolvimento dos casos de uso
 
 ## 8. Pendências
+* Finalizar testes unitários
+* Corrigir integração contínua 
