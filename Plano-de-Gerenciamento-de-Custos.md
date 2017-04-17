@@ -1,8 +1,9 @@
 ### Histórico de Versão
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 28/09/2016 | 1.0 | Elaboração Inicial | Thiago |
-| 29/09/2016 | 1.1 | Medição de Desempenho e Indicadores | Thiago |
+| 28/03/2017 | 1.0 | Elaboração Inicial | Thiago |
+| 29/03/2017 | 1.1 | Fórmulas e Definições | Thiago |
+| 17/04/2017 | 1.2 | Revisão do Documento | Thiago |
 
 # 1. Introdução
 
@@ -20,59 +21,70 @@
 
 <p align="justify">Como citado anteriormente, ter domínio sobre o desempenho do trabalho é uma das principais medidas a ser realizadas no controle dos custos. Para isso, deve-se obter informações sobre o andamento do projeto, tais como o início, progresso e data de conclusão das atividades propostas. Para uma boa realização deste processo, existe uma metodologia que controla o cronograma, escopo e medições de recursos, que é o Gerenciamento do valor agregado (GVA). Com esse metodologia é possivel avaliar o desempenho e progresso do projeto ao longo que as atividades ocorram, monitorando três dimensões acerda do trabalho da equipe, onde serão listadas nos próximos tópicos.</p>
 
-## 3.1. Valor Planejado (VP)
+## 3.1. Valor Planejado (VP / BCWS)
 
 <p align="justify"> Sendo o orçamento autorizado designado para o trabalho agendado ou atividade, o Valor Planejado (VP) é feito por fases no decorrer do projeto. Ele define, posteriormente, o trabalho físico que foi estimado para a execução de determinada atividade.</p>
 
-## 3.2. Custo Real (CR)
+## 3.2. Custo Real (CR / ACWP)
 
-<p align="justify">O Custo Real (CR) é definido como o custo que foi realmente incorrido na execção de determinada atividade. Ele está diretamente ligado ao Valor agregado, sendo o custo total incorrida na atividade que foi medida pela VA. Também está ligado diretamente ao Valor Planejado, correspondendo ao que foi estimado para o VP e medido no VA.</p>
+<p align="justify">O Custo Real (CR) é definido como o custo que foi realmente incorrido na execução de determinada atividade. Ele está diretamente ligado ao Valor agregado, sendo o custo total incorrida na atividade que foi medida pela VA. Também está ligado diretamente ao Valor Planejado, correspondendo ao que foi estimado para o VP e medido no VA.</p>
 
-## 3.3. Valor Agregado (VA)
+## 3.3. Valor Agregado (VA / BCWP)
 
 <p align="justify">Já o Valor Agregado (VA) se refera à medida do trabalho executado relacionada ao orçamento estimado para determinada atividade. Em outras palavras, equivale ao orçamento que uma atividade qualquer já concluída requeriu. Ele está relacionado diretamente ao desempenho, onde nao pode ser maior que o orçamento do Valor Planejado para a atividade. O papel de medir o valor agredado das atividades é da equipe de gerenciamento, que deve medir para estimativas ou do trabalho atual, já em andamento.</p>
 
-## 3.4. Variação dos custos (VC)
+## 3.4. Variação dos custos (VC / CV)
 
 <p align="justify">A VC refere-se à Variação de Custos, que é o excedente orçamentário de determinada atividade. A VC indica diretamente se os custos gastos e o desempenho real estão alinhados. Uma Variação de Custos negativa implica diretamente na andamento do projeto, onde pode dificultar na recuperação do mesmo relacionada ao orçamento. Sua fórmula é calculada pela equação:</p>
 
 ```
-VC = VA – CR
+CV = BCWP - ACWP
+
+Onde,
+CV > 0 => O custo do valor agregado ultrapassou o custo planejado
+CV < 0 => O valor agregado está inferior ao que foi gasto
 ```
 
-## 3.5. Variação dos Prazos (VPR)
+## 3.5. Variação dos Prazos (VP / SV)
 
 <p align="justify">A medida de desempenho do cronograma é definida como a Variação dos Prazos (VPR). Ela mostra se o projeto está adiantado ou atrasado em relação a data de entrega planejada, sendo uma medida de desempenho do cronograma. Sua fórmula é calculada pela equação:</p>
 
 ```
-VPR = VA – VP.
+SV = BCWP - BCWS
+
+Onde,
+SV > 0 => O projeto está adiantado
+SV < 0 => O projeto está atrasado
+
 ```
 
-## 3.6. Índice de desempenho dos custos (IDC)
+## 3.6. Índice de desempenho dos custos (IDC / CPI)
 
 <p align="justify">A medida da eficiência de custo dos recursos que foram previstas e orçadas com relação ao custo real é chamado de índice de Desempenho de Custos (IDC). Esse índice mede a eficiência de custos do trabalho executado, no geral. Sua utilidade é vista na hora de determinar como anda o projeto e estimar os custos e resultados do mesmo. A fórmula do IDC é:
 </p>
 
 ```
-IDC = VA/CR
+CPI = BCWP/ACWP
 
 Onde:
-IDC < 1.0 => Excesso de custo para o trabalho executado
-IDC > 1.0 => Desempenho de custo abaixo do limite até a data presente
+CPI < 1 => Excesso de custo para o trabalho executado
+CPI > 1 => O projeto está custando menos que o orçamento previsto
+CPI = 1 => O projeto está no orçamento correto
 ```
 
-## 3.7. Índice de Desempenho dos Prazos (IDP)
+## 3.7. Índice de Desempenho dos Prazos (IDP / SPI)
 
 <p align="justify">Com o propósito de medir a eficiência do cronograma, ou seja, na eficiência do uso do tempo pela equipe, o Índice de Desempenho dos Prazos (IDP) é usado em conjunto ao IDC para estimar se o projeto vai terminar antes ou depois do término previsto. A fórmula do IDP é:</p>
 
 ```
-IDP= VA/VP
+SPI = BCWP/BCWS
 
 Onde:
-IDP < 1.0 => Menos trabalho foi executado do que o planejado
-IDP > 1.0 => Mais trabalho foi executado do que o planejado
+SPI < 1 => O projeto está atrasado
+SPI > 1 => O projeto está adiantado
+SPI = 1 => O projeto está no prazo correto
 ```
 
 # 4. Expectativa
 
-<p align="justify">Após ser realizado toda esse processo de acompanhamento de custos, a expectativa é manter o valor agregado e o valor real bem próximos, sendo o mais semelhante possível.</p>
+<p align="justify">Após ser realizado toda esse processo de acompanhamento de custos, a expectativa é manter o valor agregado e o valor real bem próximos, sendo o mais semelhante possível, além de estar dentro do prazo previsto.</p>
