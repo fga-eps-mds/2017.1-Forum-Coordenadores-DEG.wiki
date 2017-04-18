@@ -61,6 +61,8 @@ A arquitetura do projeto “Fórum de Coordenadores DEG – UnB” será feita u
 <p align="justify">
 O modelo de arquitetura adotado por padrão na plataforma Xamarin é o Model - View - ViewModel (MVVM). Este é uma variação do MVC, com a ViewModel realizando funções similares a da Controller atráves de um processo chamado de <i>Data Binding</i>, que realiza a sua conexão com a View.</p>
 
+[![](imagens/architeture_diagram.png)](imagens/architeture_diagram.png)
+
 A um nível de abstração mais alto, o Xamarin considera a divisão de seis camadas (_layers_) em suas aplicações:
 * Data Layer - Persistência não-volátil de dados, normalmente um banco SQLite local.
 * Data Access Layer - Permite acesso Create-Read-Update-Delete (CRUD) aos dados da camada anterior, sem expor seus detalhes internos de implementação.
