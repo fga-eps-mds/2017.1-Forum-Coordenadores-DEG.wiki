@@ -93,16 +93,6 @@
 | **Análise** | Obter o resultado dado pelo VS e, através dele, aferir o design do software, onde uma quantidade muito grande pode indicar que um tipo ou um método estão tentando fazer muito trabalho e deve ser dividida |
 | **Meta** |  **Limites de Especificação:** <br/>**- Inferior:​** <br/> **- Superior:** ​<br/>**Limites de Controle:**<br/>**- Inferior:** ​<br/>**-  Superior:** ​ |
 
-<b> O1Q2M1 - Tamanho da Hierarquia</b>
-
-| **Objetivo da Medição** | Indicar a profundidade da herança das classes do projeto |
-|---|---|
-| **Fórmula** | Não se aplica |
-| **Escala da Medição** | Ordinal |
-| **Coleta** | **Responsável​:** Lucas Rufino<br/> **Periodicidade ou Evento​:** Ao fim de cada iteração<br/> **Procedimentos​:** Rodar a ferramenta de análise do Visual Studio e analisar o dado<br/> **Armazenamento:** ​Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. |
-| **Análise** | O número gerado pelo VS indica o número de definições de classe que estendem à raiz da hierarquia da classe |
-| **Meta** |  **Limites de Especificação:** <br/>**- Inferior:​** <br/> **- Superior:** ​<br/>**Limites de Controle:**<br/>**- Inferior:** ​<br/>**-  Superior:** ​ |
-
 <b> O1Q2M2 - Linhas de Código</b>
 
 | **Objetivo da Medição** | Indicar o número aproximado de linhas no código e, consequentemente, atomicidade dos métodos |
