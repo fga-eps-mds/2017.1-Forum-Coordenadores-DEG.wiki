@@ -23,14 +23,11 @@
 * Vertical: quando os requisitos são analisados em um mesmo artefato, como por exemplo o DR. Analisando-se os
 RFs desse artefato, é possível identificar o relacionamento entre eles e, a partir desta informação, gerar a RTM.
 
-<p align="justify">A rastreabilidade dos requisitos pode ser visto abaixo:</p>
+<p align="justify">Para nosso projeto, realizamos a rastreabilidade vertical, que pode ser visto abaixo:</p>
 
 ## 3.1. Rastreabilidade Vertical
 [![](imagens/necessidade-1.png)](imagens/necessidade-1.png)
 [![](imagens/necessidade-2.png)](imagens/necessidade-2.png)
-
-## 3.2. Rastreabilidade Horizontal
-<p align="justify"></p>
 
 # 4. Referências Bibliográficas
 * Geração Automática da Matriz de Rastreabilidade de
