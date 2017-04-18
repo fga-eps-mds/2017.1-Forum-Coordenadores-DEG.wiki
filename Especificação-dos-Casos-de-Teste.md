@@ -30,17 +30,17 @@
 
 <br />
 
-[**Sistema de Reuniões**](#sistema-de-reuniões)
+[**Sistema de Fóruns**](#sistema-de-fóruns)
 
-- [TC8 - Criar Reunião](#tc8---criar-reunião)
+- [TC8 - Criar Fórum](#tc8---criar-fórum)
 
-- [TC9 - Visualizar Reunião](#tc9---visualizar-reunião)
+- [TC9 - Visualizar Fórum](#tc9---visualizar-fórum)
 
-- [TC10 - Editar Reunião](#tc10---editar-reunião)
+- [TC10 - Editar Fórum](#tc10---editar-fórum)
 
-- [TC11 - Remover Reunião](#tc11---remover-reunião)
+- [TC11 - Remover Fórum](#tc11---remover-fórum)
 
-- [TC12 - Listar Reuniões](#tc12---listar-reuniões)
+- [TC12 - Listar Fóruns](#tc12---listar-fóruns)
 
 - [TC13 - Confirmar Presença](#tc13---confirmar-presença)
 
@@ -670,14 +670,14 @@
 
 </table>
 
-# Sistema de Reuniões
+# Sistema de Fóruns
 [Início](#Índice)
-# TC8 - Criar Reunião
-### TC 8.1 - Criar uma reunião preenchendo todos os campos
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se a reunião foi cadastrada com sucesso no sistema.    
+# TC8 - Criar Fórum
+### TC 8.1 - Criar um fórum preenchendo todos os campos
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o fórum foi cadastrado com sucesso no sistema.    
 <b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
-<b>Pós-condições:</b> O sistema cria a reunião e redireciona para a página da reunião.    
-<b>Dados requeridos:</b> Dados da reunião.    
+<b>Pós-condições:</b> O sistema cria o fórum e redireciona para a página do fórum.    
+<b>Dados requeridos:</b> Dados do fórum.    
 
 <table>
     <tr>
@@ -692,8 +692,8 @@
     </tr>
     <tr>
         <td>2</td>
-        <td>Entrar na página de criação de reunião.</td>
-        <td>Ser exibida a página de criação de reuniões. </td>
+        <td>Entrar na página de criação de fórum.</td>
+        <td>Ser exibida a página de criação de fóruns. </td>
     </tr>
     <tr>
         <td>3</td>
@@ -702,16 +702,16 @@
     </tr>
     <tr>
         <td>4</td>
-        <td>Clicar em “Criar Reunião”</td>
-        <td>O Sistema redireciona para o calendário mostrando a mensagem: “Reunião Criada com Sucesso”.</td>
+        <td>Clicar em “Criar Fórum”</td>
+        <td>O Sistema redireciona para o calendário mostrando a mensagem: “Fórum Criado com Sucesso”.</td>
     </tr>
 </table>
 
-### TC 8.2 - Criar uma reunião preenchendo somente campos obrigatórios
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se a reunião foi cadastrada com sucesso no sistema.    
+### TC 8.2 - Criar um fórum preenchendo somente campos obrigatórios
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o fórum foi cadastrado com sucesso no sistema.    
 <b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
-<b>Pós-condições:</b> O sistema cria a reunião e redireciona para a página da reunião.    
-<b>Dados requeridos:</b> Dados da reunião.    
+<b>Pós-condições:</b> O sistema cria o fórum e redireciona para a página do fórum.    
+<b>Dados requeridos:</b> Dados do fórum.    
 
 <table>
     <tr>
@@ -726,8 +726,8 @@
     </tr>
     <tr>
         <td>2</td>
-        <td>Entrar na página de criação de reunião.</td>
-        <td>Ser exibida a página de criação de reuniões. </td>
+        <td>Entrar na página de criação de fórum.</td>
+        <td>Ser exibida a página de criação de fóruns. </td>
     </tr>
     <tr>
         <td>3</td>
@@ -736,16 +736,16 @@
     </tr>
     <tr>
         <td>4</td>
-        <td>Clicar em “Criar Reunião”</td>
-        <td>O Sistema redireciona para o calendário mostrando a mensagem: “Reunião Criada com Sucesso”.</td>
+        <td>Clicar em “Criar Fórum”</td>
+        <td>O Sistema redireciona para o calendário mostrando a mensagem: “Fórum Criado com Sucesso”.</td>
     </tr>
 </table>
 
-### TC 8.3 - Criar uma reunião deixando de preencher os campos obrigatórios
-<b>Descrição:</b> Este caso tem como objetivo impedir a criação de uma reunião sem o preenchimento dos campos obrigatórios.    
+### TC 8.3 - Criar um fórum deixando de preencher os campos obrigatórios
+<b>Descrição:</b> Este caso tem como objetivo impedir a criação de um fórum sem o preenchimento dos campos obrigatórios.    
 <b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
-<b>Pós-condições:</b> O sistema não deve criar a reunião e redireciona para a página da reunião.    
-<b>Dados requeridos:</b> Dados da reunião    
+<b>Pós-condições:</b> O sistema não deve criar o fórum e redireciona para a página do fórum.    
+<b>Dados requeridos:</b> Dados do fórum
 
 <table>
     <tr>
@@ -760,8 +760,8 @@
     </tr>
     <tr>
         <td>2</td>
-        <td>Entrar na página de criação de reunião.</td>
-        <td>Ser exibida a página de criação de reuniões. </td>
+        <td>Entrar na página de criação de fórum.</td>
+        <td>Ser exibida a página de criação de fóruns. </td>
     </tr>
     <tr>
         <td>3</td>
@@ -770,16 +770,16 @@
     </tr>
     <tr>
         <td>4</td>
-        <td>Clicar em “Criar Reunião”</td>
+        <td>Clicar em “Criar Fórum”</td>
         <td>O Sistema exibe a mensagem: “Campos Obrigatórios em Branco”.</td>
     </tr>
 </table>
 
-### TC 8.4 - Criar uma reunião com choque de horário com outra previamente cadastrada.
-<b>Descrição:</b> Este caso tem como objetivo impedir a criação de uma reunião na mesma data e horário de outra reunião.    
+### TC 8.4 - Criar um fórum com choque de horário com outra previamente cadastrada.
+<b>Descrição:</b> Este caso tem como objetivo impedir a criação de um fórum na mesma data e horário de outro fórum.    
 <b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
-<b>Pós-condições:</b> O sistema não deve criar a reunião e redireciona para a página da reunião.    
-<b>Dados requeridos:</b> Dados da reunião       
+<b>Pós-condições:</b> O sistema não deve criar o fórum e redireciona para a página de listar fóruns.    
+<b>Dados requeridos:</b> Dados do fórum
 
 <table>
     <tr>
@@ -794,8 +794,8 @@
     </tr>
     <tr>
         <td>2</td>
-        <td>Entrar na página de criação de reunião.</td>
-        <td>Ser exibida a página de criação de reuniões. </td>
+        <td>Entrar na página de criação de fórum.</td>
+        <td>Ser exibida a página de criação de fóruns. </td>
     </tr>
     <tr>
         <td>3</td>
@@ -809,50 +809,16 @@
     </tr>
     <tr>
         <td>5</td>
-        <td>Clicar em “Criar Reunião”</td>
-        <td>O Sistema exibe a mensagem: “Choque de Horário com outra reunião”.</td>
+        <td>Clicar em “Criar Fórum”</td>
+        <td>O Sistema exibe a mensagem: “Choque de Horário com outro fórum”.</td>
     </tr>
 </table>
 
-### TC 8.5 - Este caso tem como objetivo impedir a criação de uma reunião por membros que não administradores
-<b>Descrição:</b> Este caso tem como objetivo impedir a criação de uma reunião sem o preenchimento dos campos obrigatórios.    
-<b>Pré-condições:</b> O administrador deve estar autenticado no sistema.    
-<b>Pós-condições:</b> O sistema não deve criar a reunião e redireciona para a página da reunião.    
-<b>Dados requeridos:</b> Dados da reunião    
-
-<table>
-    <tr>
-        <td align='center'><b>Passo</b></td>
-        <td align='center'><b>Ações do Passo</b></td>
-        <td align='center'><b>Resultados esperados</b></td>
-    </tr>
-    <tr>
-        <td>1</td>
-        <td>Acessar a aplicação com o login e senha.</td>
-        <td>Ser Autenticado.</td>
-    </tr>
-    <tr>
-        <td>2</td>
-        <td>Entrar na página de criação de reunião.</td>
-        <td>Ser exibida a página de criação de reuniões. </td>
-    </tr>
-    <tr>
-        <td>3</td>
-        <td>Preencher campos 1,2,3...</td>
-        <td> - </td>
-    </tr>
-    <tr>
-        <td>4</td>
-        <td>Clicar em “Criar Reunião”</td>
-        <td>O Sistema exibe a mensagem: “Permissão Insuficiente”.</td>
-    </tr>
-</table>
-
-# TC9 - Visualizar Reunião
-### TC 9.1 -Visualizar Reunião ativa.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar uma reunião que está marcada.   
+# TC9 - Visualizar Fórum
+### TC 9.1 -Visualizar fórum ativo.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar um fórum que está marcada.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema.    
-<b>Pós-condições:</b> O sistema mostrar a página da reunião.    
+<b>Pós-condições:</b> O sistema mostrar a página do fórum.    
 <b>Dados requeridos:</b> Nenhum.    
 
 <table>
@@ -869,19 +835,19 @@
     <tr>
         <td>2</td>
         <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões.. </td>
+        <td>Ser exibida a página de agenda de fóruns.. </td>
     </tr>
     <tr>
         <td>3</td>
-        <td>Clicar em uma reunião marcada.</td>
-        <td>Redirecionar o usuário para a página da reunião.</td>
+        <td>Clicar em um fórum marcado.</td>
+        <td>Redirecionar o usuário para a página do fórum.</td>
     </tr>
 </table>
   
-### TC 9.2 -Visualizar Reunião inativa.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar uma reunião que já ocorreu.   
+### TC 9.2 -Visualizar Fórum inativo.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar um fórum que já ocorreu.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema.    
-<b>Pós-condições:</b> O sistema mostrar a página da reunião.    
+<b>Pós-condições:</b> O sistema mostrar a página do fórum.    
 <b>Dados requeridos:</b> Nenhum.   
 
 <table>
@@ -898,20 +864,20 @@
     <tr>
         <td>2</td>
         <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões.. </td>
+        <td>Ser exibida a página de agenda de fóruns.. </td>
     </tr>
     <tr>
         <td>3</td>
-        <td>Clicar em uma reunião marcada.</td>
-        <td>Redirecionar o usuário para a página da reunião.</td>
+        <td>Clicar em um fórum marcado.</td>
+        <td>Redirecionar o usuário para a página do fórum.</td>
     </tr>
 </table>
 
-# TC10 - Editar Reunião
-### TC 10.1 -Editar Reunião ativa.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de editar uma reunião que está marcada.   
+# TC10 - Editar Fórum
+### TC 10.1 -Editar Fórum ativo.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de editar um fórum que está marcado.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
-<b>Pós-condições:</b> O sistema deve editar a reunião.    
+<b>Pós-condições:</b> O sistema deve editar o fórum.    
 <b>Dados requeridos:</b> Nenhum.    
 
 <table>
@@ -928,24 +894,24 @@
     <tr>
         <td>2</td>
         <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões.. </td>
+        <td>Ser exibida a página de agenda de fóruns.. </td>
     </tr>
     <tr>
         <td>3</td>
-        <td>Clicar em uma reunião marcada.</td>
-        <td>Redirecionar o usuário para a página da reunião.</td>
+        <td>Clicar em um fórum marcado.</td>
+        <td>Redirecionar o usuário para a página do fórum.</td>
     </tr>
     <tr>
         <td>4</td>
-        <td>Editar a Reunião, preenchendo os campos que forem ser editados.</td>
-        <td>Redirecionar o usuário para a página da reunião, confirmando alteração.</td>
+        <td>Editar o Fórum, preenchendo os campos que forem ser editados.</td>
+        <td>Redirecionar o usuário para a página do fórum, confirmando alteração.</td>
     </tr>    
 </table>
 
-### TC 10.2 -Editar Reunião inativa.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de editar uma reunião que já ocorreu.   
+### TC 10.2 -Editar Fórum inativo.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de editar um fórum que já ocorreu.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
-<b>Pós-condições:</b> O sistema não deve editar a reunião.    
+<b>Pós-condições:</b> O sistema não deve editar o fórum.    
 <b>Dados requeridos:</b> Nenhum.    
 
 <table>
@@ -962,60 +928,25 @@
     <tr>
         <td>2</td>
         <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões.. </td>
+        <td>Ser exibida a página de agenda de fóruns.. </td>
     </tr>
     <tr>
         <td>3</td>
-        <td>Clicar em uma reunião marcada.</td>
-        <td>Redirecionar o usuário para a página da reunião.</td>
+        <td>Clicar em um fórum marcado.</td>
+        <td>Redirecionar o usuário para a página do fórum.</td>
     </tr>
     <tr>
         <td>4</td>
-        <td>Editar a Reunião, preenchendo os campos que forem ser editados.</td>
-        <td>Retornar a mensagem:"Reunião já realizada, impossivel alterar."</td>
+        <td>Editar o Fórum, preenchendo os campos a serem editados.</td>
+        <td>Retornar a mensagem:"Fórum já realizado, impossível alterar."</td>
     </tr>    
 </table>
 
-### TC 10.3 -Editar Reunião para uma data passada.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de editar uma reunião para uma data passada.   
-<b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
-<b>Pós-condições:</b> O sistema não deve editar a reunião.    
-<b>Dados requeridos:</b> Nenhum.    
-
-<table>
-    <tr>
-        <td align='center'><b>Passo</b></td>
-        <td align='center'><b>Ações do Passo</b></td>
-        <td align='center'><b>Resultados esperados</b></td>
-    </tr>
-    <tr>
-        <td>1</td>
-        <td>Acessar a aplicação com o login e senha. </td>
-        <td>Ser Autenticado.</td>
-    </tr>
-    <tr>
-        <td>2</td>
-        <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões.. </td>
-    </tr>
-    <tr>
-        <td>3</td>
-        <td>Clicar em uma reunião marcada.</td>
-        <td>Redirecionar o usuário para a página da reunião.</td>
-    </tr>
-    <tr>
-        <td>4</td>
-        <td>Editar a Reunião, preenchendo os campos que forem ser editados.</td>
-        <td>Retornar a mensagem:"Data já passada."</td>
-    </tr>    
-</table>
-
-
-# TC11 - Remover Reuniões
-### TC 11.1 - Remover Reunião com Antecedência
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se a reunião foi excluída com sucesso.   
+# TC11 - Remover Fóruns
+### TC 11.1 - Remover Fórum com Antecedência
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o fórum foi excluído com sucesso.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.   
-<b>Pós-condições:</b> O sistema deve excluir a reunião.     
+<b>Pós-condições:</b> O sistema deve excluir o fórum.     
 <b>Dados requeridos:</b> Nenhum.    
 
 <table>
@@ -1032,24 +963,24 @@
     <tr>
         <td>2</td>
         <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões. </td>
+        <td>Ser exibida a página de agenda de fóruns. </td>
     </tr>
     <tr>
         <td>3</td>
-        <td>Clicar em uma reunião marcada.</td>
-        <td>Redirecionar o usuário para a página da reunião.</td>
+        <td>Clicar em um fórum marcado.</td>
+        <td>Redirecionar o usuário para a página do fórum.</td>
     </tr>
     <tr>
         <td>4</td>
-        <td>Excluir a reunião após entrar na página de edição.</td>
-        <td>Redirecionar o usuário para a página da reunião, confirmando exclusão.</td>
+        <td>Excluir o fórum após entrar na página de edição.</td>
+        <td>Redirecionar o usuário para a página do fórum, confirmando exclusão.</td>
     </tr>    
 </table>
 
-### TC 11.2 - Remover Reunião após Acontecimento
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se a reunião não foi excluída.   
+### TC 11.2 - Remover Fórum após Acontecimento
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o fórum não foi excluído.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.   
-<b>Pós-condições:</b> O sistema deve não excluir a reunião.       
+<b>Pós-condições:</b> O sistema deve não excluir o fórum.       
 <b>Dados requeridos:</b> Nenhum.    
 
 <table>
@@ -1066,25 +997,25 @@
     <tr>
         <td>2</td>
         <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões. </td>
+        <td>Ser exibida a página de agenda de fóruns. </td>
     </tr>
     <tr>
         <td>3</td>
-        <td>Clicar em uma reunião que já aconteceu.</td>
-        <td>Redirecionar o usuário para a página da reunião.</td>
+        <td>Clicar em um fórum que já aconteceu.</td>
+        <td>Redirecionar o usuário para a página do fórum.</td>
     </tr>
     <tr>
         <td>4</td>
-        <td>Excluir a reunião após entrar na página de edição.</td>
-        <td>Redirecionar o usuário para a página da reunião, confirmando exclusão.</td>
+        <td>Excluir o fórum após entrar na página de edição.</td>
+        <td>Redirecionar o usuário para a página do fórum, confirmando exclusão.</td>
     </tr>    
 </table>
 
-# TC12 - Listar Reuniões 
-### TC 12.1 -Mostrar Histórico de reuniões.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar o histórico de reuniões.   
+# TC12 - Listar Fóruns
+### TC 12.1 -Mostrar Histórico de fóruns.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar o histórico de fóruns.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
-<b>Pós-condições:</b> O sistema deve mostrar o histórico de reuniões.    
+<b>Pós-condições:</b> O sistema deve mostrar o histórico de fóruns.    
 <b>Dados requeridos:</b> Nenhum.     
 
 <table>
@@ -1101,19 +1032,19 @@
     <tr>
         <td>2</td>
         <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões. </td>
+        <td>Ser exibida a página de agenda de fóruns. </td>
     </tr>
     <tr>
         <td>3</td>
-        <td>Clicar em Listar reuniões. </td>
-        <td>Histórico completo de Reuniões. </td>
+        <td>Clicar em Listar Fóruns. </td>
+        <td>Histórico completo de Fóruns. </td>
     </tr>
 </table>
 
-### TC 12.1 -Mostrar Histórico de reuniões.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar o histórico de reuniões.   
+### TC 12.1 -Mostrar Histórico de fóruns.
+<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é capaz de visualizar o histórico de fóruns.   
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador.    
-<b>Pós-condições:</b> O sistema deve mostrar o histórico de reuniões.    
+<b>Pós-condições:</b> O sistema deve mostrar o histórico de fóruns.    
 <b>Dados requeridos:</b> Nenhum.     
 
 <table>
@@ -1130,48 +1061,19 @@
     <tr>
         <td>2</td>
         <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões.. </td>
+        <td>Ser exibida a página de agenda de fóruns.. </td>
     </tr>
     <tr>
         <td>3</td>
-        <td>Clicar em Listar reuniões. </td>
-        <td>Histórico completo de Reuniões. </td>
-    </tr>
-</table>
- 
-### TC 12.2 - Mostrar Histórico de reuniões para não administradores.
-<b>Descrição:</b> Este caso de teste tem como objetivo verificar se o usuário é incapaz de visualizar o histórico de reuniões.   
-<b>Pré-condições:</b> O usuário deve estar autenticado no sistema.    
-<b>Pós-condições:</b> O sistema não deve mostrar o histórico de reuniões.    
-<b>Dados requeridos:</b> Nenhum.    
-
-<table>
-    <tr>
-        <td align='center'><b>Passo</b></td>
-        <td align='center'><b>Ações do Passo</b></td>
-        <td align='center'><b>Resultados esperados</b></td>
-    </tr>
-    <tr>
-        <td>1</td>
-        <td>Acessar a aplicação com o login e senha. </td>
-        <td>Ser Autenticado.</td>
-    </tr>
-    <tr>
-        <td>2</td>
-        <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões.. </td>
-    </tr>
-    <tr>
-        <td>3</td>
-        <td>Clicar em Listar reuniões. </td>
-        <td>Sistema retornará a mensagem: “Usuário não é um administrador.</td>
+        <td>Clicar em Listar Fóruns. </td>
+        <td>Histórico completo de Fóruns. </td>
     </tr>
 </table>
 
 # TC13 - Confirmar Presença 
 <b>Descrição:</b> Este caso verifica se o sistema atualizou a confirmação do usuário no Fórum.  
 <b>Pré-condições:</b> O usuário deve estar autenticado no sistema como administrador e ainda não confirmado no Fórum.    
-<b>Pós-condições:</b> O sistema deve mostrar o usuário como confirmado na reunião.    
+<b>Pós-condições:</b> O sistema deve mostrar o usuário como confirmado no fórum.    
 <b>Dados requeridos:</b> Nenhum.     
 
 <table>
@@ -1188,17 +1090,17 @@
     <tr>
         <td>2</td>
         <td>Entrar na agenda.</td>
-        <td>Ser exibida a página de agenda de reuniões. </td>
+        <td>Ser exibida a página de agenda de fóruns. </td>
     </tr>
     <tr>
         <td>3</td>
-        <td>Selecionar a reunião. </td>
-        <td>Ser direcionado à página da reunião. </td>
+        <td>Selecionar o fórum. </td>
+        <td>Ser direcionado à página do fórum. </td>
     </tr>
     <tr>
         <td>4</td>
         <td>Pressionar botão de confirmação. </td>
-        <td>Sistema atualizar relação do usuário com a reunião específica para confirmado. </td>
+        <td>Sistema atualizar relação do usuário com o fórum específico para confirmado. </td>
     </tr>
 </table>
    
