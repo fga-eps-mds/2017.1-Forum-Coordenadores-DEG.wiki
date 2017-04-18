@@ -6,6 +6,7 @@
 | 30/03/2017 | 1.1 | GQM Objetivo 1 | Thiago |
 | 31/03/2017 | 1.2 | GQM Objetivo 2 | Thiago |
 | 10/04/2017 | 1.3 | Preenchimento dos quadros de métrica do Objetivo 1 | Thiago |
+| 18/04/2017 | 1.4 | Melhoria do Objetivo 1 e explicação dos dois objetivos | Vitor |
 
 # 1. Introdução
 
@@ -39,6 +40,7 @@
 ## 4.1 Objetivos Estratégicos
 
 ### O.1 - Qualidade do Código
+<p align="justify">Analizar a qualidade do código nesse projeto - não mais importante do que em outros projeto - é uma métrica essencial por se tratar de um projeto a ser desenvolvido no semestre e continuado por pessoas, talvez, diferentes das que iniciaram o mesmo. Com isso, a garantia de um código de qualidade e auto explicativo permite que os desenvolvedores que irão fazer melhorias no projeto possam entender o que foi implementado a fim de garantir que a manutenibilidade seja facilitada.</p>
 
 | **Analisar** | **Com o propósito de** | **Com respeito** | **Sobre o ponto de vista** | **Contexto** |
 |:------:|:----------------:|:----------:|:--------------------:|:------:|
@@ -46,9 +48,9 @@
 
 |Foco da Qualidade|Fatores de Variação|
 |---------------|-----------------|
-| **Q1.** Qual a eficácia da Gerencia de Configuração de Software no projeto?<br/> **Q2.** Qual a frequencia da aplicação dos padrões de desenvolvimento no projeto? | **Padrão de Projeto:** Mantém o entendimento do código nivelado entre a equipe e evita refatoração do mesmo<br/> **Configuração:** Mantém a integridade do código<br/> |
+| **Q1.** O código pode ser entendido por toda a equipe de desenvolvimento?<br/> **Q2.** O produto a ser desenvolvido é confiável? | **Padrão de Projeto:** Mantém o entendimento do código nivelado entre a equipe e evita refatoração do mesmo<br/> **Configuração:** Mantém a integridade do código<br/> |
 | **Hipóteses de Baseline** | **Impacto na Hipótese de Baselines** |
-| **Q1.** Manter a equipe gestora atualizada sobre as ferramentas de análise e integração<br/> **Q2.** Manter as boas práticas de programação entre equipe de desenvolvimento, além de aplicar a folha de estilo |  **Padrão de Projeto:** Um Padrão de Projeto ruim ocasiona retrabalho, desperdício e aumento de custos</br> **Configuração:** Uma Gerencia de Configuração de Software ruim pode romper a integridade do software |
+| **Q1.** Manter as boas práticas de programação entre equipe de desenvolvimento, além de aplicar a folha de estilo </br> **Q1.** Casos de Uso e respectivos casos de teste estando de acordo com o proposto no documento de especificação. |  **Padrão de Projeto:** Um Padrão de Projeto ruim ocasiona retrabalho, desperdício e aumento de custos</br> **Configuração:** Propagação de códigos possivelmente errados e não corrigidos no momento correto. |
 
 #### (G) Objetivo
 
@@ -58,11 +60,11 @@
 
 |  **ID**  | **Questão**                       |
 |------|-------------------------------|
-| O1Q1 | O código apresenta um bom índice de manutenibilidade? |
+| O1Q1 | O código apresenta um bom índice de manutenibilidade/confiabilidade? |
 | O1Q2 | O código apresenta boas práticas de programação? |
 
-#### (M) Métricas
 
+#### (M) Métricas
 <b> O1Q1M1 - Índice de Manutenibilidade</b>
 
 | **Objetivo da Medição** | Calcula um valor de índice que representa a facilidade relativa de manter o código |
@@ -103,7 +105,18 @@
 | **Análise** | O número gerado pelo VS onde uma quantidade muito grande pode indicar que um tipo ou um método estão tentando fazer mais trabalho que o adequado, não sendo atômico |
 | **Meta** |  **Limites de Especificação:** <br/>**- Inferior:​** <br/> **- Superior:** ​<br/>**Limites de Controle:**<br/>**- Inferior:** ​<br/>**-  Superior:** ​ |
 
+<b> O1Q2M2 - Cobertura de teste</b>
+
+| **Objetivo da Medição** | Indicar a porcentagem de linhas de código que estão cobertas pela por testes. |
+|---|---|
+| **Fórmula** | CT = (M/N) * 100 </br> Onde: </br> N - Número de Linhas Totais </br> M - Número de Linhas Testadas </br> |
+| **Escala da Medição** | Ordinal |
+| **Coleta** | **Responsável​:** Lucas Rufino <br/> **Periodicidade ou Evento​:** Ao fim de cada iteração<br/> **Procedimentos​:** Rodar a ferramenta de análise do Visual Studio e analisar o dado<br/> **Armazenamento:** ​Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. |
+| **Análise** | O número gerado pelo VS onde uma porcentagem baixa indica que o código não está sendo testado da maneira correta. |
+| **Meta** |  **Limites de Especificação:** <br/>**- Inferior:​** <br/> **- Superior:** ​<br/>**Limites de Controle:**<br/>**- Inferior:** ​<br/>**-  Superior:** ​ |
+
 ### O.2 - Satisfação do Cliente
+<p align="justify">Por se tratar de um contexto real e em um abiente como a Universidade de Brasília, que possui diversos sistemas legados e que não estão nos padrões de qualidade aceitaveis, a equipe deve se atentar em entregar um software com a melhor qualidade possível, para que o cliente fique satisfeito com o que foi solicitado.</p>
 
 |Analisar|Com o propósito de|Com respeito|Sobre o ponto de vista|Contexto|
 |:---:|:---:|:---:|:---:|:---:|
