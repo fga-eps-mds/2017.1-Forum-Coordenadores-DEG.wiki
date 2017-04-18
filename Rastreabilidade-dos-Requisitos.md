@@ -16,10 +16,18 @@
 <p align="justify">No mundo do desenvolvimento de software, a rastreabilidade dos requisitos é considerada um fator de qualidade dos produtos. Com isso, a rastreabilidade objetiva manter a qualidade do sistema, a fim de manter claro, independente das modificações nos diferentes níveis, de onde surgiu o problema e em que parte do produto será impactado pelas mudanças a serem realizadas.</p>
 
 # 3. Rastreabilidade
-<p align="justify">Com as mudanças no projeto é necessário ter uma visão de origem e derivados,para assim ter o conhecimento de quais outros requisitos serão afetados por essa mudança.Para o correto gerenciamento dos requisitos deve-se atribuir uma via de mão dupla paraas dependências dos requisitos, assim obtendo a visão de produtos gerados e requisitosprecursores.</p>
+<p align="justify">Com as mudanças no projeto é necessário ter uma visão de origem e derivados,para assim ter o conhecimento de quais outros requisitos serão afetados por essa mudança.Para o correto gerenciamento dos requisitos deve-se atribuir uma via de mão dupla paraas dependências dos requisitos, assim obtendo a visão de produtos gerados e requisitosprecursores. De acordo com Di Thommazo e MalimpensaZisman existem dois tipos de rastreabilidade: </p>
+
+ * Horizontal: quando o relacionamento entre os requisitos acontece entre diferentes artefatos. Nesse caso, acompanhase como o requisito foi definido no DR, como ele passou para a modelagem, depois para o código fonte e chegou até a atividade de testes.
+
+* Vertical: quando os requisitos são analisados em um mesmo artefato, como por exemplo o DR. Analisando-se os
+RFs desse artefato, é possível identificar o relacionamento entre eles e, a partir desta informação, gerar a RTM.
+
+<p align="justify">A rastreabilidade dos requisitos pode ser visto abaixo:</p>
 
 ## 3.1. Rastreabilidade Vertical
-<p align="justify"></p>
+[![](imagens/necessidade-1.png)](imagens/necessidade-1.png)
+[![](imagens/necessidade-2.png)](imagens/necessidade-2.png)
 
 ## 3.2. Rastreabilidade Horizontal
 <p align="justify"></p>
