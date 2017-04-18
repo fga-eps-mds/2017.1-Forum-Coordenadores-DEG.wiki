@@ -85,7 +85,7 @@
 | RN07 | Média | Médio | Baixo | Paralelizar as dívidas técnicas com o que deve ser implementado |
 | RN08 | Alto | Alto | Alta | Refazer e analisar o cronograma ou renegociar escopo |
 
-## 3.2 Riscos Posistivos
+## 3.2 Riscos Positivos
 
 | Risco | Probabilidade | Impacto | Prioridade |               Ação               |
 |:-----:|:-------------:|:-------:|:----------:|:--------------------------------:|
