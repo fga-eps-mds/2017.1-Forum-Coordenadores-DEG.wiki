@@ -135,7 +135,7 @@ O fluxo de exceção FE02 começa quando o tipo dos dados fornecidos pelo ator n
 **Ator Primário:** Administrador.
 
 **Pré-Condições:**
-* O usuário deve ter acesso à internet;
+* O usuário deve ter acesso à internet*;
 * O usuário deve estar logado no sistema.
 
 **Pós-condições:**
@@ -242,7 +242,7 @@ FA01 - O usuário cancela o procedimento
 **Ator Primário:** Administrador.
 
 **Pré-condição:**
-* O usuário deve ter acesso à internet;
+* O usuário deve ter acesso à internet*;
 * O usuário deve estar logado no sistema.
 
 **Pós-condição:**
@@ -456,7 +456,7 @@ O fluxo de exceção FE03 começa quando os tipos dos dados fornecidos pelo ator
 **Ator Primário:** Administrador e coordenadores.
 
 **Pré-condições:**
-* O usuário deve ter acesso à internet;
+* O usuário deve ter acesso à internet*;
 * O usuário deve estar logado no sistema.
 
 **Pós-condição:**
@@ -567,7 +567,7 @@ O fluxo de exceção FE01 caso a exclusão seja cancelada ao invés de confirmad
 **Ator Primário:** Administradores e coordenadores.
 
 **Pré-condições:**
-* O usuário deve ter acesso à internet;
+* O usuário deve ter acesso à internet*;
 * O usuário deve estar logado no sistema.
 
 **Pós-condição:**
@@ -681,7 +681,7 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 **Ator Primário:** Administrador e Coordenador     
 
 **Pré-condições:**
-* O usuário deve ter acesso à internet;
+* O usuário deve ter acesso à internet*;
 * O usuário deve estar logado no sistema.
 
 **Pós-condição:**    
@@ -785,7 +785,7 @@ O fluxo de exceção FE01 começa quando o tipo dos dados fornecidos pelo admini
 **Ator Primário:** Administrador e Coordenador     
 
 **Pré-condições:**   
-* O usuário deve ter acesso à internet;
+* O usuário deve ter acesso à internet*;
 * O usuário deve estar logado no sistema.  
 
 **Pós-condição:**    
@@ -858,5 +858,7 @@ O fluxo de exceção FE02 começa quando os tipos dos dados fornecidos pelo usu�
 <br />
 <br />
 
-
+##Observações
 [Clique aqui para voltar ao índice](#Índice)
+As pré-condições sinalizadas com "*" indicam que, se os dados do caso de uso correspondente já estiverem sido baixados quando o aparelho tivesse acesso a internet, o usuário poderá ter acesso ao que foi carregado.
+
