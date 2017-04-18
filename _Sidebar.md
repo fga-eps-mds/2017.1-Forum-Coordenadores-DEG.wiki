@@ -6,7 +6,7 @@
 * [:white_check_mark: Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Atas-de-Reuniões)
 * [:construction_worker: Rastreabilidade de Requisitos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Rastreabilidade-dos-Requisitos)
 * [:construction_worker: Post Mortem](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Post-Mortem)
-* [:x: Apresentação Release 1]()
+* [:construction_worker: Apresentação Release 1](https://docs.google.com/presentation/d/1ZWw29AieR90HimBsEWzxXFaNF8h49OB059Md7pKfAjI/edit?usp=sharing)
 
 ### Gerenciamento do Projeto
 
