@@ -1,0 +1,25 @@
+**Histórico de Versão**
+
+| Data | Versão | Descrição | Autor(es) |
+| :---: | :---: | --- | :---: |
+| 28/03/2017 | 1.0 | Definição do Template | Vitor Borges |
+
+----
+
+----
+
+# 1. Introdução
+<p align="justify">Dentro da Engenharia de Software e elaboração de um projeto, um elemento primordial para o sucesso é a Engenharia de Requisitos. Nessa área, é preciso ter maturidade o suficiente para gerenciar e manter a rastreabilidade e dependências do mesmo, onde, se feita da maneira correta, acarreta positivamente o projeto no que diz respeito à qualidade e confiabilidade.</p>
+<p align="justify">O requisito é rastreável se em qualquer ponto do projeto ou produto seja capaz de saber, facilmente, qual foi o requisito que derivou aquela necessidade e quais são os itens de rastreabilidade que garantem essa conexão.</p>
+
+# 2. Objetivo
+<p align="justify">No mundo do desenvolvimento de software, a rastreabilidade dos requisitos é considerada um fator de qualidade dos produtos. Com isso, a rastreabilidade objetiva manter a qualidade do sistema, a fim de manter claro, independente das modificações nos diferentes níveis, de onde surgiu o problema e em que parte do produto será impactado pelas mudanças a serem realizadas.</p>
+
+# 3. Rastreabilidade
+<p align="justify">Com as mudanças no projeto é necessário ter uma visão de origem e derivados,para assim ter o conhecimento de quais outros requisitos serão afetados por essa mudança.Para o correto gerenciamento dos requisitos deve-se atribuir uma via de mão dupla paraas dependências dos requisitos, assim obtendo a visão de produtos gerados e requisitosprecursores.</p>
+
+## 3.1. Rastreabilidade Vertical
+<p align="justify"></p>
+
+## 3.2. Rastreabilidade Horizontal
+<p align="justify"></p>
