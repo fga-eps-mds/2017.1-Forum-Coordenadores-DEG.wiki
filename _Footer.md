@@ -1,1 +1,1 @@
-Fórum de Coordenadores DEG - Mobile Cross Platform - 2017
+Fórum de Coordenadores DEG - Mobile Cross Platform (Xamarin) - 2017.1
