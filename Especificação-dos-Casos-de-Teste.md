@@ -152,37 +152,12 @@
     </tr>
     <tr>
         <td>3</td>
-        <td>Preencher o campo  "Nome de usuário".</td>
-        <td align='center'> - </td>
-    </tr>
-    <tr>
-        <td>4</td>
-        <td>Preencher o campo  "Matrícula usuário".</td>
-        <td align='center'> - </td>
-    </tr>
-    <tr>
-        <td>5</td>
-        <td>Preencher o campo  "Senha".</td>
-        <td align='center'> - </td>
-    </tr>
-    <tr>
-        <td>6</td>
-        <td>Preencher o campo  "E-mail".</td>
-        <td align='center'> - </td>
-    </tr>
-    <tr>
-        <td>7</td>
-        <td>Marcar a opção  "Tipo de usuário".</td>
-        <td align='center'> - </td>
-    </tr>
-    <tr>
-        <td>8</td>
-        <td>Preencher o campo  "Curso".</td>
+        <td>Preencher os campos do formulário.</td>
         <td align='center'> - </td>
     </tr>
     <tr>
         <td>9</td>
-        <td>Clicar no botão  "Cadastrar usuário" deixando algum campo em branco.</td>
+        <td>Clicar no botão  "Cadastrar usuário" deixando um ou mais campos em branco.</td>
         <td> O sistema exibe uma mensagem informando que um ou mais campos não foram preenchidos .</td>
     </tr>
 
