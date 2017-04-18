@@ -13,7 +13,7 @@
 * [:white_check_mark: Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Termo-de-Abertura-de-Projeto)
 * [:white_check_mark: Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-do-Projeto)
   * [:white_check_mark: EAP](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Estrutura-Analitica-de-Projeto)
-* [:construction_worker: Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
+* [:white_check_mark: Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
   * [:white_check_mark: Execução do Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Execucao-do-Plano-de-Gerenciamento-de-Configuracao)
   * [:white_check_mark: Políticas de Commits](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Pol%C3%ADtica-de-Commits)
 * [:white_check_mark: Plano de Gerenciamento de Mudanças](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Mudan%C3%A7as)
