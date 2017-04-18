@@ -58,6 +58,7 @@
 | Nome | Identificador | Papel | Responsabilidades |
 |:----:|:-------------:|:-----:|:-----------------:|
 | Lucas Brilhante | LB | Monitor | Auxiliar na construção e documentação do projeto e suas respectivas tecnologias |
+| João Vitor | JV | Monitor | Auxiliar na construção e documentação do projeto e suas respectivas tecnologias |
 
 # 3. Disponibilidade dos integrantes
 <p align="justify">Objetiva organizar a equipe em relação aos horários de trabalho disponíveis para a definição e realização de reuniões organizacionais e de implementação.</p>
