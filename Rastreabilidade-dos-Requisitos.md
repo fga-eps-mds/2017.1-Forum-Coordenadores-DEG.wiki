@@ -31,3 +31,8 @@ RFs desse artefato, é possível identificar o relacionamento entre eles e, a pa
 
 ## 3.2. Rastreabilidade Horizontal
 <p align="justify"></p>
+
+# 4. Referências Bibliográficas
+* Geração Automática da Matriz de Rastreabilidade de
+Requisitos com suporte de Visualização, André Di Thommazo, Gabriel Malimpensa Thiago Ribeiro de Oliveira Guilherme Olivatto, Instituto Federal de São Paulo IFSP
+São Paulo, Brazil, 2013.
