@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 28/03/2017 | 1.0 | Definição do Template | Vitor Borges |
+| 18/04/2017 | 1.0 | Rastreabilidade Vertical | Lucas Rufino |
 
 ----
 
