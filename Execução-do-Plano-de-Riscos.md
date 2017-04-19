@@ -59,6 +59,7 @@
 | Mudanças no escopo | RN06 | Mudanças no escopo de acordo com a necessidade do cliente ou alterações na equipe | Muito Alto |
 | Atraso nas entregas | RN07 | Dificuldade nas tecnologias impossibilitar as entregas nas datas | Médio |
 | Erros de estimativas | RN08 | Superestimar a capacidade da equipe em relação à tecnologias e gerência errar nas estimativas de custo e tempo | Alto |
+| Escassez de ferramentas open source | RN09 | Não encontrar ferramentas open source para serem utilizadas no projeto | Muito Alto |
 
 ## 2.2 Riscos Positivos
 
@@ -84,6 +85,7 @@
 | RN06 | Muito Alta  | Muito Alto |  Muito Alta | Replanejar o escopo, custos e tempo |
 | RN07 | Média | Médio | Baixo | Paralelizar as dívidas técnicas com o que deve ser implementado |
 | RN08 | Alto | Alto | Alta | Refazer e analisar o cronograma ou renegociar escopo |
+| RN09 | Muito Alto | Muito Alto | Alta | Realizar orçamento da ferramenta com o cliente |
 
 ## 3.2 Riscos Positivos
 
