@@ -25,6 +25,7 @@
   * [:white_check_mark: Execução do Plano de Riscos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Execução-do-Plano-de-Riscos)
 * [:white_check_mark:  Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Custos)
   * [:construction_worker: Relatórios de Desempenho das Iterações](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Relatorios-de-Desempenho-das-Iteracoes)
+  * [:white_check_mark: Planilha de Planejamento/Custos](https://docs.google.com/spreadsheets/d/1KYcJHbMYSOThx3eXuJmIKaNM7dVOw5wcO0q3MgWrx6Y/edit?usp=sharing)
 * [:white_check_mark: Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
   * [:white_check_mark: Execução do Plano de Aquisições](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Execu%C3%A7%C3%A3o-do-Plano-de-Aquisi%C3%A7%C3%B5es)
 * [:white_check_mark: Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Qualidade)
