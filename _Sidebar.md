@@ -5,7 +5,7 @@
 * [:white_check_mark: Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Folha-de-Estilo)
 * [:white_check_mark: Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Atas-de-Reuniões)
 * [:white_check_mark: Rastreabilidade de Requisitos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Rastreabilidade-dos-Requisitos)
-* [:construction_worker: Post Mortem](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Post-Mortem)
+* [:white_check_mark: Post Mortem](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Post-Mortem)
 * [:construction_worker: Apresentação Release 1](https://docs.google.com/presentation/d/1ZWw29AieR90HimBsEWzxXFaNF8h49OB059Md7pKfAjI/edit?usp=sharing)
 
 ### Gerenciamento do Projeto
