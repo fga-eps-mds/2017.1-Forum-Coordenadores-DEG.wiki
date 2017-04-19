@@ -5,6 +5,7 @@
 | 15/04/2017 | 0.1 |  Elaboração Inicial  | Vitor Bertulucci  |
 | 17/04/2017 | 1.0 |  Relatório da Iteração 1  | Thiago Moreira |
 | 18/04/2017 | 1.1 |  Relatório da Iteração 2  | Thiago Moreira |
+| 19/04/2017 | 1.2 |  Relatório da Iteração 3  | Danilo Barros |
 
 # 1. Objetivo
 
@@ -86,3 +87,37 @@
 ![Gráfico Valor Agregado](http://i.imgur.com/UPNJEOX.png)
 
 ## 2.3 Iteração 3
+
+| Valor Planejado (BCWS) | Valor Real (ACWP) | Valor Agregado (BCWP) | % de Conclusão |
+|:------------------------:|:-------------------:|:-----------------------:|:---:|
+|      R$ 4.628,25     |   R$ 5.247,90     |      R$3.656,32       | 79% |
+
+| Variância de Prazo (SV) | Variância de Custo (CV) | Índice de Desempenho de Custo (CPI) | Índice de Desempenho de Prazo (SPI) |
+|:--------:|:---------:|:---------------:|:----------:|
+| -R$ 1.109,60 |  -R$ 1.591,58 | 0,696  | 0,77 |
+
+| Horas totais planejadas | Horas trabalhadas |
+|:-------------------------:|:-------------------:|
+| 302,5 horas               | 343 horas         |
+
+### 2.3.2 Riscos Ocorridos
+
+- Conhecimento da tecnologia
+- Dados não fornecidos pela cliente
+- Atraso nas entregas
+- Erros de estimativas
+- Comunicação com o cliente
+- Escassez de ferramentas _open source_
+
+### 2.3.3 Análise
+
+- O projeto nesta iteração agregou menos do que o valor do valor planejado.
+- For gasto R$ 1.591,58 a mais do que o planejado 
+- O projeto encontra-se atrasado, onde 77% do tempo gasto foi convertido em resultados.
+- Foi realizado um caso de uso não planejado (Visualizar Forums)
+- O não cumprimento das atividades relacionadas a criação de testes de aceitação se deu pelo fato de não achar ferramentas _open source_ que lidassem com tal tecnologia.
+- A atividade Refinar Banco Local foi realizado mais horas que as planejadas e agregado menos, pelo fato de não encontrar biblioteca adequada para utilizar o banco correto, acarretando em horas de estudo.
+
+
+
+![Gráfico Valor Agregado](/imagens/iteracao3.png)
