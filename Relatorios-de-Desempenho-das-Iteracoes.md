@@ -80,7 +80,7 @@
 - A iteração agregou menos do que gastou, mas gastou menos do que foi planejado, onde 96% do dinheiro gasto foi convertido em resultados.
 - O projeto encontra-se atrasado, onde 93% do tempo gasto foi convertido em resultados.
 - O não cumprimento de 75% dos treinamentos previstos deu-se pelo fato da equipe estar muito focada no estudo do Xamarin. Boa parte dos esforços estavam voltados para o estudo da tecnologia, que tem uma arquitetura (MVVM) onde ninguém da equipe havia trabalhado.
-- A não realização desses treinamentos refletiu, posteriormente, no primeiro Caso de Uso que foi desenvolvido (Realizar Login). Estava previsto que os testes de aceitação e testes unitários fossem desenvolvidos, mas como não havia conhecimento suficiente pelos responsáveis isso não foi possível. Além do treinamento, o nível de conhecimento da equipe em relação a tecnologia abaixo do previsto dificultou o cumprimento da atividade. 
+- A não realização desses treinamentos refletiu, posteriormente, no primeiro Caso de Uso que foi desenvolvido (Realizar Login). Estava previsto que os testes de aceitação e testes unitários fossem desenvolvidos, mas como não havia conhecimento suficiente pelos responsáveis isso não foi possível. Além do treinamento, o nível de conhecimento da equipe em relação a tecnologia abaixo do previsto dificultou o cumprimento da atividade.
 
 ### 2.2.4 Gráfico Valor Agregado
 
@@ -112,7 +112,7 @@
 ### 2.3.3 Análise
 
 - O projeto nesta iteração agregou menos do que o valor do valor planejado.
-- For gasto R$ 1.591,58 a mais do que o planejado 
+- For gasto R$ 1.591,58 a mais do que o planejado
 - O projeto encontra-se atrasado, onde 77% do tempo gasto foi convertido em resultados.
 - Foi realizado um caso de uso não planejado (Visualizar Forums)
 - O não cumprimento das atividades relacionadas a criação de testes de aceitação se deu pelo fato de não achar ferramentas _open source_ que lidassem com tal tecnologia.
@@ -121,3 +121,8 @@
 
 
 ![Gráfico Valor Agregado](/imagens/iteracao3.png)
+
+
+## Gráfico de custo da Release 1
+
+![Gráfico Release](imagens/custogeral.png)
