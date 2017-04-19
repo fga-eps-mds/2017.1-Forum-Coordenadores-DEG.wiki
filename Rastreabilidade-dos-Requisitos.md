@@ -24,7 +24,7 @@
 * Vertical: quando os requisitos são analisados em um mesmo artefato, como por exemplo o DR. Analisando-se os
 RFs desse artefato, é possível identificar o relacionamento entre eles e, a partir desta informação, gerar a RTM.
 
-<p align="justify">Para nosso projeto, realizamos a rastreabilidade vertical, que pode ser visto abaixo:</p>
+<p align="justify">Para nosso projeto, realizamos a rastreabilidade vertical, que pode ser visto abaixo. O ponto de origem é a necessidade, representada pela célula maior, onde suas ramificações primárias são os nossos recursos, que dão origem aos requisitos, representados pelas linhas sem borda.</p>
 
 ## 3.1. Rastreabilidade Vertical
 [![](imagens/necessidade-1.png)](imagens/necessidade-1.png)
