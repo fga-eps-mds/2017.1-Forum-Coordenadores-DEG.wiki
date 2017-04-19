@@ -43,3 +43,7 @@ As metricas estão divididas entre os casos de usuário realizados no projeto du
 ### UC - Login
 
 [![](imagens/metrica-login.png)](imagens/metrica-login.png)
+
+### UCs - Editar e Visualizar Forum
+
+[![](imagens/metrica-editar-visualizar-forum.jpg)](imagens/metrica-editar-visualizar-forum.jpg)
