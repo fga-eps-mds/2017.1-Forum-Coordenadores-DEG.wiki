@@ -39,7 +39,7 @@
 <p align="justify">Com base na definição de Gerência e Configuração do projeto, foram definidas as políticas do projeto.</p>
 
 ## 2.1. Remotos
-<p align="justify">A equipe trabalhará com remotos ou forks. Cada membro possuirá um fork, onde todos os outros membros terão acesso aos forks da equipe. Os commits devem ser feios sempre ser submetidos aos forks dos membros,e os códigos só serão submetidos para o repositório oficial por meio de merge request. O trabalho com remotos deve ser feito da seguinte maneira:</p>
+<p align="justify">A equipe trabalhará com remotos ou forks. Cada membro possuirá um fork, onde todos os outros membros terão acesso aos forks da equipe. Os commits devem ser sempre submetidos aos forks dos membros, e os códigos só serão submetidos para o repositório oficial por meio de merge request. O trabalho com remotos deve ser feito da seguinte maneira:</p>
 
 * **1º)** Criar o fork a partir do repositório oficial.
 
