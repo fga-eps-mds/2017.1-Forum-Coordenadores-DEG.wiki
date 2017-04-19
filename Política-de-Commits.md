@@ -36,7 +36,7 @@
 <p align="justify">A política de commits é uma técnica adotada por equipes de desenvolvimento de software que visa aumentar a maturidade e organização do projeto no que diz respeito ao produto gerado. Ela tem como objetivo alinhar e definir como deve ser feito o versionamento do código gerado.</p>
 
 # 2. Políticas
-<p align="justify">Com base na definição de Gerência e Configuração do projeto, foi definida as políticas do projeto.</p>
+<p align="justify">Com base na definição de Gerência e Configuração do projeto, foram definidas as políticas do projeto.</p>
 
 ## 2.1. Remotos
 <p align="justify">A equipe trabalhará com remotos ou forks. Cada membro possuirá um fork, onde todos os outros membros terão acesso aos forks da equipe. Os commits devem ser feios sempre ser submetidos aos forks dos membros,e os códigos só serão submetidos para o repositório oficial por meio de merge request. O trabalho com remotos deve ser feito da seguinte maneira:</p>
