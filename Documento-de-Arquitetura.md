@@ -163,15 +163,7 @@ Permite aos coordenadores de curso responder durante o fórum um formulário cri
 
 [![](imagens/class_diagram.png)](imagens/class_diagram.png)
 
-<p align = "justify">
-
-#### _DAO_
-
-#### _Model_
-
-#### _ViewModel_
-
-#### _View_
+<p align = "justify">          
 
 ### 5.2 Banco de Dados
 
