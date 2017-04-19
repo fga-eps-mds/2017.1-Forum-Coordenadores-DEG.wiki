@@ -120,7 +120,7 @@
 
 
 
-![Gráfico Valor Agregado](/imagens/iteracao3.png)
+![Gráfico Valor Agregado](imagens/iteracao3.png)
 
 
 ## Gráfico de custo da Release 1
