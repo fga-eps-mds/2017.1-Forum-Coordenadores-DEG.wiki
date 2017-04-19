@@ -17,15 +17,15 @@
 
 | Valor Planejado (BCWS) | Valor Real (ACWP) | Valor Agregado (BCWP) |
 |:------------------------:|:-------------------:|:-----------------------:|
-|      R$2.845,80       |    R$ 2.983,50    |       R$2.845,80      |
+|      R$2.845,80       |    R$ 3.121,20    |       R$2.845,80      |
 
 | Variância de Prazo (VP) | Variância de Custo (CV) | Índice de Desempenho de Custo (CPI) | Índice de Desempenho de Prazo (SPI) |
 |:--------:|:---------:|:---------------:|:----------:|
-| 0 |  -R$ 137,70 | 0,9538461538  | 1 |
+| 0 |  -R$ 275,40 | 0,9117647059  | 1 |
 
 | Horas totais planejadas | Horas trabalhadas |
 |:-------------------------:|:-------------------:|
-| 186 horas               | 195 horas         |
+| 186 horas               | 204 horas         |
 
 
 ###  2.1.2 Riscos Ocorridos
@@ -45,7 +45,7 @@
 
 ### 2.1.4 Gráfico Valor Agregado
 
-![Gráfico Valor Agregado](http://i.imgur.com/LP3JSXL.png)
+![Gráfico Valor Agregado](http://i.imgur.com/YriaenY.png)
 
 ## 2.2 Iteração 2
 
