@@ -29,3 +29,17 @@ Nessa iteração não houve desenvolvimento de código, por isso não houve nece
 Nessa iteração ocorreu a primeira etapa de desenvolvimento, porém devido à problemas encontrados pela equipe de GPP não se pode realizar o acompanhamento das métricas.
 
 ## 3ª Iteração
+
+As metricas estão divididas entre os casos de usuário realizados no projeto durante essa iteração.
+
+### UC - Cadastrar Usuário
+
+[![](imagens/metrica-cadastrar-usuario.jpg)](imagens/metrica-cadastrar-usuario.jpg)
+
+### UC - Criar Forum
+
+[![](imagens/metrica-criar-forum.jpg)](imagens/metrica-criar-forum.jpg)
+
+### UC - Login
+
+[![](imagens/metrica-login.png)](imagens/metrica-login.png)
