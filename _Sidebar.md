@@ -29,7 +29,7 @@
 * [:white_check_mark: Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
   * [:white_check_mark: Execução do Plano de Aquisições](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Execu%C3%A7%C3%A3o-do-Plano-de-Aquisi%C3%A7%C3%B5es)
 * [:white_check_mark: Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Qualidade)
-  * [:construction_worker: Acompanhamento das Métricas](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Acompanhamento-das-Métricas)
+  * [:construction_worker: Acompanhamento das Métricas](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Acompanhamento-das-Metricas)
 * [:white_check_mark: Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 * [:white_check_mark: Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
   * [:white_check_mark: Plano de Treinamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Plano-de-Treinamento)
