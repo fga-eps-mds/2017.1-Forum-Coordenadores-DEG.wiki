@@ -6,7 +6,7 @@
 * [:white_check_mark: Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Atas-de-Reuniões)
 * [:white_check_mark: Rastreabilidade de Requisitos](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Rastreabilidade-dos-Requisitos)
 * [:white_check_mark: Post Mortem](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Post-Mortem)
-* [:construction_worker: Apresentação Release 1](https://docs.google.com/presentation/d/1ZWw29AieR90HimBsEWzxXFaNF8h49OB059Md7pKfAjI/edit?usp=sharing)
+* [:construction_worker: Apresentação Release 1](https://docs.google.com/presentation/d/1YX-NgEpzGvnNE9TkSBS3EY0oLcM0ZiFXoDlJnoHm-0Y/edit?usp=sharing)
 
 ### Gerenciamento do Projeto
 
@@ -43,5 +43,4 @@
 * [:white_check_mark: Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Documento-de-Arquitetura)
 * [:white_check_mark: Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [:white_check_mark: Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
-* [:x: Relatório de Execução dos Testes]()
 * [:white_check_mark: Protótipos de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Prot%C3%B3tipos-de-Alta-Fidelidade)
