@@ -6,9 +6,9 @@
 * [:x: Metodologias do Projeto]()
 * [:x: Métricas/Indicadores]()
 
-### Sprints
+## Sprints
 
-#### Sprint 0
+### Sprint 0
 
 * [:x: Planejamento]()
 * [:x: Resultados]()
