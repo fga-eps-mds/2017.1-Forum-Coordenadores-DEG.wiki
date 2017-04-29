@@ -1,5 +1,18 @@
 ![logo](http://i.imgur.com/fGmSn15.png)
 
+# _Release_ 2
+
+* [:x: Planejamento da Release]()
+* [:x: Metodologias do Projeto]()
+* [:x: Métricas/Indicadores]()
+
+## Sprints
+
+### Sprint 0
+
+* [:x: Planejamento]()
+* [:x: Resultados]()
+
 # _Release_ 1
 
 * [:white_check_mark: Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Folha-de-Estilo)
