@@ -18,4 +18,4 @@
 
 # 4. Quadro de Conhecimento Inicial
 
-![Quadro de Conhecimento](http://i.imgur.com/dmbgqcy.png)
+![Quadro de Conhecimento](http://i.imgur.com/giQv9Ij.png)
