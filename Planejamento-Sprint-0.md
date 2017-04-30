@@ -1,9 +1,10 @@
 ## 1. Objetivo da _Sprint_
 
-<p align="justify">Esta _Sprint_ tem como objetivo:</p>
-* Refatorar API / Banco
-* Melhorias relacionadas a Interface e Teste
-* Adicionar funcionalidades relacionadas a fórum e ao coordenador
+<p align="justify">Esta <i>Sprint</i> tem como objetivo:</p>
+
+- Refatorar API / Banco
+- Melhorias relacionadas a Interface e Teste
+- Adicionar funcionalidades relacionadas a fórum e ao coordenador
 
 ## 2. Papéis
 
