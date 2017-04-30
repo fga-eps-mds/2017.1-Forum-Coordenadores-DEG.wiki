@@ -10,8 +10,8 @@
 
 ### Sprint 0
 
-* [:wrench: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-0)
-* [:white_check_mark: Resultados]()
+* [:white_check_mark: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-0)
+* [:x: Resultados]()
 
 # _Release_ 1
 
