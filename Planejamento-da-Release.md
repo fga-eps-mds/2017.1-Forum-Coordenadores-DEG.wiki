@@ -4,14 +4,18 @@
 |:----:|:------:|:---------:|:-----:|
 | 30/04/2017 | 1.0 | Versão Inicial | Thiago |
 
-# Planejamento da _Release_
+# 1. Planejamento da _Release_
 
 <p align="justify"> </P>
 
-# _Product Backlog_
+# 2. _Product Backlog_
 
 <p align="justify"> </P>
 
-# _Roadmap_
+# 3. _Roadmap_
 
 <p align="justify"> </P>
+
+# 4. Quadro de Conhecimento Inicial
+
+![Quadro de Conhecimento](http://i.imgur.com/dmbgqcy.png)
