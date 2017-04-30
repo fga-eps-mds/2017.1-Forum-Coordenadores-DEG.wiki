@@ -2,7 +2,7 @@
 
 # _Release_ 2
 
-* [:x: Planejamento da Release]()
+* [:x: Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-da-Release)
 * [:x: Metodologias do Projeto]()
 * [:x: Indicadores/Métricas]()
 * [:x: EVM]()
