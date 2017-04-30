@@ -25,7 +25,7 @@
 
 ## 2. Pareamento
 
-<img src="" width="500" height="500"/>
+<img src="http://i.imgur.com/soDgXvM.png" />
 
 ## 2. Histórias
 
