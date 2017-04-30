@@ -38,7 +38,7 @@ Legenda para o Quadro de Conhecimento:
 
 Quadro de Conhecimento inicial:
 
-![Quadro de Conhecimento](http://i.imgur.com/dmbgqcy.png)
+![Quadro de Conhecimento](http://i.imgur.com/giQv9Ij.png)
 
 # 2. Indicadores de Qualidade de Código
 
