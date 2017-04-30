@@ -31,9 +31,10 @@
 
 **US19** - Eu como **desenvolvedor** desejo **trocar base de dados da API** para **adequa-la ao contexto mais apropriado ao projeto.**
 
-#### _**Tasks**_
-
-- [ ] 
+#### Critérios de aceitação
+- Ter Deploy funcional
+- Ser acessível a qualquer momento
+- Existir JOINS no banco de dados
 
 **Pontos:** 5
 
@@ -43,9 +44,10 @@
 
 **US18** - Eu, como **desenvolvedor**, desejo **identificar os elementos das views** para **que os mesmos possam receber teste de aceitação**.
 
-#### _**Tasks**_
-
-- [ ] 
+#### Critérios de aceitação
+- Todas as **views** irão ser identificadas por meio de um id.
+- Todos os elementos das **views** devem estar corretamente identificados.
+- O teste de aceitação deve estar passando.
 
 **Pontos:** 0,5
 
@@ -55,9 +57,10 @@
 
 **US06** - Eu, como **coordenador**, desejo **alterar a minha senha** para **garantir a segurança de meus dados**.
 
-#### _**Tasks**_
-
-- [ ] 
+#### Critérios de aceitação
+- Validação;
+- Campo de preenchimento de senha atual;
+- Campo de preenchimento de nova senha;
 
 **Pontos:** 3
 
@@ -65,11 +68,12 @@
 
 -------
 
-**US28** - Eu como coordenador, desejo visualizar uma tela inicial com as principais informações
+**US28** - Eu, como **coordenador**, desejo **visualizar a tela inicial com as principais informações** para **usufruir de todos os recursos da aplicação**.
 
-#### _**Tasks**_
+### Critérios de aceitação
 
-- [ ] 
+- 
+- 
 
 **Pontos:** 2
 
@@ -79,9 +83,10 @@
 
 **US01** - Eu, como **administrador**, desejo **listar usuários** para **ter o controle de todos os coordenadores do sistema**.
 
-#### _**Tasks**_
-
-- [ ] 
+#### Critérios de aceitação
+- Em cada usuário da lista deve aparecer o seu respectivo nome e o seu cargo.
+- Ao selecionar o usuário a aplicação deverá ir para a página de detalhes do mesmo.
+- Os administradores e coordenadores devem estar em listas diferentes.
 
 **Pontos:** 1
 
@@ -91,9 +96,12 @@
 
 **US07** - Eu, como **administrador**, desejo **editar fórum** para **poder atualizar e corrigir dados do fórum**. 
 
-#### _**Tasks**_
-
-- [ ] 
+#### Critérios de Aceitação
+- A funcionalidade deve exibir um botão de edição.
+- A funcionalidade deve exibir a agenda da aplicação para a remarcação do dia, os campos de título e pauta devem se tornar editáveis.
+- O sistema deverá retornar uma mensagem confirmando a alteração do fórum.
+- Em caso de erro na edição o sistema deverá retornar uma mensagem de erro para o usuário.
+- A funcionalidade deverá passar tanto nos testes de aceitação como nos testes unitários.
 
 **Pontos:** 3
 
@@ -101,11 +109,11 @@
 
 -------
 
-**US29** - Eu como desenvolvedor desejo refatorar o banco de dados local para padronizar as funções do banco.
+**US29** - Eu, como **desenvolvedor**, desejo **refatorar o banco de dados local** para **padronizar as funções do banco**.
 
-#### _**Tasks**_
-
-- [ ] 
+#### Critérios de aceitação
+- Os testes que necessitam do banco devem estar passando.
+- O banco deve garantir a persistência dos dados de forma correta.
 
 **Pontos:** 5
 
