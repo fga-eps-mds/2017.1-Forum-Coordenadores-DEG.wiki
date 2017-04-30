@@ -84,8 +84,9 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 ### Critérios de aceitação
 
-- 
-- 
+- A tela inicial deve exibir formulários e fóruns disponíveis para o coordenador;
+- Em cada formulário/ fórum exibido ao coordenador, haverá um botão que poderá levar para uma nova tela;
+- A seleção de quaisquer um dos botões leva a visualização detalhada do item correspondente.
 
 **Pontos:** 2
 
