@@ -1,11 +1,6 @@
-| Número da _Sprint_ | 0 |
-|:--|:--:|
-| Data de Início | 29/04/2017 |
-| Data de Término | 06/05/2017 |
-| Duração | 7 dias |
-| Pontos Planejados | 19,5 |
+## 1. Objetivo da _Sprint_
 
-## 1. Papéis
+## 2. Papéis
 
 | <img src="http://i.imgur.com/DH0kYBE.png" width="200" height="200"/> | <img src="http://i.imgur.com/NGzSvHG.png" width="200" height="200"/> |
 |:--:|:--:|
@@ -23,11 +18,20 @@
 | Romeu Carvalho |
 | Vitor Falcão |
 
-## 2. Pareamento
+## 3. Tamanho da _Sprint_
+
+| Data de Início | 29/04/2017 |
+|:--|:--:|
+| **Data de Término** | **06/05/2017** |
+| **Duração** | **7 dias** |
+
+## 3. Pareamento
 
 <img src="http://i.imgur.com/soDgXvM.png" />
 
-## 2. Histórias
+## 4. Sprint Backlog
+
+A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/1)
 
 **US19** - Eu como **desenvolvedor** desejo **trocar base de dados da API** para **adequa-la ao contexto mais apropriado ao projeto.**
 
@@ -120,3 +124,12 @@
 **Responsáveis:** Lucas Rufino e Felipe
 
 -------
+
+## 4. Pontuação da _Sprint_
+
+| **Tipo de Ponto** | **Pontos** |
+|:--:|:--:|
+| Planejados | 14,5 |
+| Dívida Técnica | 5 |
+| Adicionados | 0 |
+| **TOTAL** |**19,5** |
