@@ -4,7 +4,8 @@
 
 * [:x: Planejamento da Release]()
 * [:x: Metodologias do Projeto]()
-* [:x: Métricas/Indicadores]()
+* [:x: Indicadores/Métricas]()
+* [:x: EVM]()
 
 ## Sprints
 
