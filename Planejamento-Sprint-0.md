@@ -1,5 +1,10 @@
 ## 1. Objetivo da _Sprint_
 
+<p align="justify">Esta _Sprint_ tem como objetivo:</p>
+* Refatorar API / Banco
+* Melhorias relacionadas a Interface e Teste
+* Adicionar funcionalidades relacionadas a fórum e ao coordenador
+
 ## 2. Papéis
 
 | <img src="http://i.imgur.com/DH0kYBE.png" width="200" height="200"/> | <img src="http://i.imgur.com/NGzSvHG.png" width="200" height="200"/> |
@@ -32,6 +37,8 @@
 ## 4. Sprint Backlog
 
 A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/1)
+
+-------
 
 **US19** - Eu como **desenvolvedor** desejo **trocar base de dados da API** para **adequa-la ao contexto mais apropriado ao projeto.**
 
