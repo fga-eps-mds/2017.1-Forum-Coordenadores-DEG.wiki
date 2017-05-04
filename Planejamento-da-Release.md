@@ -178,10 +178,14 @@
 
 # 3. _Roadmap_
 
-<p align="justify"> </P>
+<p align="justify">Com o escopo definido no <i>Product Backlog</i>, foi possível realizar a divisão das Histórias ao longo das <i>Sprints</i> planejadas.</p>
+<p align="justify">A divisão foi feita levando em consideração a prioridade de cada história (Baixa, Média e Alta), além de balancear os pontos tentando distribuí-los de forma homogênea em cada <i>Sprint</i>. A exceção encontra-se na <i>Sprint</i> 5, que foi alocado mais pontos devido ter um tempo maior (14 dias). Outro fator considerado foi agregar histórias de baixa complexidade entre as prioritárias, para desenvolver o conhecimento e a maturidade da equipe.</P>
 
 ![Roadmap Fórum DEG](http://i.imgur.com/EsPORKE.png)
 
 # 4. Quadro de Conhecimento Inicial
+
+<p align="justify">Em referência ao conhecimento técnico de cada integrante do time, o Quadro de Conhecimento Inicial encontra-se abaixo do esperado, pela dificuldade no aprendizado da tecnologia utilizada.</p>
+<p align="justify">Ao longo das <i>Sprints</i> será possível acompanhar a evolução de cada integrante do time em relação a cada tecnologia.</p>
 
 ![Quadro de Conhecimento](http://i.imgur.com/giQv9Ij.png)
