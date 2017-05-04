@@ -57,6 +57,121 @@
     <td>Eu, como coordenador, desejo informar presença para contribuir com levantamento de dados de comparecimento nos fóruns.</td>
     <td>3</td>
   </tr>
+<tr>
+    <td rowspan="10">(FT03)<br>Gerar Formulário</td>
+    <td>US10</td>
+    <td>Eu, como administrador, desejo criar formulário, para disponibiliza-lo aos coordenadores de curso.</td>
+    <td>8</td>
+  </tr>
+<tr>
+    <td>US11</td>
+    <td>Eu, como administrador, desejo visualizar formulário para ter acesso às informações detalhadas do formulário específico.</td>
+    <td>3</td>
+  </tr>
+<tr>
+    <td>US12</td>
+    <td>Eu, como administrador, desejo editar formulário para corrigir ou atualizar o mesmo.</td>
+    <td>8</td>
+  </tr>
+<tr>
+    <td>US13</td>
+    <td>Eu, como administrador, desejo remover formulário, para dispensar formulários considerados desnecessários.</td>
+    <td>3</td>
+  </tr>
+<tr>
+    <td>US14</td>
+    <td>Eu, como usuário, desejo visualizar resultados do formulário para ter acesso às informações do fórum em questão.</td>
+    <td>3</td>
+  </tr>
+<tr>
+    <td>US15</td>
+    <td>Eu, como coordenador, desejo responder formulário para contribuir com as informações a serem coletadas.</td>
+    <td>5</td>
+  </tr>
+<tr>
+    <td>US16</td>
+    <td>Eu, como administrador, desejo que o sistema gere os resultados dos formulários para melhor compreensão das informações coletadas.</td>
+    <td>8</td>
+  </tr>
+<tr>
+    <td>US17</td>
+    <td>Eu, como usuário, desejo que o sistema me notifique para receber informações de eventos relacionados ao fórum.</td>
+    <td>8</td>
+  </tr>
+<tr>
+    <td>US24</td>
+    <td>Eu, como administrador, desejo criar uma pergunta mulpila escolha, para montar um formulario.</td>
+    <td>13</td>
+  </tr>
+<tr>
+    <td>US26</td>
+    <td>Eu, como administrador, desejo criar uma pergunta discursiva, para montar um formulário.</td>
+    <td>5</td>
+  </tr>
+<tr>
+    <td rowspan="7">(FT04)<br>Otimizar Banco de Dados</td>
+    <td>US19</td>
+    <td>Eu, como desenvolvedor, desejo trocar a Base da API para melhorar seu desempenho.</td>
+    <td>5</td>
+  </tr>
+<tr>
+    <td>US20</td>
+    <td>Eu como desenvolvedor desejo integrar a API com o sistema para conseguir persistir o bancos de dados de maneira remota.</td>
+    <td>1</td>
+  </tr>
+<tr>
+    <td>US27</td>
+    <td>Eu como desenvolvedor desejo sincronizar o banco local com os dados remotos para não gerar duplicidade de dados.</td>
+    <td>5</td>
+  </tr>
+<tr>
+    <td>US29</td>
+    <td>Eu como desenvolvedor desejo refatorar o banco de dados local para padronizar as funções do banco.</td>
+    <td>5</td>
+  </tr>
+<tr>
+    <td>US30</td>
+    <td>Eu, como desenvolvedor, desejo criar métodos requisição de coordenador e administrador para acessar, salvar e atualizar dados em persistência global.</td>
+    <td>3</td>
+  </tr>
+<tr>
+    <td>US31</td>
+    <td>Eu, como desenvolvedor, desejo criar métodos requisição de forúm para acessar, salvar e atualizar dados em persistência global.</td>
+    <td>5</td>
+  </tr>
+<tr>
+    <td>US32</td>
+    <td>Eu, como desenvolvedor, desejo criar métodos requisição para formulário para acessar, salvar e atualizar dados em persistência global.</td>
+    <td>3</td>
+  </tr>
+<tr>
+    <td rowspan="3">(FT05)<br>Melhorar UX</td>
+    <td>US21</td>
+    <td>Eu, como desenvolvedor, desejo refator a view da tela inicial, para melhorar sua usabilidade.</td>
+    <td>5</td>
+  </tr>
+<tr>
+    <td>US22</td>
+    <td>Eu, como desenvolvedor, desejo refator a view do menu do administrador, para melhorar sua usabilidade.</td>
+    <td>3</td>
+  </tr>
+<tr>
+    <td>US28</td>
+    <td>Eu como coordenador, desejo visualizar uma tela inicial com as principais informações, para usufruir de todas as funcionalidades.</td>
+    <td>2</td>
+  </tr>
+<tr>
+    <td rowspan="2">(FT04)<br>Conformidade dos Dados</td>
+    <td>US18</td>
+    <td>Eu, como desenvolvedor, desejo identificar os elementos das views para que os mesmos possam receber teste de aceitação.</td>
+    <td>0.5</td>
+  </tr>
+<tr>
+    <td>US23</td>
+    <td>Eu, como desenvolvedor, desejo identificar os elementos das views para que os mesmos possam receber teste de aceitação.</td>
+    <td>3</td>
+  </tr>
+<tr>
   
 </table>
 
