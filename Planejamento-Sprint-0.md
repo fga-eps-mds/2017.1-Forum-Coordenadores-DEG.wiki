@@ -10,7 +10,7 @@
 
 | <img src="http://i.imgur.com/DH0kYBE.png" width="200" height="200"/> | <img src="http://i.imgur.com/NGzSvHG.png" width="200" height="200"/> |
 |:--:|:--:|
-| **Scrum Master** | **Product Owner** |
+| **Scrum Master / Tracker** | **Product Owner** |
 
 | Time de Desenvolvimento |
 |:--:|
