@@ -161,7 +161,7 @@
     <td>2</td>
   </tr>
 <tr>
-    <td rowspan="2">(FT04)<br>Conformidade dos Dados</td>
+    <td rowspan="2">(FT06)<br>Conformidade dos Dados</td>
     <td>US18</td>
     <td>Eu, como desenvolvedor, desejo identificar os elementos das views para que os mesmos possam receber teste de aceitação.</td>
     <td>0.5</td>
