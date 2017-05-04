@@ -1,6 +1,6 @@
 # 1. Planejamento da _Release_
 
-<p align="justify">Iniciada no dia 22/04/2017 e com estimativa de término no dia 22/05/2017, foram definidas 6 <i>Sprints</i> para dar continuidade ao projeto. A semana inicial foi destinada a ajustes em pontos apontados no <i>feedback</i> da Primeira <i>Release</i>, e designada também para o planejamento da Segunda <i>Release</i>. Com isso, as <i>Sprints</i> destinadas ao desenvolvimento iniciaram no dia 29/04/2017.</p>
+<p align="justify">Iniciada no dia 22/04/2017 e com estimativa de término no dia 22/06/2017, foram definidas 6 <i>Sprints</i> para dar continuidade ao projeto. A semana inicial foi destinada a ajustes em pontos apontados no <i>feedback</i> da Primeira <i>Release</i>, e designada também para o planejamento da Segunda <i>Release</i>. Com isso, as <i>Sprints</i> destinadas ao desenvolvimento iniciaram no dia 29/04/2017.</p>
 <p align="justify">Foi definido em conjunto que o ponto base para pontuar as histórias é a funcionalidade Listar Usuários, que consiste em fazer uma requisição ao Banco e mostrar o Array em uma ListView. Essa funcionalidade equivale a 1 ponto.</p>
 
 # 2. _Product Backlog_
