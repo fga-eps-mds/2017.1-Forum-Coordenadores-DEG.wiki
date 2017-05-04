@@ -6,7 +6,8 @@
 
 # 2. _Product Backlog_
 
-<p align="justify"> </P>
+<p align="justify">Através da técnica de <i>Planning Poker Scrum</i> realizada entre a equipe, foi planejado a pontuação de cada História, e com isso chegou-se nos Pontos Planejados para a Release (PRP), que foi de <b>127,5 pontos.</b></p>
+<p align="justify">No quadro abaixo estão presentes todas as Histórias de Usuário planejadas para a Segunda Release, além de algumas Histórias Técnicas que serão necessárias para atingir determinadas <i>Features</i>.</P>
 
 <table>
   <tr>
