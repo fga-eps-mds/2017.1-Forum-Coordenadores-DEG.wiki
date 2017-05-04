@@ -64,7 +64,7 @@
 
 <p align="justify"> </P>
 
-![Roadmap Fórum DEG](http://i.imgur.com/LzhZIMw.png)
+![Roadmap Fórum DEG](http://i.imgur.com/EsPORKE.png)
 
 # 4. Quadro de Conhecimento Inicial
 
