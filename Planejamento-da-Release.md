@@ -64,6 +64,8 @@
 
 <p align="justify"> </P>
 
+![Roadmap Fórum DEG](http://i.imgur.com/LzhZIMw.png)
+
 # 4. Quadro de Conhecimento Inicial
 
 ![Quadro de Conhecimento](http://i.imgur.com/giQv9Ij.png)
