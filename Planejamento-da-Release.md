@@ -10,13 +10,13 @@
 
 <table>
   <tr>
-    <th>Features</th>
+    <th>Épicos</th>
     <th>ID</th>
     <th>Histórias de Usuário</th>
     <th>Pontos</th>
   </tr>
   <tr>
-    <td rowspan="5">(FT01)<br>Manter Usuário</td>
+    <td rowspan="5">(EP01)<br>Manter Usuário</td>
     <td>US01</td>
     <td>Eu, como administrador, desejo listar usuários para ter o controle de todos os coordenadores do sistema.</td>
     <td>1</td>
@@ -42,7 +42,7 @@
     <td>3</td>
   </tr>
 <tr>
-    <td rowspan="3">(FT02)<br>Manter Fórum</td>
+    <td rowspan="3">(EP02)<br>Manter Fórum</td>
     <td>US07</td>
     <td>Eu, como administrador, desejo editar fórum para poder atualizar e corrigir dados do fórum.</td>
     <td>3</td>
@@ -58,7 +58,7 @@
     <td>3</td>
   </tr>
 <tr>
-    <td rowspan="10">(FT03)<br>Gerar Formulário</td>
+    <td rowspan="10">(EP03)<br>Gerar Formulário</td>
     <td>US10</td>
     <td>Eu, como administrador, desejo criar formulário, para disponibiliza-lo aos coordenadores de curso.</td>
     <td>8</td>
@@ -109,7 +109,7 @@
     <td>5</td>
   </tr>
 <tr>
-    <td rowspan="7">(FT04)<br>Otimizar Banco de Dados</td>
+    <td rowspan="7">(EP04)<br>Otimizar Banco de Dados</td>
     <td>US19</td>
     <td>Eu, como desenvolvedor, desejo trocar a Base da API para melhorar seu desempenho.</td>
     <td>5</td>
@@ -145,7 +145,7 @@
     <td>3</td>
   </tr>
 <tr>
-    <td rowspan="3">(FT05)<br>Melhorar UX</td>
+    <td rowspan="3">(EP05)<br>Melhorar UX</td>
     <td>US21</td>
     <td>Eu, como desenvolvedor, desejo refator a view da tela inicial, para melhorar sua usabilidade.</td>
     <td>5</td>
@@ -161,7 +161,7 @@
     <td>2</td>
   </tr>
 <tr>
-    <td rowspan="2">(FT06)<br>Conformidade dos Dados</td>
+    <td rowspan="2">(EP06)<br>Conformidade dos Dados</td>
     <td>US18</td>
     <td>Eu, como desenvolvedor, desejo identificar os elementos das views para que os mesmos possam receber teste de aceitação.</td>
     <td>0.5</td>
