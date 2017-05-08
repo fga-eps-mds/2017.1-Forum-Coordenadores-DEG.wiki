@@ -16,7 +16,7 @@
 
 ### Sprint 1
 
-* [:x: Planejamento]()
+* [:wrench: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-1)
 * [:x: Resultados]()
 
 # _Release_ 1
