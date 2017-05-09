@@ -1,10 +1,10 @@
-### 1. Relato da _Sprint_
+## 1. Relato da _Sprint_
 
 ------------
 
-### 2. Fechamento da _Sprint_
+## 2. Fechamento da _Sprint_
 
-#### 2.1 Backlog da Sprint
+### 2.1 Backlog da Sprint
 
 | História | Status |
 | ------- | :----: |
@@ -22,26 +22,26 @@
 | ------- | :----: |
 | Eu, como desenvolvedor, desejo criar métodos requisição de coordenador e administrador para acessar, salvar e atualizar dados em persistência global. | :white_check_mark: |
 
-#### 2.3 Pontuação Final
+### 2.3 Pontuação Final
 
 * __Pontuação Total:__ 19.5 Pontos Planejados + 3 Adicionais = 22.5 Pontos
 * __Pontos Concluídos:__ 20.5 Pontos
 
 ------------
 
-### 3. _Burndown Chart_
+## 3. _Burndown Chart_
 
 ![Burndown Sprint 0](http://i.imgur.com/dfOhghx.png)
 
 ------------
 
-### 4. Velocity
+## 4. Velocity
 
 ![Velocity Sprint 0](http://i.imgur.com/JC6rQTR.png)
 
 ------------
 
-### 5. Retrospectiva da _Sprint_
+## 5. Retrospectiva da _Sprint_
 
 | Pontos Positivos | Pontos Negativos | Pontos à Melhorar |
 | :--------------: | :--------------: | :----------------: |
@@ -54,6 +54,6 @@
 
 ------------
 
-### 6. Quadro de Conhecimento
+## 6. Quadro de Conhecimento
 
 ![Conhecimento](http://i.imgur.com/s6bstTC.png)
