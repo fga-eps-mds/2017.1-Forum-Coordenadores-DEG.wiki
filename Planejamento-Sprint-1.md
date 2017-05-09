@@ -22,6 +22,7 @@
 | Arthur Assis |
 | Breno Mariz |
 | Clarissa Borges |
+| Felipe Hargreaves |
 | Mariana Pícolo |
 | Romeu Carvalho |
 | Vitor Falcão |
