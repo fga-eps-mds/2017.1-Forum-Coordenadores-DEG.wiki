@@ -35,7 +35,7 @@
 
 ## 3. _Burndown Chart_
 
-![Burndown Sprint 0](http://i.imgur.com/YruHlk8.png)
+![Burndown Sprint 0](https://cloud.githubusercontent.com/assets/15790827/25869037/43ecb0b8-34d5-11e7-8486-ccdb5bbc95d8.png)
 
 ------------
 
