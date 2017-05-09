@@ -35,7 +35,7 @@
 
 ## 3. Pareamento
 
-![Pareamento-Sprint-1](imagens/PareamentoSprint1.png)
+![Pareamento-Sprint-1](http://i.imgur.com/0RtO2WL.png)
 
 ## 4. Sprint Backlog
 
