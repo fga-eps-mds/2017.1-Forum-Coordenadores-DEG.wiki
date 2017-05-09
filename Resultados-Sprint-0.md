@@ -56,4 +56,4 @@
 
 ### 6. Quadro de Conhecimento
 
-![Conhecimento]()
+![Conhecimento](http://i.imgur.com/s6bstTC.png)
