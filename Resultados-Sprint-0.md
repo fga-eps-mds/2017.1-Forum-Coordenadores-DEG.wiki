@@ -12,6 +12,8 @@
 
 ### 3. _Burndown Chart_
 
+![Burndown Sprint 0](http://i.imgur.com/Yf09iXX.png)
+
 ### 4. Velocity
 
 ### 5. Retrospectiva da _Sprint_
