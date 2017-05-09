@@ -1,7 +1,7 @@
 ## 1. Relato da _Sprint_
 
 <p align="justify">De uma forma geral, a <i>Sprint</i> 0 foi realizada com êxito. No decorrer da <i>Sprint</i>, foi adicionada uma História de 3 pontos, onde a mesma também foi concluída. Além disso, houve uma história de 2 pontos que não pôde ser concluída por completo. Apesar disso, 1 dos 2 pontos foi concluído, mas de acordo com a política adotada na Gerência de Configuração, uma funcionalidade incompleta não é aceita o Pull Request. Como a mesma não está na branch Master, não agregou valor para a aplicação, portanto seu ponto não foram contabilizados.</p>
-<p align="justify">Como foi dito anteriormente, apesar de uma História não ter sido concluída, uma outra maior foi adicionada, onde a _Sprint_ agregou mais pontos do que o planejado.</p>
+<p align="justify">Como foi dito anteriormente, apesar de uma História não ter sido concluída, uma outra maior foi adicionada, onde a <i>Sprint</i> agregou mais pontos do que o planejado.</p>
 <p align="justify">A dificuldade em concluir 100% do planejado se deve ao fato de que uma dívida técnica relacionada ao Login atrapalhou a execução de outra história de usuário. Outro fator que dificultou o sucesso total foi o início tardio das implementações das tarefas propostas.</p>
 
 ------------
