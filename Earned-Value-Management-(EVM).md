@@ -1,9 +1,3 @@
-## Histórico de Revisões
-
-| Data | Versão | Descrição | Autor |
-|:----:|:------:|:---------:|:-----:|
-| 30/04/2017 | 1.0 | Versão Inicial | Thiago |
-
 # Acompanhamento da EVM
 
 <p align="justify"> </p>
