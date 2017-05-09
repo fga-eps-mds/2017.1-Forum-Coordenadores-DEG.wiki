@@ -12,7 +12,7 @@
 ### Sprint 0
 
 * [:white_check_mark: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-0)
-* [:wrench: Resultados](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Resultados-Sprint-0)
+* [:white_check_mark: Resultados](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Resultados-Sprint-0)
 
 ### Sprint 1
 
