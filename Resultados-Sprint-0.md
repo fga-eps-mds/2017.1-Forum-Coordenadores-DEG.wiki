@@ -24,7 +24,7 @@
 
 #### 2.3 Pontuação Final
 
-* __Pontuação total:__ 19.5 Pontos Planejados + 3 Adicionais = 22.5 Pontos
+* __Pontuação Total:__ 19.5 Pontos Planejados + 3 Adicionais = 22.5 Pontos
 * __Pontos Concluídos:__ 20.5 Pontos
 
 ------------
@@ -42,6 +42,15 @@
 ------------
 
 ### 5. Retrospectiva da _Sprint_
+
+| Pontos Positivos | Pontos Negativos | Pontos à Melhorar |
+| :--------------: | :--------------: | :----------------: |
+| Adequação às Políticas de Git | Testes de Aceitação | Daily | 
+| Estabilidade no Xamarin | Dívidas Pendentes | Disponibilidade |
+| Bom relacionamento entre o Time | Demora para início das tarefas | Foco |
+|  | Pontualidade | Testes Unitários |
+|  | Sobrecarga de Papéis | Conhecimento |
+|  |  | Utilização da API |
 
 ------------
 
