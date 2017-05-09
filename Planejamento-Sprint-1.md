@@ -9,10 +9,9 @@
 
 ## 2. Papéis
 
-| <img src="http://i.imgur.com/DH0kYBE.png" width="200" height="200"/> | <img src="http://i.imgur.com/DH0kYBE.png" width="200" height="200"/> | <img src="http://i.imgur.com/DH0kYBE.png" width="200" height="200"/> |
+| <img src="http://i.imgur.com/eNq6Tk5.png" width="200" height="200"/> | <img src="http://i.imgur.com/DH0kYBE.png" width="200" height="200"/> | <img src="http://i.imgur.com/eeP0CNg.png" width="200" height="200"/> |
 |:--:|:--:|:--:|
 | **Scrum Master** | **Tracker** | **Product Owner** |
-| **Danilo Barros** | **Thiago Moreira** | **Vitor Bertulucci** |
 
 | Time de Desenvolvimento |
 |:--:|
