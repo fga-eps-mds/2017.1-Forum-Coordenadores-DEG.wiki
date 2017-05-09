@@ -31,7 +31,7 @@
 
 ## 3. _Burndown Chart_
 
-![Burndown Sprint 0](http://i.imgur.com/dfOhghx.png)
+![Burndown Sprint 0](http://i.imgur.com/qtmCp3h.png)
 
 ------------
 
