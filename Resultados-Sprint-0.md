@@ -55,6 +55,7 @@
 |  | Pontualidade | Testes Unitários |
 |  | Sobrecarga de Papéis | Conhecimento |
 |  |  | Utilização da API |
+|  |  | Priorização de Histórias |
 
 ------------
 
