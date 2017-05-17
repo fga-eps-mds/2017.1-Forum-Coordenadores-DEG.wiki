@@ -8,8 +8,8 @@
 
 ## 2. Papéis
 
-| <img src="http://i.imgur.com/eNq6Tk5.png" width="200" height="200"/> | <img src="http://i.imgur.com/eeP0CNg.png" width="200" height="200"/> |
-|:--:|:--:|:--:|
+| <img src="http://i.imgur.com/NGzSvHG.png" width="200" height="200"/> | <img src="http://i.imgur.com/eNq6Tk5.png" width="200" height="200"/> |
+|:--:|:--:|
 | **Scrum Master** | **Product Owner** |
 
 | Time de Desenvolvimento |
