@@ -35,7 +35,7 @@
 
 ## 3. Pareamento
 
-![Pareamento-Sprint-2]()
+![Quadro pareamento Sprint 2](https://cloud.githubusercontent.com/assets/17709034/26277771/0bcc0dbc-3d65-11e7-8963-7b7ce1282cc4.png)
 
 ## 4. Sprint Backlog
 
