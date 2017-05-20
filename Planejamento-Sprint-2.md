@@ -178,7 +178,7 @@ Eu, como **desenvolvedor**, desejo **realizar testes de aceitação**, para **ga
 
 -------
 
-## 4. Pontuação da _Sprint_
+## 5. Pontuação da _Sprint_
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
