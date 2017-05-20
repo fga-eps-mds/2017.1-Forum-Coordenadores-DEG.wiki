@@ -52,9 +52,9 @@ Eu como **coordenador**, desejo **visualizar uma tela inicial com as principais 
 - Em cada formulário/ fórum exibido ao coordenador, haverá um botão que poderá levar para uma nova tela;
 - A seleção de quaisquer um dos botões leva a visualização detalhada do item correspondente.
 
-**Pontos:*2*
+**Pontos:** 2
 
-**Responsáveis:*Clarissa, Danilo, Vitor Bertolucci* 
+**Responsáveis:** Clarissa, Danilo, Vitor Bertolucci
 
 -------
 
@@ -71,9 +71,9 @@ Eu como **desenvolvedor**, desejo **acrescentar a validação de campos para os 
 - Os campos de matrícula devem possuir um número exato de 9 caracteres.
 
 
-**Pontos:*3*
+**Pontos:** 3
 
-**Responsáveis:*Lucas, Mariana* 
+**Responsáveis:** Lucas, Mariana 
 
 -------
 
@@ -86,9 +86,9 @@ Eu, como **desenvolvedor**, desejo **controlar a permissão de usuário**, para 
 - O Sistema deverá ser capaz de identificar o tipo de usuário.
 - O Sistema deverá restringir as funcionalidades de acordo com a permissão.
 
-**Pontos:*2*
+**Pontos:** 2
 
-**Responsáveis:*Breno, Romeu* 
+**Responsáveis:** Breno, Romeu 
 
 -------
 
@@ -102,9 +102,9 @@ Eu, como **desenvolvedor**, desejo **realizar testes de aceitação**, para **ga
 - A aplicação deverá conter um teste de aceitação realizado e funcionando
 - A aplicação deverá conter testes como exemplos para serem seguidos pelos outros usuários
 
-**Pontos:*5*
+**Pontos:** 5
 
-**Responsáveis:*Breno, Romeu* 
+**Responsáveis:** Breno, Romeu 
 
 -------
 
@@ -118,9 +118,9 @@ Eu, como **desenvolvedor**, desejo **criar métodos requisição para formulári
 - Rota de formulário deve poder criar relacionamento com Forum
 - Rota de formulário deve poder criar relacionamento com Coordenador
 
-**Pontos:*3*
+**Pontos:** 3
 
-**Responsáveis:*Clarissa, Danilo, Vitor Bertulucci* 
+**Responsáveis:** Clarissa, Danilo, Vitor Bertulucci 
 
 -------
 
@@ -134,9 +134,9 @@ Eu, como **desenvolvedor**, desejo **refatorar a view de coordenador**, para **m
 - A funcionalidade deve ter um boneco rosa na tela 
 - A funcionalidade deve responder em menos de 0.0042 ms
 
-**Pontos:*1*
+**Pontos:** 1
 
-**Responsáveis:*Clarissa, Danilo, Vitor Bertulucci* 
+**Responsáveis:** Clarissa, Danilo, Vitor Bertulucci  
 
 -------
 
@@ -152,9 +152,9 @@ Eu, como **desenvolvedor**, desejo **elaborar testes na API** para **garantir a 
 - Testar métodos de fórums;
 - Testar relação n:m;
 
-**Pontos:*5*
+**Pontos:** 5
 
-**Responsáveis:*Clarissa, Danilo, Vitor Bertulucci* 
+**Responsáveis:** Clarissa, Danilo, Vitor Bertulucci 
 
 -------
 
@@ -169,9 +169,9 @@ Eu, como **administrador**, desejo **criar uma pergunta múltipla escolha**, par
 - Existe configuração para se permitir que apenas uma opção seja marcada.
 - A pergunta criada deve ser persistida em banco de dados.
 
-**Pontos:*13*
+**Pontos:** 13
 
-**Responsáveis:*Arthur, Felipe* 
+**Responsáveis:** Arthur, Felipe 
 
 -------
 
@@ -185,9 +185,9 @@ Eu, como **administrador**, desejo **criar uma pergunta discursiva**, para **mon
 - A pergunta discursiva deve ter um título
 - A pergunta não pode ser vazia ou em branco
 
-**Pontos:*5*
+**Pontos:** 5
 
-**Responsáveis:*Thiago, Vitor Falcão* 
+**Responsáveis:** Thiago, Vitor Falcão   
 
 ---
 
