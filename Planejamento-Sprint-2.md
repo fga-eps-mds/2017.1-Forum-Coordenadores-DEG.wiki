@@ -43,21 +43,6 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 -------
 
-**US28** - Criar Tela Inicial do Coordenador
-
-Eu como **coordenador**, desejo **visualizar uma tela inicial com as principais informações** para **usufruir de todos os recursos da aplicação**.
-
-#### Critérios de aceitação
-- A tela inicial deve exibir formulários e fóruns disponíveis para o coordenador;
-- Em cada formulário/ fórum exibido ao coordenador, haverá um botão que poderá levar para uma nova tela;
-- A seleção de quaisquer um dos botões leva a visualização detalhada do item correspondente.
-
-**Pontos:** 2
-
-**Responsáveis:** Clarissa, Danilo, Vitor Bertolucci
-
--------
-
 **US37** - Validar Campos
 
 Eu como **desenvolvedor**, desejo **acrescentar a validação de campos para os dados**, para **que os mesmos estejam de acordo com o desejado**.
@@ -87,22 +72,6 @@ Eu, como **desenvolvedor**, desejo **controlar a permissão de usuário**, para 
 - O Sistema deverá restringir as funcionalidades de acordo com a permissão.
 
 **Pontos:** 2
-
-**Responsáveis:** Breno, Romeu 
-
--------
-
-**US35** - Testes de Aceitação
-
-Eu, como **desenvolvedor**, desejo **realizar testes de aceitação**, para **garantir que o aplicativo esteja com todas as funcionalidades corretas**.
-
-#### Critérios de aceitação
-
-- A aplicação deverá possuir os arquivos necessários para a realização dos testes
-- A aplicação deverá conter um teste de aceitação realizado e funcionando
-- A aplicação deverá conter testes como exemplos para serem seguidos pelos outros usuários
-
-**Pontos:** 5
 
 **Responsáveis:** Breno, Romeu 
 
@@ -190,6 +159,24 @@ Eu, como **administrador**, desejo **criar uma pergunta discursiva**, para **mon
 **Responsáveis:** Thiago, Vitor Falcão   
 
 ---
+
+### Histórias não contabilizadas
+
+**US35** - Testes de Aceitação
+
+Eu, como **desenvolvedor**, desejo **realizar testes de aceitação**, para **garantir que o aplicativo esteja com todas as funcionalidades corretas**.
+
+#### Critérios de aceitação
+
+- A aplicação deverá possuir os arquivos necessários para a realização dos testes
+- A aplicação deverá conter um teste de aceitação realizado e funcionando
+- A aplicação deverá conter testes como exemplos para serem seguidos pelos outros usuários
+
+**Pontos:** 2
+
+**Responsáveis:** Breno, Romeu 
+
+-------
 
 ## 4. Pontuação da _Sprint_
 
