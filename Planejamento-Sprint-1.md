@@ -145,7 +145,7 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 ---
 
-## 4. Pontuação da _Sprint_
+## 5. Pontuação da _Sprint_
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
