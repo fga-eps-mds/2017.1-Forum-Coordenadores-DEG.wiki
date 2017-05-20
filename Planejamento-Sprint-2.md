@@ -198,4 +198,4 @@ Eu, como **administrador**, desejo **criar uma pergunta discursiva**, para **mon
 | Planejados | 23 |
 | Dívida Técnica | 9 |
 | Adicionados | 0 |
-| **TOTAL** | **39** |
+| **TOTAL** | **32** |
