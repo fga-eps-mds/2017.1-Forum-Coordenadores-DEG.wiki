@@ -172,7 +172,7 @@ Eu, como **desenvolvedor**, desejo **realizar testes de aceitação**, para **ga
 - A aplicação deverá conter um teste de aceitação realizado e funcionando
 - A aplicação deverá conter testes como exemplos para serem seguidos pelos outros usuários
 
-**Pontos:** 2
+**Pontos:** 5
 
 **Responsáveis:** Breno, Romeu 
 
@@ -183,6 +183,6 @@ Eu, como **desenvolvedor**, desejo **realizar testes de aceitação**, para **ga
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
 | Planejados | 23 |
-| Dívida Técnica | 9 |
+| Dívida Técnica | 14 |
 | Adicionados | 0 |
-| **TOTAL** | **32** |
+| **TOTAL** | **37** |
