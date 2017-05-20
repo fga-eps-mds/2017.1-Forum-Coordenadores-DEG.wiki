@@ -195,7 +195,7 @@ Eu, como **administrador**, desejo **criar uma pergunta discursiva**, para **mon
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 29 |
-| Dívida Técnica | 10 |
+| Planejados | 23 |
+| Dívida Técnica | 9 |
 | Adicionados | 0 |
 | **TOTAL** | **39** |
