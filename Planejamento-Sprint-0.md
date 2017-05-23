@@ -39,6 +39,10 @@
 
 A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/1)
 
+Devido a realocação de histórias, a Milestone da Sprint encontra-se na imagem abaixo:
+
+<img src="https://cloud.githubusercontent.com/assets/17709034/26336441/e145d588-3f48-11e7-8f7a-d449cf66474e.png" width="593" height="375"/>
+
 -------
 
 **US19** - Eu como **desenvolvedor** desejo **trocar base de dados da API** para **adequa-la ao contexto mais apropriado ao projeto.**
