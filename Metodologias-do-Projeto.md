@@ -12,12 +12,13 @@ O Scrum é uma metodologia Ágil que tem como principal foco a gestão e planeja
 
 ## 2.1. Organização
 A metodologia funciona da seguinte maneira: 
-* Os projetos são divididos em ciclos, as denominados Sprints, que em geral possuem duração de entre 7 à 14 dias (idealmente), onde as Sprints são iterativas e ocorrem de tempos em tempos, sempre com a mesma duração;
+* Os projetos são divididos em ciclos, as denominados Sprints, que em geral possuem duração entre 7 à 14 dias (idealmente), onde as Sprints são iterativas e ocorrem de tempos em tempos, sempre com a mesma duração;
 * As funcionalidades que devem ser desenvolvidas pela equipe devem ser separadas e colocadas no Product Backlog, que é o conjuto dessas funcionalidades, que compõem a entrega da Release;
 * Deve-se então realizar o Sprint Planning, que é a atividade de planejamento da Sprint, onde é priorizada, a partir do Product Backlog, as histórias que serão implementadas naquela Sprint, levando em consideração os indicadores levantados para a Sprint (Quadro de conhecimento, qualidade, Velocity, etc);
 * Reuniões diárias de no máximo 15 minutos, que ocorram sempre no mesmo lugar, devem acontecer em todos os dias de desenvolvimento da Sprint, com o objetivo de que cada pessoa diga o que foi feito até a hora da reunião ou Daily Meeting, o que será feito e os possíveis impasses para a continuação da implementação ou algo que esteja problematizando o mesmo;
 * Ao final da Sprint, a equipe deve realizar uma reunião para validar o que foi implementado, dizer anonimamente o que foi Bom, Ruim e o que deve ser Melhorado na Sprint seguinte;
-* Ainda na reunião, que deve acontecer em um tempo estimado de 2 horas, a equipe deve priorizar as histórias a serem desenvolvidas na Sprint seguinte.
+* Ainda na reunião, que deve acontecer em um tempo estimado de 2 horas, a equipe deve priorizar as histórias a serem desenvolvidas na Sprint seguinte;
+* Com isso, todo o ciclo de repete até a entrega final do produto.
 
 # 3. _Extreme Programing_ (XP)
 
