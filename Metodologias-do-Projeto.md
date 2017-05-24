@@ -20,6 +20,18 @@ A metodologia funciona da seguinte maneira:
 * Ainda na reunião, que deve acontecer em um tempo estimado de 2 horas, a equipe deve priorizar as histórias a serem desenvolvidas na Sprint seguinte;
 * Com isso, todo o ciclo de repete até a entrega final do produto.
 
+## 2.2. Papéis
+O Scrum surgiu já com alguns papéis definidos que objetivam designar tarefas esepecíficas para o mesmo a fim de gerir melhor a equipe e dar o foco totalmente para a qualidade do produto e não do prcesso. O Scrum apresenta diversos papéis, mas na disciplina será utilizado apenas três. São eles:
+* Scrum Master:;
+* Product Owner:;
+* Desenvolvedor:.
+
 # 3. _Extreme Programing_ (XP)
+Nascida nos Estados Unidos no final da década de 90, o XP é uma metodologia que visa melhorar a qualidade do produto desenvolvido, reduzindo tempo e os gastos. Para isso, o modelo prega uma série de valores, princípios e práticas, as quais são os principais diferenciais do método.
+
+Dentre os diversos valores, princípios e práticas, será utilizado na disciplina alguns desses para conquistar o objetivo e extrair o melhor da metodologia para o ambiente acadêmico. São eles:
+* **Programação em pares**: No planejamento das Sprints, a equipe utiliza de um artefato bastante interessante que é o Quadro de Conhecimento. Este quadro permite que a equipe possa saber quem está melhor do que um outro membro em certa tecnologia e vice-versa. Com isso, utilizamos ele para poder definir o desenvolvimento em pares, que trata-se de separar duas pessoas para resolverem o mesmo problema, juntas, de forma a disseminar o conhecimento e igualar o nível de todos os envolvidos no problema;
+* **Integração contínua**: Como a metodologia visa aumentar a qualidade do produto, é utilizado o mecanismo de integração contínua para estar sempre entregando o Software confiável e de qualidade para o cliente.
 
 # 4. Kanban
+O Kanban é uma metodologia que visa transparecer 
