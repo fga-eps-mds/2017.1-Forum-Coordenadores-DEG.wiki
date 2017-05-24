@@ -10,6 +10,7 @@ Em certo ponto do semestre, as disciplinas GPP e MDS passam por uma mudança bru
 # 2. Scrum
 O Scrum é uma metodologia Ágil que tem como principal foco a gestão e planejamento de projetos em geral, não se aplicando somente a projetos de desenvolvimento de Software.
 
+![Scrum](https://s3.amazonaws.com/scrumorg-website-prod/drupal/inline-images/ScrumFramework_2000x1000.png)
 ## 2.1. Organização
 A metodologia funciona da seguinte maneira: 
 * Os projetos são divididos em ciclos, as denominados Sprints, que em geral possuem duração entre 7 à 14 dias (idealmente), onde as Sprints são iterativas e ocorrem de tempos em tempos, sempre com a mesma duração;
