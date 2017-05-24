@@ -34,4 +34,10 @@ Dentre os diversos valores, princípios e práticas, será utilizado na discipli
 * **Integração contínua**: Como a metodologia visa aumentar a qualidade do produto, é utilizado o mecanismo de integração contínua para estar sempre entregando o Software confiável e de qualidade para o cliente.
 
 # 4. Kanban
-O Kanban é uma metodologia que visa transparecer 
+O Kanban é uma metodologia que visa transparecer o fluxo de atividades do projeto em formas de Post-its e "cartão" - significado de Kanban em Japonês. Não somente utilizado em projetos de desenvolvimento de Software, mas também em diversos projetos, essa metodologia objetiva melhorar o desempenho da equipe como um todo, reduzindo desperdício de tempo em atividades que não agreguem valor tanto para o cliente como para a equipe.
+
+A ideia é criar um cartão ou um sinalizador que possa ser visto por todos onde existem algumas Colunas com significados específicos. Por exemplo:
+
+![Kanban](https://d2myx53yhj7u4b.cloudfront.net/sites/default/files/kanban-1.jpg)
+
+Nessa imagem é possível verificar as colunas de "TO DO", "DOING" e "DONE". Ou seja, as atividades que devem ser realizadas serão pregadas em "TO DO"; as que estiverem sendo feitas devem ser colocadas em "DOING"; as que já foram concluidas devem ser colocadas em "DONE". Essa organização é a mais conhecida nos modelos de Kanbans, mas o modelo não limita a quantidade de colunas a serem criadas, variando assim, da necessidade do projeto em questão.
