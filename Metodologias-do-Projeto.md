@@ -44,3 +44,11 @@ A ideia é criar um cartão ou um sinalizador que possa ser visto por todos onde
 ![Kanban](https://d2myx53yhj7u4b.cloudfront.net/sites/default/files/kanban-1.jpg)
 
 Nessa imagem é possível verificar as colunas de "TO DO", "DOING" e "DONE". Ou seja, as atividades que devem ser realizadas serão pregadas em "TO DO"; as que estiverem sendo feitas devem ser colocadas em "DOING"; as que já foram concluidas devem ser colocadas em "DONE". Essa organização é a mais conhecida nos modelos de Kanbans, mas o modelo não limita a quantidade de colunas a serem criadas, variando assim, da necessidade do projeto em questão.
+
+# 5. Bibliografia
+
+* http://www.desenvolvimentoagil.com.br/scrum/
+* http://www.desenvolvimentoagil.com.br/xp/principios/
+* https://www.ibm.com/developerworks/rational/library/content/03July/1000/1251/1251_bestpractices_TP026B.pdf
+* https://www.agilealliance.org/agile101/the-agile-manifesto/
+* https://www.culturaagil.com.br/kanban-do-inicio-ao-fim/
