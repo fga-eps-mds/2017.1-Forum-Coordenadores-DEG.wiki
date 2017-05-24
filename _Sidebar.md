@@ -3,7 +3,7 @@
 # _Release_ 2
 
 * [:white_check_mark: Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-da-Release)
-* [:wrench: Metodologias Ágeis](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Metodologias-do-Projeto)
+* [:white_check_mark: Metodologias Ágeis](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Metodologias-do-Projeto)
 * [:wrench: Indicadores / Métricas](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Indicadores-M%C3%A9tricas)
 * [:wrench: AgileEVM](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Earned-Value-Management-(EVM))
 
