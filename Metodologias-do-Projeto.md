@@ -29,6 +29,8 @@ O Scrum surgiu já com alguns papéis definidos que objetivam designar tarefas e
 # 3. _Extreme Programing_ (XP)
 Nascida nos Estados Unidos no final da década de 90, o XP é uma metodologia que visa melhorar a qualidade do produto desenvolvido, reduzindo tempo e os gastos. Para isso, o modelo prega uma série de valores, princípios e práticas, as quais são os principais diferenciais do método.
 
+![Extreme Programming](https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Extreme_Programming.svg/240px-Extreme_Programming.svg.png)
+
 Dentre os diversos valores, princípios e práticas, será utilizado na disciplina alguns desses para conquistar o objetivo e extrair o melhor da metodologia para o ambiente acadêmico. São eles:
 * **Programação em pares**: No planejamento das Sprints, a equipe utiliza de um artefato bastante interessante que é o Quadro de Conhecimento. Este quadro permite que a equipe possa saber quem está melhor do que um outro membro em certa tecnologia e vice-versa. Com isso, utilizamos ele para poder definir o desenvolvimento em pares, que trata-se de separar duas pessoas para resolverem o mesmo problema, juntas, de forma a disseminar o conhecimento e igualar o nível de todos os envolvidos no problema;
 * **Integração contínua**: Como a metodologia visa aumentar a qualidade do produto, é utilizado o mecanismo de integração contínua para estar sempre entregando o Software confiável e de qualidade para o cliente.
