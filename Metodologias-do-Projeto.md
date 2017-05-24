@@ -24,8 +24,8 @@ A metodologia funciona da seguinte maneira:
 ## 2.2. Papéis
 O Scrum surgiu já com alguns papéis definidos que objetivam designar tarefas esepecíficas para o mesmo a fim de gerir melhor a equipe e dar o foco totalmente para a qualidade do produto e não do prcesso. O Scrum apresenta diversos papéis, mas na disciplina será utilizado apenas três. São eles:
 * **Scrum Master**: assegurar que a equipe siga fielmente as práticas e valores pregados pelo Scrum;
-* Product Owner: responsável por definir os ítens que irão compor o Product Backlog e prioriza o que deve ser implementado nas próximas Sprints, considerando o que mais agrega valor pro cliente;
-* Desenvolvedor: papel responsável por integrar uma parte do Time de Desenvolvimento e responsável pela implementação do produto.
+* **Product Owner**: responsável por definir os ítens que irão compor o Product Backlog e prioriza o que deve ser implementado nas próximas Sprints, considerando o que mais agrega valor pro cliente;
+* **Desenvolvedor**: papel responsável por integrar uma parte do Time de Desenvolvimento e responsável pela implementação do produto.
 
 # 3. _Extreme Programing_ (XP)
 Nascida nos Estados Unidos no final da década de 90, o XP é uma metodologia que visa melhorar a qualidade do produto desenvolvido, reduzindo tempo e os gastos. Para isso, o modelo prega uma série de valores, princípios e práticas, as quais são os principais diferenciais do método.
