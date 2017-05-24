@@ -52,25 +52,7 @@
 ## 5. Retrospectiva da _Sprint_
 
 | Pontos Positivos | Pontos Negativos | Pontos à Melhorar |
-| :--------------: | :--------------: | :----------------: 
-
-Teste de aceitação				
-Dívidas pendentes				
-Comunicação com o cliente				
-Wiki				
-Métricas				
-Deploy				
-Disponibilidade de iPhone				
-Problemas com o ambiente				
-Breno				
-GPP sem tempo na semana				
-Aceitação paga (ferramenta)				
-Cobertura de testes				
-Prova de desenho				
-Ausência nas reuniões				
-EDA/Desenho				
-Conhecimento do API não disseminado				
-	
+| :--------------: | :--------------: | :----------------: |			
 | Adequação às ferramentas               | Testes de Aceitação             | Demora ao início das atividades |
 | Reuniões Diárias                       | Dívidas Pendentes               | Decisão do local das reuniões   |
 | Capacidade técnica                     | Comunicação com o cliente       | Deixar trabalho pra reunião     |
@@ -85,7 +67,8 @@ Conhecimento do API não disseminado
 |                                        | GPP sem tempo na semana         |  |
 |                                        | Provas de EDA e Desenho         |  |
 |                                        | Ausência nas reuniões           |  |
-|                                        | Conhecimento do API não disseminado | |
+|                                        | Conhecimento do API não disseminado |  |
+
 ------------
 
 ## 6. Quadro de Conhecimento
