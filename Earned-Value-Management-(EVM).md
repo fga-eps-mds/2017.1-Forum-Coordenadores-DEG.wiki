@@ -5,6 +5,7 @@ O Earned Value Management (EVM) é uma metodologia utilizada para integrar escop
 # 2. AgileEVM
 ## 2.1. Dados fixos
 Estes dados compõem a tabela e são fixos independente do estágio o qual a Release se encontra.
+
 | ID | Descrição | Valor |
 |:--:|:---------:|:-----:|
 | BAC | Orçamento total da segunda Release da disciplina | R$ |
