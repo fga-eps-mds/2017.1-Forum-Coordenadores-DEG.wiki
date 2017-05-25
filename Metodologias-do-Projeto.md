@@ -49,7 +49,7 @@ O Kanban da equipe foi definido da seguinte maneira:
 * **To Do**: Histórias priorizadas para a corrente Sprint;
 * **Doing**: Histórias que já começaram a ser implementadas;
 * **Test**: Histórias que foram implementadas e estão sendo testadas;
-* **Review**: Histórias que devem ser revisadas pelos PO/Gestores;
+* **Review**: Histórias que devem ser revisadas pelos PO/Gestores por meio de Pull Requests;
 * **Stand By**: Histórias que foram separadas por dívidas técnicas, impossibilidade de implementação;
 * **Done**: Histórias concluídas;
 * **Closed**: Histórias que já estão na Master do Projeto (semelhante ao Done).
