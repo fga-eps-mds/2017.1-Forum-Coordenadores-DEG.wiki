@@ -34,7 +34,8 @@ Nascida nos Estados Unidos no final da década de 90, o XP é uma metodologia qu
 
 Dentre os diversos valores, princípios e práticas, será utilizado na disciplina alguns desses para conquistar o objetivo e extrair o melhor da metodologia para o ambiente acadêmico. São eles:
 * **Programação em pares**: No planejamento das Sprints, a equipe utiliza de um artefato bastante interessante que é o Quadro de Conhecimento. Este quadro permite que a equipe possa saber quem está melhor do que um outro membro em certa tecnologia e vice-versa. Com isso, utilizamos ele para poder definir o desenvolvimento em pares, que trata-se de separar duas pessoas para resolverem o mesmo problema, juntas, de forma a disseminar o conhecimento e igualar o nível de todos os envolvidos no problema;
-* **Integração contínua**: Como a metodologia visa aumentar a qualidade do produto, é utilizado o mecanismo de integração contínua para estar sempre entregando o Software confiável e de qualidade para o cliente.
+* **Integração contínua**: Como a metodologia visa aumentar a qualidade do produto, é utilizado o mecanismo de integração contínua para estar sempre entregando o Software confiável e de qualidade para o cliente;
+* **Deploy contínuo**: realizar a disponibilização da versão mais atual e estável do projeto assim que a mesma foi implementada e colocada na Master do projeto. Isso minimiza o esforço da equipe de sempre estar realizando o deploy e mantém o cliente atualizado de forma mais eficiente e o mais rápido possível.
 
 # 4. Kanban
 O Kanban é uma metodologia que visa transparecer o fluxo de atividades do projeto em formas de Post-its e "cartão" - significado de Kanban em Japonês. Não somente utilizado em projetos de desenvolvimento de Software, mas também em diversos projetos, essa metodologia objetiva melhorar o desempenho da equipe como um todo, reduzindo desperdício de tempo em atividades que não agreguem valor tanto para o cliente como para a equipe.
