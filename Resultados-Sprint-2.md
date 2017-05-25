@@ -63,7 +63,6 @@
 | Histórias importantes já implementadas | Deixar trabalho pra reunião     | Pareamento                      |
 | Proatividade de MDS                    | Deploy                          | Planejamento                    |
 | Integrantes dispostos a ajudar         | Disponibilidade de iPhone e Mac | Dedicação pessoal para terminar as histórias |
-| Integrante Felipe destaque             | Ausência do integrante Breno    |  |
 |                                        | GPP sem tempo na semana         |  |
 |                                        | Provas de EDA e Desenho         |  |
 |                                        | Ausência nas reuniões           |  |
