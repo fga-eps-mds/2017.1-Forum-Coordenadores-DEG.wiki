@@ -1,3 +1,9 @@
+## Histórico de Revisão
+| Data | Versão | Descrição | Revisor |
+|:----:|:------:|:---------:|:-------:|
+| 09/05/2017 | 1.0 | Estrutura inicial | Thiago |
+| 25/05/2017 | 1.1 | Introdução e escrita dos tópicos | Vitor |
+
 # 1. Introdução
 
 O Earned Value Management (EVM) é uma metodologia utilizada para integrar escopo, cronograma e recursos em gerência de projetos, que consiste em medir objetivamente o desempenho e o progresso do projeto comparando custos (real e planejado) e valor agregado.
