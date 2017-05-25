@@ -3,7 +3,7 @@
 |:----:|:------:|:---------:|:-------:|
 | 09/05/2017 | 1.0 | Estrutura inicial | Thiago |
 | 23/05/2017 | 1.1 | Introdução e escrita dos tópicos | Vitor |
- 
+| 25/05/2017 | 1.2 | Edição do tópico 4 | Vitor |
 
 # 1. Introdução
 Em certo ponto do semestre, as disciplinas GPP e MDS passam por uma mudança brusca na maneira em que as equipes devem conduzir com o planejamento e desenvolvimento do produto a ser entregue. Essa transição se dá da mudança na metodologia vinda do [Rational Unified Process](https://www.ibm.com/developerworks/rational/library/content/03July/1000/1251/1251_bestpractices_TP026B.pdf) para um conjunto de metodologias que surgiram após o [Manifesto Ágil](https://www.agilealliance.org/agile101/the-agile-manifesto/), e separamos algumas para serem utilizadas na nova etapa da disciplina, explicadas nos tópicos a seguir.
@@ -44,6 +44,15 @@ A ideia é criar um cartão ou um sinalizador que possa ser visto por todos onde
 ![Kanban](https://d2myx53yhj7u4b.cloudfront.net/sites/default/files/kanban-1.jpg)
 
 Nessa imagem é possível verificar as colunas de "TO DO", "DOING" e "DONE". Ou seja, as atividades que devem ser realizadas serão pregadas em "TO DO"; as que estiverem sendo feitas devem ser colocadas em "DOING"; as que já foram concluidas devem ser colocadas em "DONE". Essa organização é a mais conhecida nos modelos de Kanbans, mas o modelo não limita a quantidade de colunas a serem criadas, variando assim, da necessidade do projeto em questão.
+O Kanban da equipe foi definido da seguinte maneira:
+* **Backlog**: São as histórias cadastradas e selecionadas para serem implementadas na Release;
+* **To Do**: Histórias priorizadas para a corrente Sprint;
+* **Doing**: Histórias que já começaram a ser implementadas;
+* **Test**: Histórias que foram implementadas e estão sendo testadas;
+* **Review**: Histórias que devem ser revisadas pelos PO/Gestores;
+* **Stand By**: Histórias que foram separadas por dívidas técnicas, impossibilidade de implementação;
+* **Done**: Histórias concluídas;
+* **Closed**: Histórias que já estão na Master do Projeto (semelhante ao Done).
 
 # 5. Bibliografia
 
