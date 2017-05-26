@@ -26,4 +26,11 @@ Estes dados compõem a tabela e são fixos independente do estágio o qual a Rel
 * **PA**: Pontos adicionados na Sprint e que não estavam planejados;
 * **PDT**: Pontos de dívida técnica da Sprint;
 * **PC**: Pontos concluídos da Sprint;
-* **DS**: Duração da Sprint.
+* **DS**: Duração da Sprint;
+* **PV**: Valor planejado da Sprint;
+* **AC**: Valor real da Sprint;
+* **EV**: Valor agregado de Sprint;
+* **CV**: Variação dos custos;
+* **SV**: Variação do prazo;
+* **CPI**: Índice de Desempenho do Custo;
+* **SPI**: Índice de Desempenho do Prazo.
