@@ -15,13 +15,15 @@ Estes dados compõem a tabela e são fixos independente do estágio o qual a Rel
 | ID | Descrição | Valor |
 |:--:|:---------:|:-----:|
 | BAC | Orçamento total da segunda Release da disciplina | R$ |
-| L | Tamanho da Sprint em dias | 7 dias |
-| PS | Sprints planejadas para a release | 6 |
-| SD | Data de início da segunda Release | 29/04/2017 |
 | PRP | Total de pontos planejados para a release | 138.5 |
 
 ## 2.2. Descrição de Siglas
-* **PRP**: Soma total de pontos da Release.
-* **RPC**: Soma dos pontos concluídos até o período atual da Release.
-* **PPC**: 
-
+* **PRP**: Soma total de pontos da Release;
+* **RPC**: Soma dos pontos concluídos até o período atual da Release;
+* **PPC**: Percentual planejado concluído da Release;
+* **APC**: Percentual real concluído da Release;
+* **PP**: Pontos planejados para a Sprint;
+* **PA**: Pontos adicionados na Sprint e que não estavam planejados;
+* **PDT**: Pontos de dívida técnica da Sprint;
+* **PC**: Pontos concluídos da Sprint;
+* **DS**: Duração da Sprint.
