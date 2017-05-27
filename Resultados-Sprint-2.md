@@ -28,6 +28,7 @@
 
 | História | Status |
 | ------- | :----: |
+| | |
 
 ### 2.3 Pontuação Final
 
