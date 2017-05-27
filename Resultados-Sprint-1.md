@@ -1,8 +1,8 @@
 ## 1. Relato da _Sprint_
 
-<p align="justify">&emsp;&emsp;De uma forma geral, a <i>Sprint</i> 1 foi realizada com certo êxito. Foram planejadas 5 histórias de usuário e 1 dívida técnica, sendo totalizado 21 pontos planejados e 5 de dívida técnica.
+<p align="justify">&emsp;&emsp;De uma forma geral, a <i>Sprint</i> 1 foi realizada com certo êxito. Foram planejadas 8 histórias de usuário, sendo totalizado 27 pontos planejados.
 
-&emsp;&emsp;Ao decorrer da <i>Sprint</i> foram integralizadas 4 histórias de usuário, 1 dívida técnica remanescente da sprint 0, deixando 1 história de divida técnica para as próximas sprints. Sendo assim foram integralizados 13 pontos planejados e 5 de dívida passada, deixando 2 pontos planejados sem integralizar.
+&emsp;&emsp;Ao decorrer da <i>Sprint</i> foram integralizadas 5 histórias de usuário, deixando 3 história de divida técnica para as próximas sprints. Sendo assim foram integralizados 19 pontos planejados, deixando 9 pontos planejados sem integralizar.
 
 &emsp;&emsp;A dívida técnica se deu pela política adotada de Gerência de Configuração, onde não é aceito um Pull Request (história de usuário) sem testes. Sendo assim, a história por mais completa que estivesse, porém sem testes, não agregou valor para a aplicação.
 
@@ -16,35 +16,43 @@
 
 | História | Status |
 | ------- | :----: |
-| Eu, como desenvolvedor, desejo criar métodos requisição de forúm para acessar, salvar e atualizar dados em persistência global. | :white_check_mark: |
-| Eu, como desenvolvedor, desejo refatorar a view da tela inicial, para melhorar sua usabilidade. | :white_check_mark: |
-| Eu como desenvolvedor desejo integrar a API com o sistema para conseguir persistir o bancos de dados de maneira remota. | :white_check_mark: |
-| Eu, como coordenador, desejo informar presença para contribuir com levantamento de dados de comparecimento nos fóruns. | :white_check_mark: |
-| Eu, como administrador, desejo remover um usuário do sistema para desvinculá-lo do contexto do aplicativo. | :x: |
+| Eu, como **administrador**, desejo **remover um usuário do sistema** para **desvinculá-lo do contexto do aplicativo** | :x: |
+| Eu, como **administrador**, desejo **visualizar um usuário do sistema** para **ter acesso às informações detalhadas do mesmo** | :x: |
+| Eu, como **administrador**, desejo **remover fórum** para **cancelar possível fórum** | :x: |
+| Eu, como **coordenador**, desejo **informar presença** para **contribuir com levantamento de dados de comparecimento nos fóruns** | :white_check_mark: |
+| Eu como **desenvolvedor** desejo **integrar a API com o sistema** para **conseguir persistir o bancos de dados de maneira remota.** | :white_check_mark: |
+| Eu, como **desenvolvedor**, desejo **refatorar a view da tela inicial**, para **melhorar sua usabilidade**. | :white_check_mark: |
+| Eu, como **desenvolvedor**, desejo **criar métodos requisição de forúm** para **acessar, salvar e atualizar dados em persistência global**. | :white_check_mark: |
+| Eu, como **desenvolvedor**, desejo **refatorar o login**, para **melhorar sua estabilidade**. | :white_check_mark: |
 
-#### 2.2 Dívidas Técnicas Quitadas
-
-| História | Status |
-| ------- | :----: |
-| Eu, como desenvolvedor, desejo refatorar o login, para melhorar sua estabilidade. | :white_check_mark: |
 
 ### 2.3 Pontuação Final
 
-* __Pontuação Total:__ 15 Pontos Planejados
-* __Pontos Concluídos:__ 18 Pontos Concluídos
-* __Pontos Não Agregados:__ 2 Pontos
+* __Pontuação Total:__ 27 Pontos Planejados
+* __Pontos Concluídos:__ 19 Pontos Concluídos
+* __Pontos Não Agregados:__ 9 Pontos Não Agregados Nessa Sprint
 
 ------------
 
 ## 3. _Burndown Chart_
 
+![Burndown Sprint 1 Errado](imagens/burndown-sprint-1-errado.png)
+<center>Figura 1 - Burndown Sprint 1</center>
+</br>
+
 ![Burndown Sprint 1](imagens/burndown-sprint-1.png)
+<center>Figura 2 - Burndown Sprint 1 - Corrigido</center>
 
 ------------
 
 ## 4. Velocity
 
+![Velocity Sprint 1](imagens/velocity-sprint-1-errado.png)
+<center>Figura 3 - Velocity Sprint 1</center>
+</br>
+
 ![Velocity Sprint 1](imagens/velocity-sprint-1.png)
+<center>Figura 4 - Velocity Corrigido</center>
 
 ------------
 
@@ -71,3 +79,7 @@
 ## 6. Quadro de Conhecimento
 
 ![Conhecimento](imagens/quadro-conhecimento-sprint-1.png)
+
+## 7. Erratas (27/05/2017)
+
+<p align="justify">&emsp;&emsp;Analisando em retrospectiva os resultados da Sprint 1, foi constatado que algumas histórias dadas por completas (**US 05, US 04, US 08**), estavam sem teste, portanto foram computadas como completas erroneamente. Sendo assim, corrigimos os resultados da Sprint 1 para corresponder com a realidade, resultando assim em uma **dívida de 8 pontos**, totalizando **10 pontos** de dívida técnica e um **velocity de 19.75**.</p>

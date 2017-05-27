@@ -44,45 +44,6 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 -------
 
-**US09** - Eu, como **coordenador**, desejo **informar presença** para **contribuir com levantamento de dados de comparecimento nos fóruns**.
-
-#### Critérios de aceitação
-- A informação de presença deve ser salva ao se clicar o respectivo botão na página de fórum.
-- Deve haver apenas um botão para confirmação de presença
-- O botão deve mudar seu comportamento para cancelar presença caso o usuário tenha a presença confirmada
-- O número de usuários que confirmaram presença deve ser mantido.
-- Ao se cancelar a presença, a informação deve ser removida dos mecanismos de persistência (banco local/API).
-
-**Pontos:** 2
-
-**Responsáveis:** Danilo e Felipe
-
--------
-
-**US 20** - Eu como **desenvolvedor** desejo **integrar a API com o sistema** para **conseguir persistir o bancos de dados de maneira remota.**
-
-#### Critérios de aceitação
-- O sistema deve ler e gravar dados no servidor.
-- O sistema deve apresentar erros quando não conseguir se conectar ao servidor.
-
-**Pontos:** 1
-
-**Responsáveis:** Danilo e Felipe
-
--------
-
-**US31** - Eu, como **desenvolvedor**, desejo **criar métodos requisição de forúm** para **acessar, salvar e atualizar dados em persistência global**.
-
-#### Critérios de aceitação
-- A API deve conter a controller de Fórum com os métodos de requisição HTTP.
-- A API deve responder a requisição no formato JSON.
-
-**Pontos:** 5
-
-**Responsáveis:** Thiago e Vitor Bertulucci
-
--------
-
 **US04** - Eu, como **administrador**, desejo **remover um usuário do sistema** para **desvinculá-lo do contexto do aplicativo**.
 
 #### Critérios de aceitação
@@ -121,6 +82,33 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 -------
 
+**US09** - Eu, como **coordenador**, desejo **informar presença** para **contribuir com levantamento de dados de comparecimento nos fóruns**.
+
+#### Critérios de aceitação
+- A informação de presença deve ser salva ao se clicar o respectivo botão na página de fórum.
+- Deve haver apenas um botão para confirmação de presença
+- O botão deve mudar seu comportamento para cancelar presença caso o usuário tenha a presença confirmada
+- O número de usuários que confirmaram presença deve ser mantido.
+- Ao se cancelar a presença, a informação deve ser removida dos mecanismos de persistência (banco local/API).
+
+**Pontos:** 3
+
+**Responsáveis:** Danilo e Felipe
+
+-------
+
+**US 20** - Eu como **desenvolvedor** desejo **integrar a API com o sistema** para **conseguir persistir o bancos de dados de maneira remota.**
+
+#### Critérios de aceitação
+- O sistema deve ler e gravar dados no servidor.
+- O sistema deve apresentar erros quando não conseguir se conectar ao servidor.
+
+**Pontos:** 1
+
+**Responsáveis:** Danilo e Felipe
+
+-------
+
 **US21** - Eu, como **desenvolvedor**, desejo **refatorar a view da tela inicial**, para **melhorar sua usabilidade**.
 
 #### Critérios de aceitação
@@ -130,6 +118,18 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 **Pontos:** 5
 
 **Responsáveis:** Clarissa e Romeu
+
+-------
+
+**US31** - Eu, como **desenvolvedor**, desejo **criar métodos requisição de forúm** para **acessar, salvar e atualizar dados em persistência global**.
+
+#### Critérios de aceitação
+- A API deve conter a controller de Fórum com os métodos de requisição HTTP.
+- A API deve responder a requisição no formato JSON.
+
+**Pontos:** 5
+
+**Responsáveis:** Thiago e Vitor Bertulucci
 
 -------
 
@@ -149,7 +149,7 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 21 |
-| Dívida Técnica | 5 |
+| Planejados | 27 |
+| Dívida Técnica | 0 |
 | Adicionados | 0 |
-| **TOTAL** |**26** |
+| **TOTAL** |**27** |
