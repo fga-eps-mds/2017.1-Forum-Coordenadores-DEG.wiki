@@ -12,7 +12,12 @@
 
 ## 1.2 _Burndown_
 
-<p align="justify"> </P>
+<p align="justify">O Burndown é um artefato utilizado por equipes _Scrum_ para obter a quantidade de pontos queimados pelo tempo da Sprint. Ele é calculado por Sprint e é utilizado como um dos indicadores para o planejamento das mesmas. </p>
+<p align="justify">Idealmente, os pontos são queimados pelo que a equipe define como pronto, ou seja, por tasks pontuadas dentro de cada história, sendo elas testáveis. Caso uma _task_ da História tenha sido concluída e testada, os pontos dela podem ser computados no Burndown.</p>
+<p align="justify">Inicialmente, a equipe estava calculando o Burndown por meio de pontuação de tasks, independente das mesmas serem testadas ou não, o que era errado. Conversando com a professora da disciplina, a equipe então teve que modificar a estratégia de queima de pontos e comunicar a equipe das modificações.</p>
+
+### 1.2.1 Sprint 0
+
 
 ## 1.3 _Velocity_
 
