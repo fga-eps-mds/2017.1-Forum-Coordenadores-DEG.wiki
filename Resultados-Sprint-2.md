@@ -72,4 +72,4 @@
 
 ## 6. Quadro de Conhecimento
 
-![Conhecimento](imagens/quadro-conhecimento-sprint-2.png)
+![quadro conhecimento sprint 2](https://cloud.githubusercontent.com/assets/17709034/26517167/58d00434-4269-11e7-9509-25e46fa0fd75.png)
