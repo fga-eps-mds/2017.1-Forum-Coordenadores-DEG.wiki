@@ -33,7 +33,7 @@
 
 ## 3. Pareamento
 
-![Quadro pareamento Sprint 3](https://cloud.githubusercontent.com/assets/17709034/26277771/0bcc0dbc-3d65-11e7-8963-7b7ce1282cc4.png)
+![pareamento sprint 3](https://cloud.githubusercontent.com/assets/17709034/26516713/3312d454-4261-11e7-8914-d335bb5ef25f.png)
 
 ## 4. Sprint Backlog
 
