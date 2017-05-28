@@ -82,4 +82,4 @@
 
 ## 7. Erratas (27/05/2017)
 
-<p align="justify">&emsp;&emsp;Analisando em retrospectiva os resultados da Sprint 1, foi constatado que algumas histórias dadas por completas (**US 05, US 04, US 08**), estavam sem teste, portanto foram computadas como completas erroneamente. Sendo assim, corrigimos os resultados da Sprint 1 para corresponder com a realidade, resultando assim em uma **dívida de 8 pontos**, totalizando **10 pontos** de dívida técnica e um **velocity de 19.75**.</p>
+Analisando em retrospectiva os resultados da Sprint 1, foi constatado que algumas histórias dadas por completas (**US 05, US 04, US 08**), estavam sem teste, portanto foram computadas como completas erroneamente. Sendo assim, corrigimos os resultados da Sprint 1 para corresponder com a realidade, resultando assim em uma **dívida de 8 pontos**, totalizando **10 pontos** de dívida técnica e um **velocity de 19.75**.
