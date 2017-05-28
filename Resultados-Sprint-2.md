@@ -4,7 +4,7 @@
 
 &emsp;&emsp;Foram planejadas 4 histórias de usuário e 1 dívida técnica, sendo totalizados 23 pontos planejados e 2 de dívida técnica.
 
-&emsp;&emsp;Ao decorrer da <i>Sprint</i> foram integralizadas 4 histórias de usuário, 1 dívida técnica remanescente da sprint 0, deixando 1 história de divida técnica para as próximas sprints. Sendo assim foram integralizados 13 pontos planejados e 5 de dívida passada, deixando 2 pontos planejados sem integralizar.
+&emsp;&emsp;Ao decorrer da <i>Sprint</i> foram integralizadas 4 histórias de usuário, 1 dívida técnica remanescente da sprint 0, deixando 1 história de divida técnica para as próximas sprints. Com tudo, uma história foi acrescentada e implementada no meio da sprint. Sendo assim foram integralizados 13 pontos planejados, 5 de dívida passada e 8 pontos extras da história não planejada, deixando 2 pontos planejados sem integralizar.
 
 &emsp;&emsp;A dívida técnica se deu pela política adotada de Gerência de Configuração, onde não é aceito um Pull Request (história de usuário) sem testes. Sendo assim, a história por mais completa que estivesse, porém sem testes, não agregou valor para a aplicação.
 
@@ -18,17 +18,23 @@
 
 | História | Status |
 | ------- | :----: |
-| Eu, como desenvolvedor, desejo controlar a permissão de usuário, para que o mesmo possa utilizar de suas funcionalidades exclusivamente. | :white_check_mark: |
-| Eu como desenvolvedor, desejo acrescentar a validação de campos para os dados, para que os mesmos estejam de acordo com o desejado. | :white_check_mark: |
-| Eu, como administrador, desejo criar uma pergunta discursiva, para montar um formulário. |:white_check_mark:|
-| Eu, como administrador, desejo criar uma pergunta múltipla escolha, para montar um formulário. | :white_check_mark: |
-| Eu como coordenador, desejo visualizar uma tela inicial com as principais informações para usufruir de todos os recursos da aplicação. | :x: |
+| Eu, como **desenvolvedor**, desejo **controlar a permissão de usuário**, para **que o mesmo possa utilizar de suas funcionalidades exclusivamente**. | :white_check_mark: |
+| Eu como **desenvolvedor**, desejo **acrescentar a validação de campos para os dados**, para **que os mesmos estejam de acordo com o desejado**. | :white_check_mark: |
+| Eu, como **administrador**, desejo **criar uma pergunta discursiva**, para **montar um formulário**. |:white_check_mark:|
+| Eu, como **administrador**, desejo **criar uma pergunta múltipla escolha**, para **montar um formulário**. | :white_check_mark: |
+| Eu como **coordenador**, desejo **visualizar uma tela inicial com as principais informações** para **usufruir de todos os recursos da aplicação**. | :x: |
 
 #### 2.2 Dívidas Técnicas Quitadas
 
 | História | Status |
 | ------- | :----: |
 | | |
+
+#### 2.3 Histórias Acrescentadas
+
+| História | Pontuação | Status |
+| ------- | :----: | :----: |
+| Eu, como **administrador**, desejo **criar um formulário**, para **poder desenvolver o questionário a respeito de diversos temas**. | 8 pts | :white_check_mark: |
 
 ### 2.3 Pontuação Final
 
