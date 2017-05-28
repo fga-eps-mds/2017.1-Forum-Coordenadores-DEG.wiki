@@ -35,7 +35,7 @@
 
 ![pareamento sprint 3](https://cloud.githubusercontent.com/assets/17709034/26516766/2c6b176e-4262-11e7-9bd5-6d13444b5e05.png)
 
-## 4. Sprint Backlog
+## 4. _Sprint_ Backlog
 
 A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/4)
 

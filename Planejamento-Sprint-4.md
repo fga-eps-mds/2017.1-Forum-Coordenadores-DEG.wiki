@@ -1,6 +1,127 @@
-1. Objetivo da Sprint 4   
-2. Papéis   
-3. Tamanho da Sprint   
-3. Pareamento    
-4. Sprint Backlog   
-5. Pontuação da Sprint    
+## 1. Objetivo da _Sprint_ 4   
+
+<p align="justify">Esta <i>Sprint</i> tem como objetivo:</p>  
+
+-  Adequar a API à nova necessidade do cliente;
+-  Enviar notificações aos usuários da aplicação;
+-  Iniciar a implementação de exibição de formulários.
+
+
+## 2. Papéis  
+|  | |
+|:--:|:--:|
+| **Scrum Master** | **Product Owner** |
+
+| Time de Desenvolvimento |
+|:--:|
+| Arthur Assis |
+| Breno Mariz |
+| Clarissa Borges |
+| Danilo Barros |
+| Felipe Hargreaves |
+| Lucas Rufino |
+| Mariana Pícolo |
+| Romeu Carvalho |
+| Thiago Moreira |
+| Vitor Bertulucci |
+| Vitor Falcão |
+
+
+## 3. Tamanho da _Sprint_  
+
+| Data de Início | 27/05/2017 |
+|:--|:--:|
+| **Data de Término** | **03/06/2017** |
+| **Duração** | **7 dias** |
+
+## 3. Pareamento    
+
+
+## 4. _Sprint_ Backlog   
+
+A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/5)
+
+-------
+
+**US08** - Remover Fórum _(dívida técnica)_
+
+Eu, como **administrador**, desejo **remover fórum** para **cancelar possível fórum**.
+
+#### Critérios de aceitação
+
+- Na página de detalhes do fórum, exibir o botão de 'deletar';
+- Ao clicar no botão deletar forum, exibir mensagem de alerta pedindo a confirmação;
+- Ao deletar um fórum, retornar à lista de fóruns existentes.    
+
+**Pontos:** 3
+
+**Responsáveis:** Lucas, Thiago
+
+-------
+
+**US11** - Visualizar Formulário
+
+Eu, como **administrador**, desejo **visualizar formulário** para **ter acesso às informações detalhadas do formulário** específico.    
+
+#### Critérios de aceitação
+- Deve exibir as informações corretas do formulário selecionado;
+- Controlar acesso às opções de editar e remover para administrador;
+- Botão de submeter formulário no final de todas as questões.
+
+**Pontos:** 3
+
+**Responsáveis:** Vitor Bertulucci, Felipe
+
+-------
+**US39** - Remover Relacionamento Forum-Formulário
+
+Eu, como **desenvolvedor**, desejo **alterar a API** para que os **formulários possam ser criados sem a necessidade do fórum**.
+
+#### Critérios de aceitação
+
+- A aplicação deve permitir a criação de formulários sem a necessidade de fórum;
+- A aplicação deve tratar formulário e fórum como entidades separadas e independentes.
+
+**Pontos:** 3
+
+**Responsáveis:** Danilo, Arthur, Mariana
+
+-------
+
+**US40** - Notificar Usuário
+
+Eu, como **usuário**, desejo **receber notificação** a respeito do próximo fórum, para **me manter informado a respeito das datas de ocorrência** dos mesmos.
+
+#### Critérios de aceitação
+
+- 
+- 
+- 
+
+**Pontos:** 13
+
+**Responsáveis:** Romeu, Vitor Falcao
+
+-------
+
+**US42** - Listar Formulários   
+Eu, como **administrador**, desejo **listar formulários existentes** para ter o **controle de todos os formulários do sistema**.    
+
+#### Critérios de aceitação
+- 
+- 
+
+**Pontos:** 1
+
+**Responsáveis:** Clarissa, Breno
+
+-------
+
+## 5. Pontuação da _Sprint_  
+
+| **Tipo de Ponto** | **Pontos** |
+|:--:|:--:|
+| Planejados | 20 |
+| Dívida Técnica | 3 |
+| Adicionados | 0 |
+| **TOTAL** | **23** |  
