@@ -30,7 +30,7 @@
 
 ### Sprint 4
 
-* [:x: Planejamento]()
+* [:x: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-4)
 * [:x: Resultados]()
 
 # _Release_ 1
