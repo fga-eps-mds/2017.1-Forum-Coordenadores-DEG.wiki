@@ -184,7 +184,7 @@ Eu como **desenvolvedor**, desejo refatorar os testes de validar os campos de ca
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 0 |
+| Planejados | 5 |
 | Dívida Técnica | 21 |
-| Adicionados | 5 |
+| Adicionados | 0 |
 | **TOTAL** | **26** |
