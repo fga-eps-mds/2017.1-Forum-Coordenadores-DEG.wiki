@@ -53,6 +53,6 @@ Para a realização e análise das métricas, relacionadas à qualidade do códi
 
 As métricas serão apresentadas conforme a imagem a baixo:
 
-[![](imagens/metrica-cadastrar-usuario.jpg)](imagens/metrica-cadastrar-usuario.jpg)
+[![](imagens/metrica-example.png)](imagens/metrica-example.png)
 
 # 3. EVM
