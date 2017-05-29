@@ -1,35 +1,29 @@
-## Histórico de Revisões
-
-| Data | Versão | Descrição | Autor |
-|:----:|:------:|:---------:|:-----:|
-| 30/04/2017 | 1.0 | Versão Inicial | Thiago |
-
 # 1. Indicadores de Qualidade do Processo
 
-## 1.1 Fechamento da _Sprint_
-
-<p align="justify"> </P>
-
-## 1.2 _Burndown_
+## 1.1 _Burndown_
 
 <p align="justify">O Burndown é um artefato utilizado por equipes _Scrum_ para obter a quantidade de pontos queimados pelo tempo da Sprint. Ele é calculado por Sprint e é utilizado como um dos indicadores para o planejamento das mesmas. </p>
 <p align="justify">Idealmente, os pontos são queimados pelo que a equipe define como pronto, ou seja, por tasks pontuadas dentro de cada história, sendo elas testáveis. Caso uma _task_ da História tenha sido concluída e testada, os pontos dela podem ser computados no Burndown.</p>
-<p align="justify">Inicialmente, a equipe estava calculando o Burndown por meio de pontuação de tasks, independente das mesmas serem testadas ou não, o que era errado. Conversando com a professora da disciplina, a equipe então teve que modificar a estratégia de queima de pontos e comunicar a equipe das modificações.</p>
+<p align="justify">Inicialmente, a equipe estava calculando o Burndown por meio de pontuação de tasks, independente das mesmas serem testadas ou não, o que era errado. Conversando com a professora da disciplina, a equipe então teve que modificar a estratégia de queima de pontos e comunicar a equipe das modificações. Segue o exemplo do Burndown da Sprint 0:</p>
 
-### 1.2.1 Sprint 0
+![Burndown Sprint 0](imagens/sprint0_burndown.png)
+
+## 1.2 _Velocity_
+
+<p align="justify">O Velocity é um dos indicadores mais importantes dentro do planejamento de equipes ágeis, visto que ele mostra qual é a produtividade da equipe por Sprint. Ele é calculado como sendo a soma dos pontos queimados por todas as Sprints dividido pelo total das Sprints. Com isso, tem-se a média de queima de pontos por Sprint.</p>
+<p align="justify">Com os cálculos do Velocity feitos e a média de pontos em mãos, é possível planejar a Sprint selecionando histórias que, somando seus pontos, se aproximem ao máximo da média calculada no Velocity. Com isso, a equipe pode aumentar as chances de entregar todos os pontos e agregar o valor planejado para o cliente. Segue o exemplo do Velocity até a Sprint 2:</p>
+
+![Velocity](imagens/sprint2_velocity.png)
+
+## 1.3 Retrospectiva
+
+<p align="justify">De acordo com os rituais do Scrum, existe a Retrospectiva de Sprint. Nela a equipe pode definir o que deve ser discutido com a finalidade de melhorar algo que possa estar sendo um empecilho. A equipe então decidir por discutir os pontos positivos ou "Bom", pontos negativos ou "Ruim" e pontos "A melhorar". Esse ritual é feito anonimamente, e cada tópico é aberto para discussão para a equipe acordar ou desacordar sobre o que foi proposto. Essa discussão permite definir o que a equipe está de acordo, considerando esses três pontos, para melhorar tanto a qualidade da equipe quanto o relacionamento dos membros. Segue um exemplo de Quadro de Retrospectiva:</P>
 
 
-## 1.3 _Velocity_
 
-<p align="justify"> </P>
+## 1.4 Quadro de Conhecimento
 
-## 1.4 Retrospectiva
-
-<p align="justify"> </P>
-
-## 1.5 Quadro de Conhecimento
-
-<p align="justify"> </P>
+<p align="justify">O quadro de conhecimento mostra, em forma de tabela, o conhecimento de cada membro sobre as tecnologias que estão sendo utilizadas no projeto. Ele permite que a equipe de planejamento, baseando-se na metodologia Extreme Programming (XP), possa definir as duplas de pareamento de acordo com o conhecimento de cada integrante, para conseguir realizar a divisão de conhecimento e nivelar a equipe de desenvolvimento.</p>
 
 Legenda para o Quadro de Conhecimento:
 
