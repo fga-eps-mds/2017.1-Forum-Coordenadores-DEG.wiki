@@ -1,0 +1,68 @@
+## 1. Relato da _Sprint_
+
+<p align="justify">De uma forma geral, a <i>Sprint</i> 3 foi realizada com êxito. No decorrer da <i>Sprint</i>, viu-se que duas das histórias da mesma não poderiam ser finalizadas, visto que dependia da realização de uma outra história pertencente à mesma Sprint, e por isso precisou de um replanejamento. Essa dependência foi por conta da dificuldade que a equipe teve, desde a Release 1, de realizar testes de aceitação, o que foi sanado nessa Sprint 3. </p>
+<p align="justify">Apesar disso, a equipe conseguiu concluir as demais histórias planejadas, e também as histórias adicionadas para a Sprint, e diminuir bastante a dívida técnica que a equipe acumulou por conta dos erros cometidos e já explicados em outras Sprints.</p>
+<p align="justify">A dificuldade em concluir 100% do planejado se deve ao fato de que a dívida de testes de aceitação impediu que a equipe pudesse finalizar as dívidas das histórias que não foram concluidas, visto que o que faltava das mesmas era o próprio teste de aceitação.</p>
+
+------------
+
+## 2. Fechamento da _Sprint_
+
+### 2.1 Backlog da Sprint
+
+| História | Status | Pontos |
+| ------- | :----: |:----:|
+| Eu, como **administrador**, desejo remover fórum para cancelar possível fórum. | :x: | 3 | 
+| Eu, como **administrador**, desejo visualizar um usuário do sistema para ter acesso às informações detalhadas do mesmo. | :x: | 3 |
+| Eu, como **desenvolvedor**, desejo elaborar testes na API para garantir a persistência dos dados. | :white_check_mark: | 5 |
+| Eu, como **desenvolvedor**, desejo **refatorar a view de coordenador**, para **melhorar sua usabilidade**. | :white_check_mark: | 1 |
+| Eu, como **desenvolvedor**, desejo criar métodos requisição para formulário para acessar, salvar e atualizar dados em persistência global. | :white_check_mark: | 3 |
+| Eu, como **desenvolvedor**, desejo realizar testes de aceitação, para garantir que o aplicativo esteja com todas as funcionalidades corretas. | :white_check_mark: | 5 |
+| Eu como **desenvolvedor**, desejo refatorar os testes de validar os campos de cadastro de usuário para garantir a qualidade do código. | :white_check_mark: | 1 |
+| Eu, como **administrador**, desejo editar usuários para atualizar e corrigir dados dos coordenadores e administradores. | :white_check_mark: | 5 |
+
+### 2.2 Pontuação Final
+
+* __Pontuação Total:__ 5 Pontos Planejados + 21 Dívida Técnica = 26 Pontos
+* __Pontos Concluídos:__ 20 Pontos
+
+------------
+
+## 3. _Burndown Chart_
+
+![Burndown Sprint 3](imagens/sprint3_burndown.png)
+
+------------
+
+## 4. Velocity
+
+![Velocity Sprint 3](imagens/sprint3_velocity.png)
+
+------------
+
+## 5. Retrospectiva da _Sprint_
+
+| Pontos Positivos | Pontos Negativos | Pontos à Melhorar |
+| :--------------: | :--------------: | :----------------: |
+| Proatividade de MDS | Deixar trabalho pra reunião | Teste de aceitação |
+| Fidelidade ao protótipo | Pontualidade | Dívidas pendentes | 
+| Integrantes dispostos a ajudar | Disponibilidade | Wiki ********* |
+| Início das atividades	| Cobertura de testes | Métricas |
+| Decisão do local das reuniões | Conhecimento | Deploy |
+| Viabilidade do Teste de aceitação | Pareamento | Disponibilidade de iPhone |
+| API Testada | Planejamento | Problemas com o ambiente |
+| Comunicação da equipe | PR aceito antes da reunião | Conhecimento não disseminado |
+| | Reuniões Diárias | Foco |
+| | Capacidade técnica | Priorização das histórias |
+| | Comunicação com o cliente | Daily |
+| | GPP sem tempo na semana | Papel de PO |
+| | Ausência nas reuniões | Demora para aceitar os PR |
+| | Comunicação de notícias importantes | Kanban |
+| | Teste Unitário | Licença |
+| | Participação de membros em gpp | Demora para atualizar Planejamento e Resultados da Wiki |
+| | Papel de Scrum na daily | Inserir data de conclusão nas tasks e fazer tasks testáveis |		
+------------
+
+## 6. Quadro de Conhecimento
+
+![Conhecimento](http://i.imgur.com/s6bstTC.png)

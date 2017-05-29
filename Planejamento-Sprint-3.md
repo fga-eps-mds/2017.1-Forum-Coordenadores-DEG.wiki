@@ -144,8 +144,26 @@ Eu, como **desenvolvedor**, desejo realizar testes de aceitação, para garantir
 
 **Responsáveis:** Lucas, Romeu
 
----
+-------
 
+
+**US02** - Editar usuário
+
+Eu, como **administrador**, desejo editar usuários para atualizar e corrigir dados dos coordenadores e administradores.
+
+#### Critérios de aceitação
+
+- Todos os dados devem estar preenchidos para que a atualização possa ser concluída.
+- Deve haver a verificação de email válido.
+- Deve haver a verificação de senha válida.
+- Deve haver a verificação de matricula válida.
+- Após o preenchimento de todos os dados a atualização poderá ser concluída apertando-se o botão editar.
+
+**Pontos:** 5
+
+**Responsáveis:** Arthur, Mariana
+
+---
 ### Histórias não contabilizadas
 
 **US38** - Refatorar Teste de Validar Campos
@@ -166,7 +184,7 @@ Eu como **desenvolvedor**, desejo refatorar os testes de validar os campos de ca
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 0 |
+| Planejados | 5 |
 | Dívida Técnica | 21 |
 | Adicionados | 0 |
-| **TOTAL** | **21** |
+| **TOTAL** | **26** |
