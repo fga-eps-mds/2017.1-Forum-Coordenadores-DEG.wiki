@@ -43,4 +43,16 @@ Quadro de Conhecimento inicial:
 
 ## 2.1 Métricas
 
+Para a realização e análise das métricas, relacionadas à qualidade do código, foi utilizada a ferramenta de análise estática nativa do Visual Studio. A ferramenta, dentre outras métricas, analisa:
+
+* Complexidade Ciclomática: Calcula o número de diferentes caminhos de código no fluxo do programa, quanto maior esse número pior é para se obter uma boa cobertura de código e consequentemente uma boa manutenibilidade. Para o nosso caso utilizaremos o número total calculado para que este possa ser comparado aos números de cada classe do projeto.
+
+* Acoplamento da Classe: Calcula a quantidade de dependência que uma classe tem com a outra, quanto maior a dependência, mais difícil eh o desacoplamento e, consequentemente, a manutençao.
+
+* Linhas de Código: Indica o número de linhas no código em cada método que está sendo utilizado, com essa métrica pode-se analisar os métodos que estão fazendo muito trabalho para que os mesmo possam ser divididos.
+
+As métricas serão apresentadas conforme a imagem a baixo:
+
+[![](imagens/metrica-cadastrar-usuario.jpg)](imagens/metrica-cadastrar-usuario.jpg)
+
 # 3. EVM
