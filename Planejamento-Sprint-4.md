@@ -90,13 +90,13 @@ Eu, como **desenvolvedor**, desejo **alterar a API** para que os **formulários 
 
 **US40** - Notificar Usuário
 
-Eu, como **usuário**, desejo **receber notificação** a respeito do próximo fórum, para **me manter informado a respeito das datas de ocorrência** dos mesmos.
+Eu, como **usuário**, desejo **receber notificação** a respeito do próximo fórum, para **me manter informado a respeito das datas de ocorrência** dos mesmos e tratando-se a respeito dos formulários desejo ser notificado quando forem alterados/criados.
 
 #### Critérios de aceitação
 
-- 
-- 
-- 
+- A funcionalidade deve notificar o usuário quando um novo fórum for criado;
+- A funcionalidade deve notificar o usuário quando um novo formulário for criado/alterado;
+- A funcionalidade deve ser clicável levando o usuário para a respectiva tela. 
 
 **Pontos:** 13
 
@@ -108,8 +108,9 @@ Eu, como **usuário**, desejo **receber notificação** a respeito do próximo f
 Eu, como **administrador**, desejo **listar formulários existentes** para ter o **controle de todos os formulários do sistema**.    
 
 #### Critérios de aceitação
-- 
-- 
+- Todos os formulários existentes no sistema devem aparecer nesta tela;
+- Em cada item da lista, deve existir o título do formulário e uma opção para ver os detalhes do formulário correspondente;
+- O opção para ver os detalhes leva a uma tela com mais informações para o formulário correspondente.
 
 **Pontos:** 1
 
