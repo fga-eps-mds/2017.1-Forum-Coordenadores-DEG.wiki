@@ -90,7 +90,7 @@ Eu, como **desenvolvedor**, desejo **alterar a API** para que os **formulários 
 
 **US40** - Notificar Usuário
 
-Eu, como **usuário**, desejo **receber notificação** a respeito do próximo fórum, para **me manter informado a respeito das datas de ocorrência** dos mesmos e tratando-se a respeito dos formulários desejo ser notificado quando forem alterados/criados.
+<p align="justify">Eu, como <b>usuário</b>, desejo <b>receber notificação</b> a respeito do próximo fórum, para <b>me manter informado a respeito das datas de ocorrência</b> dos mesmos e tratando-se a respeito dos formulários desejo ser notificado quando forem alterados/criados.</p>
 
 #### Critérios de aceitação
 
