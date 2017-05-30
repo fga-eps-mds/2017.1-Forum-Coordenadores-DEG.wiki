@@ -19,7 +19,7 @@
 
 <p align="justify">De acordo com os rituais do Scrum, existe a Retrospectiva de Sprint. Nela a equipe pode definir o que deve ser discutido com a finalidade de melhorar algo que possa estar sendo um empecilho. A equipe então decidir por discutir os pontos positivos ou "Bom", pontos negativos ou "Ruim" e pontos "A melhorar". Esse ritual é feito anonimamente, e cada tópico é aberto para discussão para a equipe acordar ou desacordar sobre o que foi proposto. Essa discussão permite definir o que a equipe está de acordo, considerando esses três pontos, para melhorar tanto a qualidade da equipe quanto o relacionamento dos membros. Segue um exemplo de Quadro de Retrospectiva:</P>
 
-<img src="https://cloud.githubusercontent.com/assets/17709034/26566045/78537494-44c6-11e7-8663-a16bff9cf398.png" width="800" height="320"/>
+<img src="https://cloud.githubusercontent.com/assets/17709034/26566045/78537494-44c6-11e7-8663-a16bff9cf398.png" width="800" height="280"/>
 
 ## 1.4 Quadro de Conhecimento
 
