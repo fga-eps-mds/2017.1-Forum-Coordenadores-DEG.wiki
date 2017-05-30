@@ -65,4 +65,4 @@
 
 ## 6. Quadro de Conhecimento
 
-![Conhecimento](http://i.imgur.com/s6bstTC.png)
+![quadro conhecimento sprint 3](https://cloud.githubusercontent.com/assets/17709034/26565044/1dcd25ae-44be-11e7-8f0d-cb7d6e45419b.png)
