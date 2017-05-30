@@ -71,7 +71,7 @@ Eu, como **administrador**, desejo **visualizar formulário** para **ter acesso 
 
 **Pontos:** 3
 
-**Responsáveis:** Vitor Bertulucci, Felipe
+**Responsáveis:** Vitor Bertulucci, Felipe, Arthur
 
 -------
 **US39** - Remover Relacionamento Forum-Formulário
