@@ -36,6 +36,7 @@
 
 ## 3. Pareamento    
 
+![quadro pareamento sprint 4](https://cloud.githubusercontent.com/assets/17709034/26565236/c896dc40-44bf-11e7-8a26-19f5e7c4588e.png)
 
 ## 4. _Sprint_ Backlog   
 
