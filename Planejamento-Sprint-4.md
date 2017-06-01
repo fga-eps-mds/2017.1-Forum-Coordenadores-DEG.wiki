@@ -115,15 +115,28 @@ Eu, como **administrador**, desejo **listar formulários existentes** para ter o
 
 **Pontos:** 1
 
-**Responsáveis:** Clarissa, Breno
+**Responsáveis:** Clarissa, Breno    
 
 -------
+
+**US43** - Data de Vencimento de um Formulário
+
+Eu, como **desenvolvedor**, desejo **alterar a API** para que **formulários criados tenham data de vencimento**.
+
+### Critérios de aceitação
+- A aplicação deve permitir a criação de formulários com data de vencimento.   
+
+**Pontos:** 3
+
+**Responsáveis:** Arthur, Mariana, Danilo.   
+
+---
 
 ## 5. Pontuação da _Sprint_  
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 20 |
+| Planejados | 23 |
 | Dívida Técnica | 3 |
 | Adicionados | 0 |
-| **TOTAL** | **23** |  
+| **TOTAL** | **26** |  
