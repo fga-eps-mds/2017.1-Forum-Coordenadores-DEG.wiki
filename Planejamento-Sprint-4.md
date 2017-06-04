@@ -44,15 +44,48 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 -------
 
-**US08** - Remover Fórum _(dívida técnica)_
+**US04** - Remover Usuário _(dívida técnica)_
 
-Eu, como **administrador**, desejo **remover fórum** para **cancelar possível fórum**.
+Eu, como **administrador**, desejo **remover um usuário do sistema** para **desvinculá-lo do contexto do aplicativo**.
 
 #### Critérios de aceitação
 
-- Na página de detalhes do fórum, exibir o botão de 'deletar';
-- Ao clicar no botão deletar forum, exibir mensagem de alerta pedindo a confirmação;
-- Ao deletar um fórum, retornar à lista de fóruns existentes.    
+- Ao exibir os detalhes de um usuário da lista, exibir o botão de "remover";
+- Botão "remover" exclui todas as informações desse usuário da base de dados,
+- Botão "voltar", leva à lista de todos os usuários cadastrados.
+ 
+
+**Pontos:** 2
+
+**Responsáveis:** Vitor Bertulucci, Arthur
+
+-------
+
+**US05** - Visualizar informações de usuário _(dívida técnica)_
+
+Eu, como **administrador**, desejo **visualizar um usuário do sistema** para **ter acesso às informações detalhadas** do mesmo.  
+
+#### Critérios de aceitação
+
+- Ao clicar em um usuário específico cadastrado, uma nova página abrirá exibindo os dados à ele relacionados, de forma detalhada.
+- Tipos de usuário devem ser diferenciados (Administrador, Coordenador)
+- Botão "voltar", leva à lista de todos os usuários cadastrados.     
+
+**Pontos:** 3
+
+**Responsáveis:** Vitor Bertulucci, Arthur
+
+-------
+
+**US08** - Remover Fórum _(dívida técnica)_    
+
+Eu, como **administrador**, desejo **remover fórum** para **cancelar possível fórum**.    
+
+#### Critérios de aceitação
+
+- Na página de detalhes do fórum, exibir o botão de 'deletar';   
+- Ao clicar no botão deletar forum, exibir mensagem de alerta pedindo a confirmação;   
+- Ao deletar um fórum, retornar à lista de fóruns existentes.     
 
 **Pontos:** 3
 
@@ -69,7 +102,7 @@ Eu, como **administrador**, desejo **visualizar formulário** para **ter acesso 
 - Controlar acesso às opções de editar e remover para administrador;
 - Botão de submeter formulário no final de todas as questões.
 
-**Pontos:** 3
+**Pontos:** 8
 
 **Responsáveis:** Vitor Bertulucci, Felipe, Arthur
 
@@ -119,7 +152,7 @@ Eu, como **administrador**, desejo **listar formulários existentes** para ter o
 
 -------
 
-**US43** - Data de Vencimento de um Formulário
+**US43** - Data de Vencimento de um Formulário _(adicionado)_
 
 Eu, como **desenvolvedor**, desejo **alterar a API** para que **formulários criados tenham data de vencimento**.
 
@@ -128,7 +161,7 @@ Eu, como **desenvolvedor**, desejo **alterar a API** para que **formulários cri
 
 **Pontos:** 3
 
-**Responsáveis:** Arthur, Mariana, Danilo.   
+**Responsáveis:** Arthur, Mariana, Danilo   
 
 ---
 
@@ -136,7 +169,7 @@ Eu, como **desenvolvedor**, desejo **alterar a API** para que **formulários cri
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 23 |
-| Dívida Técnica | 3 |
-| Adicionados | 0 |
-| **TOTAL** | **26** |  
+| Planejados | 25 |
+| Dívida Técnica | 8 |
+| Adicionados | 3 |
+| **TOTAL** | **39** |  
