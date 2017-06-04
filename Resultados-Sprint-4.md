@@ -7,21 +7,21 @@
 
 ### 2.1 Backlog da Sprint
 
-| US | História | Status | Pontos
+| US | História | Pontos | Status
 |:-----: | ------- | :----: | :----:
-| US08 | Eu, como **administrador**, desejo **remover fórum** para **cancelar possível fórum**. | :white_check_mark: |3 |
-| US11 | <p align="justify">Eu, como <b>administrador</b>, desejo <b>visualizar formulário</b> para <b>ter acesso às informações detalhadas do formulário</b> específico. | :white_check_mark: |8 |
-| US39 | <p align="justify">Eu, como <b>desenvolvedor</b>, desejo <b>alterar a API</b> para que os <b>formulários possam ser criados sem a necessidade do fórum</b>.</p> |:white_check_mark:|3|
-| US40 | <p align="justify">Eu, como <b>usuário</b>, desejo <b>receber notificação</b> a respeito do próximo fórum, para <b>me manter informado a respeito das datas de ocorrência</b> dos mesmos e tratando-se a respeito dos formulários desejo ser notificado quando forem alterados/criados.</p> | :x: |13|
-| US42 | <p align="justify">Eu, como <b>administrador</b>, desejo <b>listar formulários existentes</b> para ter o <b>controle de todos os formulários do sistema</b>.</p> | :white_check_mark: | 1|   
+| US08 | Eu, como **administrador**, desejo **remover fórum** para **cancelar possível fórum**. |3|:white_check_mark: |
+| US11 | <p align="justify">Eu, como <b>administrador</b>, desejo <b>visualizar formulário</b> para <b>ter acesso às informações detalhadas do formulário</b> específico. | 8 |:white_check_mark: |
+| US39 | <p align="justify">Eu, como <b>desenvolvedor</b>, desejo <b>alterar a API</b> para que os <b>formulários possam ser criados sem a necessidade do fórum</b>.</p> |3|:white_check_mark:|
+| US40 | <p align="justify">Eu, como <b>usuário</b>, desejo <b>receber notificação</b> a respeito do próximo fórum, para <b>me manter informado a respeito das datas de ocorrência</b> dos mesmos e tratando-se a respeito dos formulários desejo ser notificado quando forem alterados/criados.</p> |13|:x:|
+| US42 | <p align="justify">Eu, como <b>administrador</b>, desejo <b>listar formulários existentes</b> para ter o <b>controle de todos os formulários do sistema</b>.</p> | 1|:white_check_mark: |   
 
 #### 2.2 Dívidas Técnicas Quitadas
 
-| US | História | Status |
+| US | História | Pontos |
 |:-----:| ------- | :----: |
-| US04 |Eu, como **administrador**, desejo **remover um usuário do sistema** para **desvinculá-lo do contexto do aplicativo**.|:white_check_mark: |
-| US05 |Eu, como **administrador**, desejo **visualizar um usuário do sistema** para **ter acesso às informações detalhadas** do mesmo.|:white_check_mark: |
-| US08 |Eu, como **administrador**, desejo **remover fórum** para **cancelar possível fórum**. |:white_check_mark: |
+| US04 |Eu, como **administrador**, desejo **remover um usuário do sistema** para **desvinculá-lo do contexto do aplicativo**.|2 |
+| US05 |Eu, como **administrador**, desejo **visualizar um usuário do sistema** para **ter acesso às informações detalhadas** do mesmo.|3|
+| US08 |Eu, como **administrador**, desejo **remover fórum** para **cancelar possível fórum**. |3|
 
 
 #### 2.3 Histórias Acrescentadas
@@ -77,9 +77,9 @@
 
 ------------
 
-## 6. Quadro de Conhecimento
+## 6. Quadro de Conhecimento    
 
-![quadro conhecimento sprint 4]
+![quadro conhecimento sprint 4]()
 
 ## 7. Registros de Presença nas _Dailies_    
 | Nome  | Domingo |Segunda Feira | Terça Feira | Quarta Feira | Quinta Feira | Sexta Feira |     
