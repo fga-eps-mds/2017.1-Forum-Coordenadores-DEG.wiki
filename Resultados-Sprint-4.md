@@ -1,5 +1,9 @@
 ## 1. Relato da _Sprint_
 
+<p align="justify">&emsp;&emsp;De uma forma geral, a <i>Sprint</i> 4 foi realizada com êxito. No decorrer da <i>sprint</i>, foi necessário um ajuste nas histórias escolhidas, pois uma delas, (Remover Formulário) dependia de outra que estaria sendo concebida na mesma <i>sprint</i> (Visualizar Formulário). Os testes de aceitação deixaram de ser um problema para a equipe na <i>sprint</i> 3, e várias dívidas técnicas que dependiam de testes de aceitação puderam ser quitadas.
+<p align="justify">&emsp;&emsp;Uma história não foi concluída (Enviar Notificação), entretanto, a equipe conseguiu concluir as demais histórias planejadas, e também as histórias adicionadas para a <i>sprint</i>, e diminuir consideravelmente a dívida técnica que a equipe acumulou por histórias entregues sem testes de aceitação, pois de acordo com a política de Gerência de Configuração, histórias só serão aceitas com testes.
+<p align="justify">&emsp;&emsp;A dificuldade em concluir 100% do planejado se deve ao fato de que o envio de notificações possui nível técnico e de complexidade altos, e requer mais tempo e pesquisa por parte do time de desenvolvimento para ser concluído.</p>
+<p align="justify">&emsp;&emsp; Nessa <i>sprint</i>, diversas dívidas técnicas remanescentes de <i>sprints</i> passadas foram quitadas. Foram integralizadas 3 histórias de usuário e uma história técnica. Uma história técnica foi acrescentada e implementada no meio da <i>sprint</i>. Assim, foram integralizados 12 pontos planejados, 3 pontos adicionados, e 8 pontos de dívidas passadas, deixando 13 pontos planejados sem integralizar.</p>
 
 ------------
 
