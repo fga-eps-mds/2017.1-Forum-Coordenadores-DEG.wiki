@@ -26,9 +26,9 @@
 
 #### 2.3 Histórias Acrescentadas
 
-| US | História | Pontuação | Status |
-|:----:| ------- | :----: | :----: |
-|US43 | <p align="justify">Eu, como <b>desenvolvedor</b>, desejo <b>alterar a API</b> para que <b>formulários criados tenham data de vencimento</b>.</p>| 3 | :white_check_mark: |
+| US | História | Pontuação |
+|:----:| ------- | :----: |
+|US43 | <p align="justify">Eu, como <b>desenvolvedor</b>, desejo <b>alterar a API</b> para que <b>formulários criados tenham data de vencimento</b>.</p>| 3 |
 
 ### 2.3 Pontuação Final
 
