@@ -2,11 +2,11 @@
 
 <p align="justify">&emsp;&emsp;De uma forma geral, a <i>Sprint</i> 1 foi realizada com certo êxito. Foram planejadas 8 histórias de usuário, sendo totalizado 27 pontos planejados.
 
-&emsp;&emsp;Ao decorrer da <i>Sprint</i> foram integralizadas 5 histórias de usuário, deixando 3 história de divida técnica para as próximas sprints. Sendo assim foram integralizados 19 pontos planejados, deixando 9 pontos planejados sem integralizar.
+<p align="justify">&emsp;&emsp;Ao decorrer da <i>Sprint</i> foram integralizadas 5 histórias de usuário, deixando 3 história de divida técnica para as próximas sprints. Sendo assim foram integralizados 19 pontos planejados, deixando 9 pontos planejados sem integralizar.
 
-&emsp;&emsp;A dívida técnica se deu pela política adotada de Gerência de Configuração, onde não é aceito um Pull Request (história de usuário) sem testes. Sendo assim, a história por mais completa que estivesse, porém sem testes, não agregou valor para a aplicação.
+<p align="justify">&emsp;&emsp;A dívida técnica se deu pela política adotada de Gerência de Configuração, onde não é aceito um Pull Request (história de usuário) sem testes. Sendo assim, a história por mais completa que estivesse, porém sem testes, não agregou valor para a aplicação.
 
-&emsp;&emsp;Um fator que dificultou o sucesso total foi o início tardio das implementações das tarefas propostas.</p>
+<p align="justify">&emsp;&emsp;Um fator que dificultou o sucesso total foi o início tardio das implementações das tarefas propostas.</p>
 
 ------------
 
@@ -82,4 +82,4 @@
 
 ## 7. Erratas (27/05/2017)
 
-Analisando em retrospectiva os resultados da Sprint 1, foi constatado que algumas histórias dadas por completas (**US 05, US 04, US 08**), estavam sem teste, portanto foram computadas como completas erroneamente. Sendo assim, corrigimos os resultados da Sprint 1 para corresponder com a realidade, resultando assim em uma **dívida de 8 pontos**, totalizando **10 pontos** de dívida técnica e um **velocity de 19.75**.
+<p align="justify">Analisando em retrospectiva os resultados da <i>Sprint</i> 1, foi constatado que algumas histórias dadas por completas (<b>US 05, US 04, US 08</b>), estavam sem teste, portanto foram computadas como completas erroneamente. Sendo assim, corrigimos os resultados da <i>Sprint</i> 1 para corresponder com a realidade, resultando assim em uma <b>dívida de 8 pontos</b>, totalizando <b>10 pontos</b> de dívida técnica e um <b>velocity de 19.75</b>.</p>

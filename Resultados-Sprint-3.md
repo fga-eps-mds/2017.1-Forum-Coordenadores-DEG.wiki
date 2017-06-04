@@ -1,8 +1,8 @@
 ## 1. Relato da _Sprint_
 
-<p align="justify">De uma forma geral, a <i>Sprint</i> 3 foi realizada com êxito. No decorrer da <i>Sprint</i>, viu-se que duas das histórias da mesma não poderiam ser finalizadas, visto que dependia da realização de uma outra história pertencente à mesma Sprint, e por isso precisou de um replanejamento. Essa dependência foi por conta da dificuldade que a equipe teve, desde a Release 1, de realizar testes de aceitação, o que foi sanado nessa Sprint 3. </p>
-<p align="justify">Apesar disso, a equipe conseguiu concluir as demais histórias planejadas, e também as histórias adicionadas para a Sprint, e diminuir bastante a dívida técnica que a equipe acumulou por conta dos erros cometidos e já explicados em outras Sprints.</p>
-<p align="justify">A dificuldade em concluir 100% do planejado se deve ao fato de que a dívida de testes de aceitação impediu que a equipe pudesse finalizar as dívidas das histórias que não foram concluidas, visto que o que faltava das mesmas era o próprio teste de aceitação.</p>
+<p align="justify">&emsp;&emsp;De uma forma geral, a <i>Sprint</i> 3 foi realizada com êxito. No decorrer da <i>Sprint</i>, viu-se que duas das histórias da mesma não poderiam ser finalizadas, visto que dependia da realização de uma outra história pertencente à mesma Sprint, e por isso precisou de um replanejamento. Essa dependência foi por conta da dificuldade que a equipe teve, desde a Release 1, de realizar testes de aceitação, o que foi sanado nessa Sprint 3. </p>
+<p align="justify">&emsp;&emsp;Apesar disso, a equipe conseguiu concluir as demais histórias planejadas, e também as histórias adicionadas para a Sprint, e diminuir bastante a dívida técnica que a equipe acumulou por conta dos erros cometidos e já explicados em outras Sprints.</p>
+<p align="justify">&emsp;&emsp;A dificuldade em concluir 100% do planejado se deve ao fato de que a dívida de testes de aceitação impediu que a equipe pudesse finalizar as dívidas das histórias que não foram concluidas, visto que o que faltava das mesmas era o próprio teste de aceitação.</p>
 
 ------------
 
