@@ -138,6 +138,6 @@ Eu, como **desenvolvedor**, desejo **alterar a API** para que **formulários cri
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
 | Planejados | 25 |
-| Dívida Técnica | 8 |
+| Dívida Técnica | 3 |
 | Adicionados | 3 |
-| **TOTAL** | **36** |  
+| **TOTAL** | **31** |  
