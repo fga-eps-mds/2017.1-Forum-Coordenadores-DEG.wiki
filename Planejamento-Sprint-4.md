@@ -40,41 +40,7 @@
 
 ## 4. _Sprint_ Backlog   
 
-A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/5)
-
--------
-
-**US04** - Remover Usuário _(dívida técnica)_
-
-Eu, como **administrador**, desejo **remover um usuário do sistema** para **desvinculá-lo do contexto do aplicativo**.
-
-#### Critérios de aceitação
-
-- Ao exibir os detalhes de um usuário da lista, exibir o botão de "remover";
-- Botão "remover" exclui todas as informações desse usuário da base de dados,
-- Botão "voltar", leva à lista de todos os usuários cadastrados.
- 
-
-**Pontos:** 2
-
-**Responsáveis:** Vitor Bertulucci, Arthur
-
--------
-
-**US05** - Visualizar informações de usuário _(dívida técnica)_
-
-Eu, como **administrador**, desejo **visualizar um usuário do sistema** para **ter acesso às informações detalhadas** do mesmo.  
-
-#### Critérios de aceitação
-
-- Ao clicar em um usuário específico cadastrado, uma nova página abrirá exibindo os dados à ele relacionados, de forma detalhada.
-- Tipos de usuário devem ser diferenciados (Administrador, Coordenador)
-- Botão "voltar", leva à lista de todos os usuários cadastrados.     
-
-**Pontos:** 3
-
-**Responsáveis:** Vitor Bertulucci, Arthur
-
+A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/5)     
 -------
 
 **US08** - Remover Fórum _(dívida técnica)_    
