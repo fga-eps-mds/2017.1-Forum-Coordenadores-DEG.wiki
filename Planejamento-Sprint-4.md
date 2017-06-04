@@ -40,7 +40,8 @@
 
 ## 4. _Sprint_ Backlog   
 
-A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/5)     
+A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/5)  
+     
 -------
 
 **US08** - Remover Fórum _(dívida técnica)_    
