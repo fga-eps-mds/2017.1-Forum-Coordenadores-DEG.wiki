@@ -149,7 +149,7 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 27 |
-| Dívida Técnica | 0 |
+| Planejados | 17 |
+| Dívida Técnica | 10 |
 | Adicionados | 0 |
 | **TOTAL** |**27** |
