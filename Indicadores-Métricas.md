@@ -55,10 +55,4 @@ As métricas serão apresentadas conforme a imagem a baixo:
 
 [![](imagens/metrica-example.png)](imagens/metrica-example.png)
 
-## 2.2 Análise
-
-A análise das métricas é dada da seguinte forma:
-
-* **Complexidade Ciclomática:** A análise se dá
-
 # 3. EVM
