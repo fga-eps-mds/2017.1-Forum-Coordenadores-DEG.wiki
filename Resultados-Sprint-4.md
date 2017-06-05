@@ -44,7 +44,7 @@
 
 ## 3. _Burndown Chart_
 
-![Burndown Sprint 4]()
+![Burndown Sprint 4](imagens/Burndown-Sprint4.png)
 
 ------------
 
