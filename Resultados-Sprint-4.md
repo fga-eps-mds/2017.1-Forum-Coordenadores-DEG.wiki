@@ -59,7 +59,7 @@
 
 | Pontos Positivos | Pontos Negativos | Pontos à Melhorar |
 | :--------------: | :--------------: | :----------------: |			
-| Scrum Master e Product Owner         | Deixar trabalho pra reunião            | Alguns membros do grupo não levam a metodologia à sério |
+| Scrum Master (Mariana) e Product Owner (Clarissa)  | Deixar trabalho pra reunião            | Alguns membros do grupo não levam a metodologia à sério |
 | PR's aceitos com testes de aceitação | Pontualidade                           |Dívidas pendentes  |
 | Comunicação de notícias importantes  | Disponibilidade                        | Wiki***    |
 | Decisão do local das reuniões        | Falta de disposição no final do semestre | Métricas                    |
