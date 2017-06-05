@@ -44,7 +44,7 @@
 
 ## 3. _Burndown Chart_
 
-![bd 4](https://cloud.githubusercontent.com/assets/17709034/26784287/3b18c464-49d3-11e7-8310-e7684840a3c7.png)
+![bd 4](imagens/Burndown-Sprint4.png)
 
 
 ------------
