@@ -51,7 +51,7 @@
 
 ## 4. Velocity
 
-![Velocity Sprint 4]()
+![Velocity Sprint 4](imagens/Velocity-Sprint4.png)
 
 ------------
 

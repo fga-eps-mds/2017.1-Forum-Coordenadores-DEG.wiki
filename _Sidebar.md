@@ -31,7 +31,7 @@
 ### Sprint 4
 
 * [:white_check_mark: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-4)
-* [:wrench: Resultados](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Resultados-Sprint-4)
+* [:white_check_mark: Resultados](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Resultados-Sprint-4)
 
 # _Release_ 1
 
