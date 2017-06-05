@@ -83,7 +83,7 @@
 
 ## 6. Quadro de Conhecimento    
 
-![quadro conhecimento sprint 4]()
+![quadro conhecimento sprint 4](https://cloud.githubusercontent.com/assets/17709034/26766748/fd72de7a-496d-11e7-84cc-fa73b7384740.png)
 
 ## 7. Registros de Presença nas _Dailies_    
 | Nome  | Domingo |Segunda Feira | Terça Feira | Quarta Feira | Quinta Feira | Sexta Feira |     
