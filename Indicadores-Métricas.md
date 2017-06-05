@@ -45,14 +45,20 @@ Quadro de Conhecimento inicial:
 
 Para a realização e análise das métricas, relacionadas à qualidade do código, foi utilizada a ferramenta de análise estática nativa do Visual Studio. A ferramenta, dentre outras métricas, analisa:
 
-* Complexidade Ciclomática: Calcula o número de diferentes caminhos de código no fluxo do programa, quanto maior esse número pior é para se obter uma boa cobertura de código e consequentemente uma boa manutenibilidade. Para o nosso caso utilizaremos o número total calculado para que este possa ser comparado aos números de cada classe do projeto.
+* **Complexidade Ciclomática:** Calcula o número de diferentes caminhos de código no fluxo do programa, quanto maior esse número pior é para se obter uma boa cobertura de código e consequentemente uma boa manutenibilidade. Para o nosso caso utilizaremos o número total calculado para que este possa ser comparado aos números de cada classe do projeto.
 
-* Acoplamento da Classe: Calcula a quantidade de dependência que uma classe tem com a outra, quanto maior a dependência, mais difícil eh o desacoplamento e, consequentemente, a manutençao.
+* **Acoplamento da Classe:** Calcula a quantidade de referências que uma classe é chamada, quanto maior a dependência, mais difícil eh o desacoplamento e, consequentemente, a manutenção. Classes com um bom índice de acoplamento possuem no **máximo** 30 referências.
 
-* Linhas de Código: Indica o número de linhas no código em cada método que está sendo utilizado, com essa métrica pode-se analisar os métodos que estão fazendo muito trabalho para que os mesmo possam ser divididos.
+* **Linhas de Código:** Indica o número de linhas no código que estão sendo executadas em cada método que está sendo utilizado, com essa métrica pode-se analisar os métodos que estão fazendo muito trabalho para que os mesmo possam ser divididos. Métodos com um bom índice de linhas de código possuem no **máximo** 20 linhas sendo executadas.
 
 As métricas serão apresentadas conforme a imagem a baixo:
 
 [![](imagens/metrica-example.png)](imagens/metrica-example.png)
+
+## 2.2 Análise
+
+A análise das métricas é dada da seguinte forma:
+
+* **Complexidade Ciclomática:** A análise se dá
 
 # 3. EVM
