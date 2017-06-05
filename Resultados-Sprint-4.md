@@ -66,7 +66,7 @@
 | Teste de aceitação                   | Conhecimento                            | Deploy                 |
 | API testada                          | Pareamento                              | Foco                            |
 | Comunicação da equipe                | Planejamento                            | Disponibilidade de iPhone             |
-| Comunicaçao com o cliente            | PR aceito antes da reunião              | Problemas com o ambiente                      |
+| Comunicação com o cliente            | PR aceito antes da reunião              | Problemas com o ambiente                      |
 | Cobertura de testes                  | Dificuldade de hospedar o banco de dados pelo cliente(CPD)   | Conhecimento não disseminado                    |
 | Integrantes dispostos a ajudar       | Capacidade técnica                      | Priorização das histórias |
 |                                      | Participação de membros em GPP          | Daily |
