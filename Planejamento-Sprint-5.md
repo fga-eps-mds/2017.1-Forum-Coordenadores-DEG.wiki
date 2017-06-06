@@ -64,8 +64,7 @@ Eu como **desenvolvedor** desejo **aumentar a cobertura de teste**, para **garan
 
 #### Critérios de aceitação
 
-- A cobertura de testes do projeto tem que ser igual ou superior a 90%;
-- Refatorar testes para que fiquem mais inteligíveis.  
+- A cobertura de testes do projeto tem que ser igual ou superior a 90%.  
 
 **Pontos:** 3
 
