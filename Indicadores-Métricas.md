@@ -55,4 +55,10 @@ As métricas serão apresentadas conforme a imagem a baixo:
 
 [![](imagens/metrica-example.png)](imagens/metrica-example.png)
 
+## 2.2 Análise das métricas
+
+A análise será analizada de acordo com a tabela abaixo:
+
+[![]()]()
+
 # 3. EVM
