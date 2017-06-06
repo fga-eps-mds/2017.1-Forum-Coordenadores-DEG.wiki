@@ -29,7 +29,7 @@
 
 ## 3. Tamanho da _Sprint_  
 
-| Data de Início | 27/05/2017 |
+| Data de Início | 28/05/2017 |
 |:--|:--:|
 | **Data de Término** | **03/06/2017** |
 | **Duração** | **7 dias** |
