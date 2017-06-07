@@ -40,6 +40,7 @@
 ## 4.1 Objetivos Estratégicos
 
 ### O.1 - Qualidade do Código
+
 <p align="justify">Analizar a qualidade do código nesse projeto - não mais importante do que em outros projeto - é uma métrica essencial por se tratar de um projeto a ser desenvolvido no semestre e continuado por pessoas, talvez, diferentes das que iniciaram o mesmo. Com isso, a garantia de um código de qualidade e auto explicativo permite que os desenvolvedores que irão fazer melhorias no projeto possam entender o que foi implementado a fim de garantir que a manutenibilidade seja facilitada.</p>
 
 | **Analisar** | **Com o propósito de** | **Com respeito** | **Sobre o ponto de vista** | **Contexto** |
@@ -54,17 +55,18 @@
 
 #### (G) Objetivo
 
-<p align="justify">Analisar o produto de software com o propósito de melhorar com respeito a qualidade do código sobre o ponto de vista dos membros do projeto no contexto do Fórum de Coordenadores DEG.<p/>
+<p align="justify">Analisar o produto de software com o propósito de melhorar com respeito a qualidade do código sobre o ponto de vista dos membros do projeto no contexto do Fórum de Coordenadores DEG.</p>
 
 #### (Q) Questões
 
-|  **ID**  | **Questão**                       |
-|------|-------------------------------|
+|  **ID**  | **Questão** |
+|------|-------|
 | O1Q1 | O código apresenta um bom índice de manutenibilidade/confiabilidade? |
 | O1Q2 | O código apresenta boas práticas de programação? |
 
 
 #### (M) Métricas
+
 <b> O1Q1M1 - Índice de Manutenibilidade</b>
 
 | **Objetivo da Medição** | Calcula um valor de índice que representa a facilidade relativa de manter o código |
@@ -159,6 +161,3 @@
 | **Coleta** | **Responsável​:** Cliente<br/> **Periodicidade ou Evento​:** Na reunião de avaliação da sprint<br/> **Procedimentos​:** Solicitando a resposta por meio de um questionário, com questões definidas<br/> **Armazenamento:** ​Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. |
 | **Análise** | **Responsável​:** Lucas Rufino <br/> **Procedimentos​:** Analisar dados preenchidos no questionário, e avaliar quais questões tiveram menor e maior satisfação, a fim de saber quais quesitos do software estão mais fracos e quais estão mais fortes em relação à percepção do cliente. |
 | **Meta** | **Limites de Especificação:** <br/>**- Inferior:​** Satisfeito<br/> **- Superior:** ​NA<br/>**Limites de Controle:**<br/>**- Inferior:** ​NA<br/>**-  Superior:** ​Pouco Satisfeito |
-
-
-

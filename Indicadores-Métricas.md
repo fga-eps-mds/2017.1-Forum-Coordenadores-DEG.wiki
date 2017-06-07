@@ -59,6 +59,15 @@ As métricas serão apresentadas conforme a imagem a baixo:
 
 A análise será analizada de acordo com a tabela abaixo:
 
-[![]()]()
+[![](imagens/complexidade.png)](imagens/complexidade.png)
+
+**Legenda:** <br>
+**Xn-1** = Número coletado da sprint anterior <br>
+**Xn** = Número coletado da sprint atual <br>
+**(+20)** = Números acima de 20
+
+[![](imagens/acoplamento.png)](imagens/acoplamento.png)
+
+[![](imagens/linhas.png)](imagens/linhas.png)
 
 # 3. EVM
