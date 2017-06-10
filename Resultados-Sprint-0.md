@@ -28,8 +28,8 @@
 
 ### 2.3 Pontuação Final
 
-* __Pontuação Total:__ 19.5 Pontos Planejados + 3 Adicionais = 22.5 Pontos
-* __Pontos Concluídos:__ 20.5 Pontos
+* __Pontuação Total:__ 20 Pontos Planejados + 3 Adicionais = 23 Pontos
+* __Pontos Concluídos:__ 21 Pontos
 
 ------------
 
