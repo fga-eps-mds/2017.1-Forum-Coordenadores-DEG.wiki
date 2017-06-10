@@ -65,7 +65,7 @@ Devido a realocação de histórias, a Milestone da Sprint encontra-se na imagem
 - Todos os elementos das **views** devem estar corretamente identificados.
 - O teste de aceitação deve estar passando.
 
-**Pontos:** 0,5
+**Pontos:** 1
 
 **Responsáveis:** Breno e Romeu
 
@@ -142,7 +142,7 @@ Devido a realocação de histórias, a Milestone da Sprint encontra-se na imagem
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 14,5 |
+| Planejados | 15 |
 | Dívida Técnica | 5 |
 | Adicionados | 0 |
-| **TOTAL** |**19,5** |
+| **TOTAL** |**20** |
