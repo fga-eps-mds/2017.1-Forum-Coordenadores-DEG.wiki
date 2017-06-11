@@ -66,3 +66,21 @@
 ## 6. Quadro de Conhecimento
 
 ![quadro conhecimento sprint 3](https://cloud.githubusercontent.com/assets/17709034/26565044/1dcd25ae-44be-11e7-8f0d-cb7d6e45419b.png)
+
+## 7. Análise das Métricas
+
+[![](imagens/metricas/metricasSprint3.PNG)](imagens/metricas/metricasSprint3.PNG)
+[![](imagens/metricas/metricasSprint3-2.PNG)](imagens/metricas/metricasSprint3-2.PNG)
+[![](imagens/metricas/metricasSprint3a.PNG)](imagens/metricas/metricasSprint3a.PNG)
+[![](imagens/metricas/metricasSprint3b.PNG)](imagens/metricas/metricasSprint3b.PNG)
+[![](imagens/metricas/metricasSprint3c.PNG)](imagens/metricas/metricasSprint3c.PNG)
+[![](imagens/metricas/metricasSprint3d.PNG)](imagens/metricas/metricasSprint3d.PNG)
+[![](imagens/metricas/metricasSprint3e.PNG)](imagens/metricas/metricasSprint3e.PNG)
+[![](imagens/metricas/metricasSprint3f.PNG)](imagens/metricas/metricasSprint3f.PNG)
+[![](imagens/metricas/metricasSprint3g.PNG)](imagens/metricas/metricasSprint3g.PNG)
+[![](imagens/metricas/metricasSprint3h.PNG)](imagens/metricas/metricasSprint3h.PNG)
+[![](imagens/metricas/metricasSprint3i.PNG)](imagens/metricas/metricasSprint3i.PNG)
+[![](imagens/metricas/metricasSprint3j.PNG)](imagens/metricas/metricasSprint3j.PNG)
+[![](imagens/metricas/metricasSprint3k.PNG)](imagens/metricas/metricasSprint3k.PNG)
+[![](imagens/metricas/metricasSprint3l.PNG)](imagens/metricas/metricasSprint3l.PNG)
+[![](imagens/metricas/metricasSprint3m.PNG)](imagens/metricas/metricasSprint3m.PNG)
