@@ -83,9 +83,9 @@
 ## 7. Análise das Métricas
 
 [![](imagens/metricas/metricasSprint1.PNG)](imagens/metricas/metricasSprint1.PNG)
-[![](imagens/metricas/metricasSprint1a.png)](imagens/metricas/metricasSprint1a.png)
-[![](imagens/metricas/metricasSprint1b.png)](imagens/metricas/metricasSprint1b.png)
-[![](imagens/metricas/metricasSprint1c.png)](imagens/metricas/metricasSprint1c.png)
+[![](imagens/metricas/metricasSprint1a.PNG)](imagens/metricas/metricasSprint1a.PNG)
+[![](imagens/metricas/metricasSprint1b.PNG)](imagens/metricas/metricasSprint1b.PNG)
+[![](imagens/metricas/metricasSprint1c.PNG)](imagens/metricas/metricasSprint1c.PNG)
 
 ## 7. Erratas (27/05/2017)
 
