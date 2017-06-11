@@ -70,4 +70,8 @@ A análise será analizada de acordo com a tabela abaixo:
 
 [![](imagens/linhas.png)](imagens/linhas.png)
 
+Os números correspondente as margens de qualidade são baseados em padrões levantados de acordo com a documentação disponível no site oficial da Microsoft.
+
+https://msdn.microsoft.com/en-us/library/bb385914.aspx
+
 # 3. EVM
