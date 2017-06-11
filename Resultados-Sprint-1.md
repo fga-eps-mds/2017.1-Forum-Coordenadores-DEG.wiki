@@ -82,7 +82,7 @@
 
 ## 7. Análise das Métricas
 
-[![](imagens/metricas/metricasSprint1.png)](imagens/metricas/metricasSprint1.png)
+[![](imagens/metricas/metricasSprint1.PNG)](imagens/metricas/metricasSprint1.PNG)
 [![](imagens/metricas/metricasSprint1a.png)](imagens/metricas/metricasSprint1a.png)
 [![](imagens/metricas/metricasSprint1b.png)](imagens/metricas/metricasSprint1b.png)
 [![](imagens/metricas/metricasSprint1c.png)](imagens/metricas/metricasSprint1c.png)
