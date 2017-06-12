@@ -39,17 +39,17 @@
 ![quadro pareamento sprint 5](https://cloud.githubusercontent.com/assets/17709034/26810269/1312bf24-4a41-11e7-9ba2-6f1ab7ad97c4.png)
 
 # 5. Sprint Backlog
-A Milestone desta Sprint encontra-se neste [link]()
+A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/7)
 
 -------
 
-# US 16 - Gerar Resultados de Formulários
----
-### Descrição:
+**US 16** - Gerar Resultados de Formulários
+
+#### Descrição:
 
 Eu, como **administrador**, desejo que o sistema **gere os resultados dos formulários** para melhor **compreensão/análise das informações coletadas**.
 
-### Critérios de aceitação
+#### Critérios de aceitação
 -  A funcionalidade deve calcular a média de respostas de uma questão de múltipla escolha;
 -  A funcionalidade deve calcular a média de respostas de uma questão de resposta única.
 
@@ -58,27 +58,13 @@ Eu, como **administrador**, desejo que o sistema **gere os resultados dos formul
 **Responsáveis:** Romeu, Thiago
 
 -------
-# US 49 - Registrar resposta de formulário na API
----
-### Descrição:
-Eu, como **desenvolvedor**, desejo **registrar a resposta de um coordenador para um formulário**.
 
-### Critérios de aceitação
-- Conectar uma resposta de um coordenador ao formulário correspondente
-- Em um formulário ter a possibilidade de saber quais coordenadores responderam
+ **US 44** - Notificar Usuário (Android) (Dívida Técnica)
 
-**Pontos:** 8
-
-**Responsáveis:** Felipe, Danilo
-
--------
-
-# US 44 - Notificar Usuário (Android)
----
-### Descrição:
+#### Descrição:
 Eu, como **usuário**, desejo **receber notificações na plataforma Android a respeito de novos fóruns** para **me manter informado a respeito das datas de ocorrência dos mesmos**.
 
-### Critérios de aceitação
+#### Critérios de aceitação
 - A funcionalidade deverá receber os dados de quando ela deverá ser ativada da API
 - Deverá aparecer o push notification informando a criação de um novo fórum , e manter informado a respeito das datas de ocorrência.
 - Ao clicar na notificação, o usuário deverá ser levado à tela de confirmação do novo fórum.
@@ -88,48 +74,43 @@ Eu, como **usuário**, desejo **receber notificações na plataforma Android a r
 **Responsáveis:** Lucas Rufino, Vitor Falcão, Breno Mariz
 
 -------
-# US 47 - Refatorar telas do sistema
----
-### Descrição:
-Eu, como **desenvolvedor**, desejo **refatorar** as telas do software, para **melhorar a experiência do usuário**.
 
-### Critérios de aceitação
-- A página principal do administrador deve ter um hamburger icon que dá ao usuário acesso ao menu lateral
-- A tela dos detalhes do formulário precisará ter uma organização dos seus elementos coerente e agradável ao usuário
-- A tela de criação do formulário precisará ter uma organização dos seus elementos coerente e agradável ao usuário
-- Uma mensagem de confirmação de que um usuário foi excluído deve ser exibida
-- Uma mensagem de confirmação de que um fórum foi excluído deve ser exibida
-- Uma mensagem de confirmação de que um formulário foi criado deve ser exibida
-- Quando não houverem fóruns disponíveis, a página correspondente a lista de fóruns deve exibir um texto alertando o usuário de que não existem fóruns disponíveis
-- Quando não houverem formulários disponíveis, a página correspondente a lista de formulários deve exibir um texto alertando o usuário de que não existem formulários disponíveis
+**US 49** - Registrar resposta de formulário na API
 
-**Pontos:** 3
+#### Descrição:
+Eu, como **desenvolvedor**, desejo **registrar a resposta de um coordenador para um formulário**.
 
-**Responsáveis:** Clarissa, Vitor Bertulucci 
+#### Critérios de aceitação
+- Conectar uma resposta de um coordenador ao formulário correspondente
+- Em um formulário ter a possibilidade de saber quais coordenadores responderam
+
+**Pontos:** 8
+
+**Responsáveis:** Felipe, Danilo
 
 -------
 
+**Bug** - Atualização de listagem
 
-# Bug - Atualização de listagem
----
-### Descrição:
+#### Descrição:
 Quando deletado ou alterado algum item em alguma das listagens do aplicativo, o mesmo deverá ser capaz de recarregar a lista automaticamente.
 
-### Critérios de aceitação
+#### Critérios de aceitação
 - As listas deverão ser recarregadas automaticamente, sem a necessidade do usuário sair e entrar por uma segunda vez na mesma página 
  
 
 **Pontos:** 8
 
 **Responsáveis:** Romeu, Arthur
+
 -------
 
 # 6. Pontuação da Sprint
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 32 |
-| Dívida Técnica | 0 |
+| Planejados | 16 |
+| Dívida Técnica | 8 |
 | Adicionados | 0 |
-| **TOTAL** | **25** |
+| **TOTAL** | **24** |
 
