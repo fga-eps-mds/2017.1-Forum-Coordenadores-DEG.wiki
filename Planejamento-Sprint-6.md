@@ -53,9 +53,9 @@ Eu, como **administrador**, desejo que o sistema **gere os resultados dos formul
 -  A funcionalidade deve calcular a média de respostas de uma questão de múltipla escolha;
 -  A funcionalidade deve calcular a média de respostas de uma questão de resposta única.
 
-**Pontos:** 3
+**Pontos:** 8
 
-**Responsáveis:** Romeu, Thiago
+**Responsáveis:** Vitor Falcão, Mariana
 
 -------
 
@@ -71,7 +71,20 @@ Eu, como **usuário**, desejo **receber notificações na plataforma Android a r
 
 **Pontos** 8
 
-**Responsáveis:** Lucas Rufino, Vitor Falcão, Breno Mariz
+**Responsáveis:** Lucas Rufino, Breno Mariz, Vitor Bertulucci
+
+-------
+
+**US 48** - Acrescentar loading spinner
+
+#### Descrição:
+Eu, como **desenvolvedor**, desejo **acrescentar um loading spinner para todas as páginas que precisam de carregamento**.
+
+#### Critérios de aceitação
+
+**Pontos:** 5
+
+**Responsáveis:** Clarissa, Thiago.
 
 -------
 
@@ -90,7 +103,7 @@ Eu, como **desenvolvedor**, desejo **registrar a resposta de um coordenador para
 
 -------
 
-**Bug** - Atualização de listagem
+**US50** - Atualização de listagem
 
 #### Descrição:
 Quando deletado ou alterado algum item em alguma das listagens do aplicativo, o mesmo deverá ser capaz de recarregar a lista automaticamente.
@@ -99,7 +112,7 @@ Quando deletado ou alterado algum item em alguma das listagens do aplicativo, o 
 - As listas deverão ser recarregadas automaticamente, sem a necessidade do usuário sair e entrar por uma segunda vez na mesma página 
  
 
-**Pontos:** 8
+**Pontos:** 5
 
 **Responsáveis:** Romeu, Arthur
 
@@ -109,8 +122,8 @@ Quando deletado ou alterado algum item em alguma das listagens do aplicativo, o 
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 16 |
+| Planejados | 26 |
 | Dívida Técnica | 8 |
 | Adicionados | 0 |
-| **TOTAL** | **24** |
+| **TOTAL** | **34** |
 
