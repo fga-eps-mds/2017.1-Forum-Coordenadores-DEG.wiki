@@ -36,7 +36,7 @@
 
 # 4. Pareamento
 
-![quadro pareamento sprint 5](https://cloud.githubusercontent.com/assets/17709034/26810269/1312bf24-4a41-11e7-9ba2-6f1ab7ad97c4.png)
+![quadro pareamento sprint 5](https://user-images.githubusercontent.com/17709034/27087569-b90d4c92-502b-11e7-8dcc-27dd9a108f22.png)
 
 # 5. Sprint Backlog
 A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/milestone/7)
