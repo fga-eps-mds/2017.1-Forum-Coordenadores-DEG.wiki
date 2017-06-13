@@ -94,12 +94,13 @@ Eu, como **desenvolvedor**, desejo **refatorar as telas do software** para **mel
 
 #### Critérios de aceitação
 
--  A página principal do administrador deve ter um hamburger icon que dá ao usuário acesso ao menu lateral;
-- A tela dos detalhes do formulário precisará ter uma organização dos seus elementos coerente e agradável ao usuário;
-- Uma mensagem de confirmação de que um usuário foi excluído deve ser exibida;
-- Uma mensagem de confirmação de que um fórum foi excluído deve ser exibida;
-- Quando não houverem fóruns disponíveis, a página correspondente a lista de fóruns deve exibir um texto alertando o usuário de que não existem fóruns disponíveis;
-- Quando não houverem formulários disponíveis, a página correspondente a lista de formulários deve exibir um texto alertando o usuário de que não existem formulários disponíveis.
+- A tela dos detalhes do formulário precisará ter uma organização dos seus elementos coerente e agradável ao usuário
+- A tela de criação do formulário precisará ter uma organização dos seus elementos coerente e agradável ao usuário
+- Uma mensagem de confirmação de que um usuário foi excluído deve ser exibida
+- Uma mensagem de confirmação de que um fórum foi excluído deve ser exibida
+- Uma mensagem de confirmação de que um formulário foi criado deve ser exibida
+- Quando não houverem fóruns disponíveis, a página correspondente a lista de fóruns deve exibir um texto alertando o usuário de que não existem fóruns disponíveis
+- Quando não houverem formulários disponíveis, a página correspondente a lista de formulários deve exibir um texto alertando o usuário de que não existem formulários disponíveis
 
 **Pontos:** 3
 
