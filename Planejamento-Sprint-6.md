@@ -78,9 +78,15 @@ Eu, como **usuário**, desejo **receber notificações na plataforma Android a r
 **US 48** - Acrescentar loading spinner
 
 #### Descrição:
-Eu, como **desenvolvedor**, desejo **acrescentar um loading spinner para todas as páginas que precisam de carregamento**.
+Eu, como **desenvolvedor**, desejo **acrescentar um loading spinner** para **todas as páginas que precisam de carregamento**.
 
 #### Critérios de aceitação
+- Toda vez que o usuário tocar no botão de login, um loading spinner deve ser exibido indicando que a ação está sendo carregada até que o aplicativo tenha uma resposta. 
+- Toda vez que o usuário selecionar a opção de listar fóruns ou formulários, um loading spinner deve ser exibido indicando que a ação está sendo carregada até que o aplicativo tenha uma resposta.
+- Toda vez que o administrador selecionar a opção de listar usuários, um loading spinner deve ser exibido indicando que a ação está sendo carregada até que o aplicativo tenha uma resposta.
+- Toda vez que administrador for salvar alterações em um fórum, usuário ou formulário ou for criar um novo desses itens, um loading spinner deve ser exibido indicando que a ação está sendo carregada até que o aplicativo tenha uma resposta.
+- Toda vez que administrador for remover um fórum, usuário ou formulário, um loading spinner deve ser exibido indicando que a ação está sendo carregada até que o aplicativo tenha uma resposta.
+- Toda vez que o coordenador abrir sua tela inicial, um loading spinner deve ser exibido indicando que a ação está sendo carregada até que o aplicativo tenha uma resposta.
 
 **Pontos:** 5
 
