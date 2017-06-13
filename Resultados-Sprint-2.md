@@ -82,3 +82,16 @@
 Houve uma atualização no quadro de conhecimento, onde foram adicionadas as tecnologias utilizadas na API. Em um primeiro momento, a equipe não viu necessidade em coloca-las no quadro, mas as histórias ficaram muito dependentes da API em certos momentos, então elas foram adicionadas nesta Sprint.
 
 ![quadro conhecimento sprint 2](https://cloud.githubusercontent.com/assets/17709034/26517167/58d00434-4269-11e7-9509-25e46fa0fd75.png)
+
+## 7. Análise das Métricas
+
+[![](imagens/metricas/metricasSprint2.PNG)](imagens/metricas/metricasSprint2.PNG)
+[![](imagens/metricas/metricasSprint2a.PNG)](imagens/metricas/metricasSprint2a.PNG)
+[![](imagens/metricas/metricasSprint2b.PNG)](imagens/metricas/metricasSprint2b.PNG)
+[![](imagens/metricas/metricasSprint2c.PNG)](imagens/metricas/metricasSprint2c.PNG)
+[![](imagens/metricas/metricasSprint2d.PNG)](imagens/metricas/metricasSprint2d.PNG)
+[![](imagens/metricas/metricasSprint2e.PNG)](imagens/metricas/metricasSprint2e.PNG)
+[![](imagens/metricas/metricasSprint2f.PNG)](imagens/metricas/metricasSprint2f.PNG)
+[![](imagens/metricas/metricasSprint2g.PNG)](imagens/metricas/metricasSprint2g.PNG)
+[![](imagens/metricas/metricasSprint2h.PNG)](imagens/metricas/metricasSprint2h.PNG)
+
