@@ -9,7 +9,7 @@
 
 # 2. Papéis
 
-| <img src="https://user-images.githubusercontent.com/17709034/27086753-8f3a1168-5029-11e7-8e45-fb25389ea16a.png" width="200" height="200"/> | <img src="" width="200" height="200"/> | 
+| <img src="https://user-images.githubusercontent.com/17709034/27086753-8f3a1168-5029-11e7-8e45-fb25389ea16a.png" width="200" height="200"/> | <img src="https://user-images.githubusercontent.com/17709034/27086891-e8de2a38-5029-11e7-91f8-73e9115a6581.png" width="200" height="200"/> | 
 |:--:|:--:|
 | **Scrum Master** | **Product Owner** |
 
