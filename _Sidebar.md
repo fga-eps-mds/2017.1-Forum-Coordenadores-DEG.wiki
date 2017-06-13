@@ -35,6 +35,7 @@
 
 ### Sprint 5    
 * [:white_check_mark: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-5) 
+* [:wrench: Resultados]
 
 ### Sprint 6    
 * [:white_check_mark: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-6)   
