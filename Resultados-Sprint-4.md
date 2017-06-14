@@ -106,6 +106,9 @@
 [![](imagens/metricas/metricasSprint4m.PNG)](imagens/metricas/metricasSprint4m.PNG)
 
 ## 8. Registros de Presença nas _Dailies_    
+------------
+
+## 7. Registros de Presença nas _Dailies_    
 | Nome  | Domingo |Segunda Feira | Terça Feira | Quarta Feira | Quinta Feira | Sexta Feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
 |Arthur| :x: | :x: | :white_check_mark: | :x: |:white_check_mark: |:white_check_mark: |
