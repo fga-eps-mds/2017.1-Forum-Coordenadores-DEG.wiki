@@ -86,6 +86,8 @@
 
 ![quadro conhecimento sprint 4](https://cloud.githubusercontent.com/assets/17709034/26766748/fd72de7a-496d-11e7-84cc-fa73b7384740.png)
 
+------------
+
 ## 7. Análise das Métricas
 
 [![](imagens/metricas/metricasSprint4.PNG)](imagens/metricas/metricasSprint4.PNG)
@@ -105,10 +107,10 @@
 [![](imagens/metricas/metricasSprint4l.PNG)](imagens/metricas/metricasSprint4l.PNG)
 [![](imagens/metricas/metricasSprint4m.PNG)](imagens/metricas/metricasSprint4m.PNG)
 
-## 8. Registros de Presença nas _Dailies_    
 ------------
 
-## 7. Registros de Presença nas _Dailies_    
+## 8. Registros de Presença nas _Dailies_    
+  
 | Nome  | Domingo |Segunda Feira | Terça Feira | Quarta Feira | Quinta Feira | Sexta Feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
 |Arthur| :x: | :x: | :white_check_mark: | :x: |:white_check_mark: |:white_check_mark: |

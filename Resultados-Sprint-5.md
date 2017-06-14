@@ -69,7 +69,46 @@
 
 ------------
 
-## 7. Registros de Presença nas _Dailies_    
+## 7. Análise das Métricas
+
+[![](imagens/metricas/metricasSprint5-1.PNG)](imagens/metricas/metricasSprint5-1.PNG)
+[![](imagens/metricas/metricasSprint5-2.PNG)](imagens/metricas/metricasSprint5-2.PNG)
+[![](imagens/metricas/metricasSprint5-3.PNG)](imagens/metricas/metricasSprint5-3.PNG)
+[![](imagens/metricas/metricasSprint5-4.PNG)](imagens/metricas/metricasSprint5-4.PNG)
+[![](imagens/metricas/metricasSprint5-5.PNG)](imagens/metricas/metricasSprint5-5.PNG)
+[![](imagens/metricas/metricasSprint5-6.PNG)](imagens/metricas/metricasSprint5-6.PNG)
+[![](imagens/metricas/metricasSprint5-7.PNG)](imagens/metricas/metricasSprint5-7.PNG)
+[![](imagens/metricas/metricasSprint5-8.PNG)](imagens/metricas/metricasSprint5-8.PNG)
+[![](imagens/metricas/metricasSprint5-9.PNG)](imagens/metricas/metricasSprint5-9.PNG)
+[![](imagens/metricas/metricasSprint5-10.PNG)](imagens/metricas/metricasSprint5-10.PNG)
+[![](imagens/metricas/metricasSprint5-11.PNG)](imagens/metricas/metricasSprint5-11.PNG)
+[![](imagens/metricas/metricasSprint5-12.PNG)](imagens/metricas/metricasSprint5-12.PNG)
+[![](imagens/metricas/metricasSprint5-13.PNG)](imagens/metricas/metricasSprint5-13.PNG)
+[![](imagens/metricas/metricasSprint5-14.PNG)](imagens/metricas/metricasSprint5-14.PNG)
+[![](imagens/metricas/metricasSprint5-15.PNG)](imagens/metricas/metricasSprint5-15.PNG)
+[![](imagens/metricas/metricasSprint5-16.PNG)](imagens/metricas/metricasSprint5-16.PNG)
+[![](imagens/metricas/metricasSprint5-17.PNG)](imagens/metricas/metricasSprint5-17.PNG)
+[![](imagens/metricas/metricasSprint5-18.PNG)](imagens/metricas/metricasSprint5-18.PNG)
+[![](imagens/metricas/metricasSprint5-19.PNG)](imagens/metricas/metricasSprint5-19.PNG)
+[![](imagens/metricas/metricasSprint5-20.PNG)](imagens/metricas/metricasSprint5-20.PNG)
+[![](imagens/metricas/metricasSprint5-21.PNG)](imagens/metricas/metricasSprint5-21.PNG)
+[![](imagens/metricas/metricasSprint5-22.PNG)](imagens/metricas/metricasSprint5-22.PNG)
+[![](imagens/metricas/metricasSprint5-23.PNG)](imagens/metricas/metricasSprint5-23.PNG)
+[![](imagens/metricas/metricasSprint5-24.PNG)](imagens/metricas/metricasSprint5-24.PNG)
+[![](imagens/metricas/metricasSprint5-25.PNG)](imagens/metricas/metricasSprint5-25.PNG)
+[![](imagens/metricas/metricasSprint5-26.PNG)](imagens/metricas/metricasSprint5-26.PNG)
+[![](imagens/metricas/metricasSprint5-27.PNG)](imagens/metricas/metricasSprint5-27.PNG)
+[![](imagens/metricas/metricasSprint5-28.PNG)](imagens/metricas/metricasSprint5-28.PNG)
+[![](imagens/metricas/metricasSprint5-29.PNG)](imagens/metricas/metricasSprint5-29.PNG)
+[![](imagens/metricas/metricasSprint5-30.PNG)](imagens/metricas/metricasSprint5-30.PNG)
+[![](imagens/metricas/metricasSprint5-31.PNG)](imagens/metricas/metricasSprint5-31.PNG)
+[![](imagens/metricas/metricasSprint5-32.PNG)](imagens/metricas/metricasSprint5-32.PNG)
+[![](imagens/metricas/metricasSprint5-33.PNG)](imagens/metricas/metricasSprint5-33.PNG)
+[![](imagens/metricas/metricasSprint5-34.PNG)](imagens/metricas/metricasSprint5-34.PNG)
+
+------------
+
+## 8. Registros de Presença nas _Dailies_    
 | Nome  |Segunda-feira | Terça-feira | Quarta-feira | Quinta-feira | Sexta-feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|
 |Arthur          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                | :x:                | 
