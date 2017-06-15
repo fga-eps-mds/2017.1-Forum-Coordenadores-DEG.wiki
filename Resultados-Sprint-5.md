@@ -65,7 +65,7 @@
 
 ## 6. Quadro de Conhecimento
 
-![quadro conhecimento sprint 5]()
+![quadro conhecimento 5](https://user-images.githubusercontent.com/17709034/27190897-566348d8-51cc-11e7-8f43-f06cf224b5f2.png)
 
 ------------
 
