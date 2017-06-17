@@ -109,7 +109,7 @@ Eu, como **desenvolvedor**, desejo **registrar a resposta de um coordenador para
 
 -------
 
-**US50** - Atualização de listagem
+**US52** - Atualização de listagem
 
 #### Descrição:
 Quando deletado ou alterado algum item em alguma das listagens do aplicativo, o mesmo deverá ser capaz de recarregar a lista automaticamente.
