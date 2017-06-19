@@ -1084,4 +1084,4 @@
 |Romeu           | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                |
 |Thiago          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 |Vitor Bertulucci| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-|Vitor Falcão    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                |
+|Vitor Falcão    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                |s
