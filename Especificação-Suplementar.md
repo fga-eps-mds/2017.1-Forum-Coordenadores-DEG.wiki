@@ -105,5 +105,5 @@ Os protótipos de alta fidelidade podem ser encontrados <a href="https://github.
 
 ## 6. Requisitos de Licenciamento
 <p align = "justify">
-Será utilizada a licença <i>GNU General Public License v3.0</i> - GPLv3.
+Será utilizada a licença <i>MIT</i>.
 </p>
