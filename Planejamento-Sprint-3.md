@@ -80,7 +80,7 @@ Eu, como **administrador**, desejo visualizar um usuário do sistema para ter ac
 
 -------
 
-**US33** - Testes API (dívida técnica)
+**US100** - Testes API (dívida técnica)
 
 Eu, como **desenvolvedor**, desejo elaborar testes na API para garantir a persistência dos dados.
 
