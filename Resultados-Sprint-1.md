@@ -36,7 +36,9 @@
 
 ## 3. _Burndown Chart_
 
-![bd s1](https://user-images.githubusercontent.com/17709034/27413279-b7e6045c-56d0-11e7-88de-09dde2e9cd75.PNG)<center>Figura 1 - Burndown Sprint 1 Corrigido</center>
+![bd s1](https://user-images.githubusercontent.com/17709034/27413279-b7e6045c-56d0-11e7-88de-09dde2e9cd75.PNG)
+
+<center>Figura 1 - Burndown Sprint 1 Corrigido</center>
 
 O Burndown antigo encontra-se neste [link](https://drive.google.com/file/d/0B1YdRF8r-xuQbFdqMjFpeHhvaG8/view?usp=sharing) 
 
@@ -45,6 +47,7 @@ O Burndown antigo encontra-se neste [link](https://drive.google.com/file/d/0B1Yd
 ## 4. Velocity
 
 ![Velocity Sprint 1](imagens/velocity-sprint-1.png)
+
 <center>Figura 2 - Velocity Corrigido</center>
 
 O Velocity antigo encontra-se neste [link](https://drive.google.com/file/d/0B1YdRF8r-xuQNWc4UThkN01vRXM/view?usp=sharing)
