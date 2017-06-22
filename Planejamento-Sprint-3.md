@@ -164,7 +164,7 @@ Eu, como **administrador**, desejo editar usuários para atualizar e corrigir da
 **Responsáveis:** Arthur, Mariana
 
 ---
-### Histórias não contabilizadas
+### Histórias Técnicas
 
 **US38** - Refatorar Teste de Validar Campos
 
@@ -185,6 +185,7 @@ Eu como **desenvolvedor**, desejo refatorar os testes de validar os campos de ca
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
 | Planejados | 5 |
-| Dívida Técnica | 21 |
+| Dívida Técnica | 20 |
+| História Técnica | 1 |
 | Adicionados | 0 |
 | **TOTAL** | **26** |
