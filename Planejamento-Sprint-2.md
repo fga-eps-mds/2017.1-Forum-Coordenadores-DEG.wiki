@@ -43,7 +43,7 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 -------
 
-**US37** - Validar Campos
+**US23** - Validar Campos
 
 Eu como **desenvolvedor**, desejo **acrescentar a validação de campos para os dados**, para **que os mesmos estejam de acordo com o desejado**.
 
@@ -110,7 +110,7 @@ Eu, como **desenvolvedor**, desejo **refatorar a view de coordenador**, para **m
 -------
 
 
-**US33** - Testes API
+**US100** - Testes API
 
 Eu, como **desenvolvedor**, desejo **elaborar testes na API** para **garantir a persistência dos dados**.
 
@@ -160,8 +160,6 @@ Eu, como **administrador**, desejo **criar uma pergunta discursiva**, para **mon
 
 ---
 
-### Histórias não contabilizadas
-
 **US35** - Testes de Aceitação
 
 Eu, como **desenvolvedor**, desejo **realizar testes de aceitação**, para **garantir que o aplicativo esteja com todas as funcionalidades corretas**.
@@ -177,6 +175,21 @@ Eu, como **desenvolvedor**, desejo **realizar testes de aceitação**, para **ga
 **Responsáveis:** Breno, Romeu 
 
 -------
+**US10** - Criar formulário
+
+Eu, como **administrador**, desejo criar **formulário**, para disponibiliza-lo aos coordenadores de curso.
+
+#### Critérios de aceitação
+
+- A aplicação deverá ser capaz de criar formulários;
+- A aplicação deverá disponibilizar uma página de criação de formulários específica;
+- A criação de formulários deve possuir validação de campos.
+
+**Pontos:** 8
+
+**Responsáveis:** Arthur, Felipe
+
+-------
 
 ## 5. Pontuação da _Sprint_
 
@@ -184,5 +197,6 @@ Eu, como **desenvolvedor**, desejo **realizar testes de aceitação**, para **ga
 |:--:|:--:|
 | Planejados | 23 |
 | Dívida Técnica | 14 |
+| História Técnica | 0 |
 | Adicionados | 0 |
 | **TOTAL** | **37** |
