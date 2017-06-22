@@ -40,8 +40,7 @@
 <center>Figura 1 - Burndown Sprint 1</center>
 </br>
 
-![Burndown Sprint 1](imagens/burndown-sprint-1.png)
-<center>Figura 2 - Burndown Sprint 1 - Corrigido</center>
+![bd s1](https://user-images.githubusercontent.com/17709034/27413279-b7e6045c-56d0-11e7-88de-09dde2e9cd75.PNG)</center>
 
 ------------
 
