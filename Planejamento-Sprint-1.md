@@ -121,6 +121,18 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 -------
 
+**US22** - Eu, como **desenvolvedor**, desejo refatorar a view do menu do **administrador**, para melhorar sua **usabilidade.**.
+
+#### Critérios de aceitação
+- A tela inicial deve conter os seletores de opções;
+- As ações a serem realizadas devem estar linkadas com as respectivas atividades.
+
+**Pontos:** 3
+
+**Responsáveis:** Clarissa e Romeu
+
+-------
+
 **US31** - Eu, como **desenvolvedor**, desejo **criar métodos requisição de forúm** para **acessar, salvar e atualizar dados em persistência global**.
 
 #### Critérios de aceitação
@@ -149,7 +161,7 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 17 |
-| Dívida Técnica | 10 |
+| Planejados | 30 |
+| Dívida Técnica | 0 |
 | Adicionados | 0 |
-| **TOTAL** |**27** |
+| **TOTAL** |**30** |
