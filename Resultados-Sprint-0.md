@@ -63,3 +63,15 @@
 ## 6. Quadro de Conhecimento
 
 ![Conhecimento](http://i.imgur.com/s6bstTC.png)
+
+## 7. EVM
+
+![evm s0-1](https://user-images.githubusercontent.com/17709034/27413002-173a9172-56cf-11e7-88c1-0e229385d168.PNG)
+
+![evm s0-2](https://user-images.githubusercontent.com/17709034/27413005-1af012ec-56cf-11e7-8164-78d1b007696b.PNG)
+
+![ev s0](https://user-images.githubusercontent.com/17709034/27413006-1e52f9e0-56cf-11e7-863a-ca979e344f6e.PNG)
+
+![cpi s0](https://user-images.githubusercontent.com/17709034/27413012-22ac5f18-56cf-11e7-84ce-067a7b2f4ae8.PNG)
+
+![cv s0](https://user-images.githubusercontent.com/17709034/27413014-25c0e4f8-56cf-11e7-83fe-423af8404971.PNG)
