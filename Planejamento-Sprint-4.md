@@ -139,5 +139,5 @@ Eu, como **desenvolvedor**, desejo **alterar a API** para que **formulários cri
 |:--:|:--:|
 | Planejados | 25 |
 | Dívida Técnica | 3 |
-| Adicionados | 0 |
-| **TOTAL** | **28** | 
+| Adicionados | 3 |
+| **TOTAL** | **31** | 
