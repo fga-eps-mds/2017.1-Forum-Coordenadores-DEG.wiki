@@ -22,20 +22,13 @@
 | US24 | Eu, como **administrador**, desejo **criar uma pergunta múltipla escolha**, para **montar um formulário**. | :white_check_mark: |
 | US26 | Eu, como **administrador**, desejo **criar uma pergunta discursiva**, para **montar um formulário**. |:white_check_mark:|
 | US32 | Eu, como desenvolvedor, desejo criar métodos requisição para formulário para acessar, salvar e atualizar dados em persistência global. |:x:|
-| US34 | Eu, como desenvolvedor, desejo refatorar a view de coordenador, para melhorar sua usabilidade. | :white_check_mark: |
+| US34 | Eu, como desenvolvedor, desejo refatorar a view de coordenador, para melhorar sua usabilidade. | :x: |
 | US35 | Eu, como desenvolvedor, desejo realizar testes de aceitação, para garantir que o aplicativo esteja com todas as funcionalidades corretas. | :x: |
 | US36 | Eu, como **desenvolvedor**, desejo **controlar a permissão de usuário**, para **que o mesmo possa utilizar de suas funcionalidades exclusivamente**. | :white_check_mark: |
 | US100 | Eu, como desenvolvedor, desejo elaborar testes na API para garantir a persistência dos dados. | :x: |
 
 
-
-#### 2.2 Dívidas Técnicas Quitadas
-
-| História | Status |
-| ------- | :----: |
-| | |
-
-#### 2.3 Histórias Acrescentadas
+#### 2.2 Histórias Acrescentadas
 
 | ID | História | Pontuação | Status |
 |:--:| ------- | :----: | :----: |
@@ -44,8 +37,8 @@
 ### 2.3 Pontuação Final
 
 * __Pontuação Total:__ 45 Pontos
-* __Pontos Concluídos:__ 32 Pontos Concluídos
-* __Pontos Não Agregados:__ 13 Pontos
+* __Pontos Concluídos:__ 31 Pontos Concluídos
+* __Pontos Não Agregados:__ 14 Pontos
 
 ------------
 
