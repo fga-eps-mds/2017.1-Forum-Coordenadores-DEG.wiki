@@ -14,23 +14,23 @@
 
 ### 2.1 Backlog da Sprint
 
-| História | Status |
-| ------- | :----: |
-| Eu, como **administrador**, desejo **remover um usuário do sistema** para **desvinculá-lo do contexto do aplicativo** | :x: |
-| Eu, como **administrador**, desejo **visualizar um usuário do sistema** para **ter acesso às informações detalhadas do mesmo** | :x: |
-| Eu, como **administrador**, desejo **remover fórum** para **cancelar possível fórum** | :x: |
-| Eu, como **coordenador**, desejo **informar presença** para **contribuir com levantamento de dados de comparecimento nos fóruns** | :white_check_mark: |
-| Eu como **desenvolvedor** desejo **integrar a API com o sistema** para **conseguir persistir o bancos de dados de maneira remota.** | :white_check_mark: |
-| Eu, como **desenvolvedor**, desejo **refatorar a view da tela inicial**, para **melhorar sua usabilidade**. | :white_check_mark: |
-| Eu, como **desenvolvedor**, desejo **criar métodos requisição de forúm** para **acessar, salvar e atualizar dados em persistência global**. | :white_check_mark: |
-| Eu, como **desenvolvedor**, desejo **refatorar o login**, para **melhorar sua estabilidade**. | :white_check_mark: |
+| ID | História | Status |
+|:--:| ------- | :----: |
+| US04 | Eu, como **administrador**, desejo **remover um usuário do sistema** para **desvinculá-lo do contexto do aplicativo** | :x: |
+| US05 | Eu, como **administrador**, desejo **visualizar um usuário do sistema** para **ter acesso às informações detalhadas do mesmo** | :x: |
+| US08 | Eu, como **administrador**, desejo **remover fórum** para **cancelar possível fórum** | :x: |
+| US09 || Eu, como **coordenador**, desejo **informar presença** para **contribuir com levantamento de dados de comparecimento nos fóruns** | :white_check_mark: |
+| US20 | Eu como **desenvolvedor** desejo **integrar a API com o sistema** para **conseguir persistir o bancos de dados de maneira remota.** | :white_check_mark: |
+| US21 | Eu, como **desenvolvedor**, desejo **refatorar a view da tela inicial**, para **melhorar sua usabilidade**. | :white_check_mark: |
+| US31 | Eu, como **desenvolvedor**, desejo **criar métodos requisição de forúm** para **acessar, salvar e atualizar dados em persistência global**. | :white_check_mark: |
+| US33 | Eu, como **desenvolvedor**, desejo **refatorar o login**, para **melhorar sua estabilidade**. | :white_check_mark: |
 
 
 ### 2.3 Pontuação Final
 
-* __Pontuação Total:__ 27 Pontos Planejados
-* __Pontos Concluídos:__ 19 Pontos Concluídos
-* __Pontos Não Agregados:__ 9 Pontos Não Agregados Nessa Sprint
+* __Pontuação Total:__ 30 Pontos Planejados
+* __Pontos Concluídos:__ 22 Pontos Concluídos
+* __Pontos Não Agregados:__ 8 Pontos Não Agregados Nessa Sprint
 
 ------------
 
