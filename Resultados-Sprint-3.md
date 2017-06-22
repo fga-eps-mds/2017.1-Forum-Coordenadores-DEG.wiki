@@ -10,16 +10,16 @@
 
 ### 2.1 Backlog da Sprint
 
-| História | Status | Pontos |
-| ------- | :----: |:----:|
-| Eu, como **administrador**, desejo remover fórum para cancelar possível fórum. | :x: | 3 | 
-| Eu, como **administrador**, desejo visualizar um usuário do sistema para ter acesso às informações detalhadas do mesmo. | :x: | 3 |
-| Eu, como **desenvolvedor**, desejo elaborar testes na API para garantir a persistência dos dados. | :white_check_mark: | 5 |
-| Eu, como **desenvolvedor**, desejo **refatorar a view de coordenador**, para **melhorar sua usabilidade**. | :white_check_mark: | 1 |
-| Eu, como **desenvolvedor**, desejo criar métodos requisição para formulário para acessar, salvar e atualizar dados em persistência global. | :white_check_mark: | 3 |
-| Eu, como **desenvolvedor**, desejo realizar testes de aceitação, para garantir que o aplicativo esteja com todas as funcionalidades corretas. | :white_check_mark: | 5 |
-| Eu como **desenvolvedor**, desejo refatorar os testes de validar os campos de cadastro de usuário para garantir a qualidade do código. | :white_check_mark: | 1 |
-| Eu, como **administrador**, desejo editar usuários para atualizar e corrigir dados dos coordenadores e administradores. | :white_check_mark: | 5 |
+| ID | História | Status | Pontos |
+|:--:| ------- | :----: |:----:|
+| US08 | Eu, como **administrador**, desejo remover fórum para cancelar possível fórum. | :x: | 3 | 
+| US05 | Eu, como **administrador**, desejo visualizar um usuário do sistema para ter acesso às informações detalhadas do mesmo. | :x: | 3 |
+| US100 | Eu, como **desenvolvedor**, desejo elaborar testes na API para garantir a persistência dos dados. | :white_check_mark: | 5 |
+| US34 | Eu, como **desenvolvedor**, desejo **refatorar a view de coordenador**, para **melhorar sua usabilidade**. | :white_check_mark: | 1 |
+| US32 | Eu, como **desenvolvedor**, desejo criar métodos requisição para formulário para acessar, salvar e atualizar dados em persistência global. | :white_check_mark: | 3 |
+| US35 | Eu, como **desenvolvedor**, desejo realizar testes de aceitação, para garantir que o aplicativo esteja com todas as funcionalidades corretas. | :white_check_mark: | 5 |
+| US38 | Eu como **desenvolvedor**, desejo refatorar os testes de validar os campos de cadastro de usuário para garantir a qualidade do código. | :white_check_mark: | 1 |
+| US02| Eu, como **administrador**, desejo editar usuários para atualizar e corrigir dados dos coordenadores e administradores. | :white_check_mark: | 5 |
 
 ### 2.2 Pontuação Final
 
