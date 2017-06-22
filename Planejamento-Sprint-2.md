@@ -195,8 +195,8 @@ Eu, como **administrador**, desejo criar **formulário**, para disponibiliza-lo 
 
 | **Tipo de Ponto** | **Pontos** |
 |:--:|:--:|
-| Planejados | 23 |
+| Planejados | 21 |
 | Dívida Técnica | 14 |
 | História Técnica | 0 |
-| Adicionados | 0 |
+| Adicionados | 2 |
 | **TOTAL** | **37** |
