@@ -16,13 +16,18 @@
 
 ### 2.1 Backlog da Sprint
 
-| História | Status |
-| ------- | :----: |
-| Eu, como **desenvolvedor**, desejo **controlar a permissão de usuário**, para **que o mesmo possa utilizar de suas funcionalidades exclusivamente**. | :white_check_mark: |
-| Eu como **desenvolvedor**, desejo **acrescentar a validação de campos para os dados**, para **que os mesmos estejam de acordo com o desejado**. | :white_check_mark: |
-| Eu, como **administrador**, desejo **criar uma pergunta discursiva**, para **montar um formulário**. |:white_check_mark:|
-| Eu, como **administrador**, desejo **criar uma pergunta múltipla escolha**, para **montar um formulário**. | :white_check_mark: |
-| Eu como **coordenador**, desejo **visualizar uma tela inicial com as principais informações** para **usufruir de todos os recursos da aplicação**. | :x: |
+| ID | História | Status |
+|:--:| ------- | :----: |
+| US23 | Eu como **desenvolvedor**, desejo **acrescentar a validação de campos para os dados**, para **que os mesmos estejam de acordo com o desejado**. | :white_check_mark: |
+| US24 | Eu, como **administrador**, desejo **criar uma pergunta múltipla escolha**, para **montar um formulário**. | :white_check_mark: |
+| US26 | Eu, como **administrador**, desejo **criar uma pergunta discursiva**, para **montar um formulário**. |:white_check_mark:|
+| US32 | Eu, como desenvolvedor, desejo criar métodos requisição para formulário para acessar, salvar e atualizar dados em persistência global. |:x:|
+| US34 | Eu, como desenvolvedor, desejo refatorar a view de coordenador, para melhorar sua usabilidade. | :white_check_mark: |
+| US35 | Eu, como desenvolvedor, desejo realizar testes de aceitação, para garantir que o aplicativo esteja com todas as funcionalidades corretas. | :x: |
+| US36 | Eu, como **desenvolvedor**, desejo **controlar a permissão de usuário**, para **que o mesmo possa utilizar de suas funcionalidades exclusivamente**. | :white_check_mark: |
+| US100 | Eu, como desenvolvedor, desejo elaborar testes na API para garantir a persistência dos dados. | :x: |
+
+
 
 #### 2.2 Dívidas Técnicas Quitadas
 
@@ -32,27 +37,27 @@
 
 #### 2.3 Histórias Acrescentadas
 
-| História | Pontuação | Status |
-| ------- | :----: | :----: |
-| Eu, como **administrador**, desejo **criar um formulário**, para **poder desenvolver o questionário a respeito de diversos temas**. | 8 pts | :white_check_mark: |
+| ID | História | Pontuação | Status |
+|:--:| ------- | :----: | :----: |
+| US10 | Eu, como **administrador**, desejo **criar um formulário**, para **poder desenvolver o questionário a respeito de diversos temas**. | 8 pts | :white_check_mark: |
 
 ### 2.3 Pontuação Final
 
-* __Pontuação Total:__ 25 Pontos
-* __Pontos Concluídos:__ 23 Pontos Concluídos
-* __Pontos Não Agregados:__ 2 Pontos
+* __Pontuação Total:__ 45 Pontos
+* __Pontos Concluídos:__ 32 Pontos Concluídos
+* __Pontos Não Agregados:__ 13 Pontos
 
 ------------
 
 ## 3. _Burndown Chart_
 
-![Burndown Sprint 1](imagens/burndown-sprint-2.png)
+![Burndown Sprint 2](imagens/burndown-sprint-2.png)
 
 ------------
 
 ## 4. Velocity
 
-![Velocity Sprint 1](imagens/velocity-sprint-2.png)
+![Velocity Sprint 2](imagens/velocity-sprint-2.png)
 
 ------------
 
