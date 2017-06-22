@@ -51,13 +51,13 @@
 
 ## 3. _Burndown Chart_
 
-![Burndown Sprint 2](imagens/burndown-sprint-2.png)
+![Burndown Sprint 2]()
 
 ------------
 
 ## 4. Velocity
 
-![Velocity Sprint 2](imagens/velocity-sprint-2.png)
+![Velocity Sprint 2]()
 
 ------------
 
