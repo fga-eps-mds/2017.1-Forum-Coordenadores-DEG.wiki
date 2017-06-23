@@ -5,6 +5,8 @@
 O Fórum Permanente de Planejamento e Estratégias na Graduação é um projeto que visa a automatização da comunicação entre Professores, Coordenadores e Mediadores do Decanato de Ensino de Graduação (DEG), da Universidade de Brasília (UnB).
 </p>
 
+<a href="https://play.google.com/store/apps/details?id=com.forumdeg.forumdeg">Baixe</a> o aplicativo para <i>Android</i>.  
+
 ## Equipe de Gerenciamento
 
 | Nome                  | Disciplina | E-mail                     | Github              |
