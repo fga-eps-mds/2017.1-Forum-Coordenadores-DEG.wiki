@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 24/06/2017 | 1.0 | Elaboração Inicial | Lucas Rufino |
+| 24/06/2017 | 1.0 | Elaboração Inicial | Lucas Rufino, Mariana Picolo |
 
 # 1. Introdução
 
