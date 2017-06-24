@@ -38,7 +38,7 @@
 
 ![bd s1](https://user-images.githubusercontent.com/17709034/27413279-b7e6045c-56d0-11e7-88de-09dde2e9cd75.PNG)
 
-O Burndown antigo encontra-se neste [link](https://drive.google.com/file/d/0B1YdRF8r-xuQbFdqMjFpeHhvaG8/view?usp=sharing) 
+O Burndown antigo encontra-se neste [link](https://drive.google.com/file/d/0B1YdRF8r-xuQbFdqMjFpeHhvaG8/view?usp=sharing)
 
 ------------
 
@@ -85,10 +85,22 @@ Nessa sprint, como foi a primeira a ser analisada, a complexidade ciclomática n
 
 ### 7.2 Acoplamento de Classes
 
-Por 
+Por
 
 ### 7.3 Linhas de Código
 
-## 8. Erratas (27/05/2017)
+## 8. EVM
+
+![evm s1](imagens/evm-sprint-1.png)
+
+![evm s1-1](imagens/evm-sprint-1.1.png)
+
+![ev s1](imagens/evm-pv-sprint-1.png)
+
+![cpi s1](imagens/evm-cpi-sprint-1.png)
+
+![cv s1](imagens/evm-cv-sprint-1.png)
+
+## 9. Erratas (27/05/2017)
 
 <p align="justify">Analisando em retrospectiva os resultados da <i>Sprint</i> 1, foi constatado que algumas histórias dadas por completas (<b>US 05, US 04, US 08</b>), estavam sem teste, portanto foram computadas como completas erroneamente. Sendo assim, corrigimos os resultados da <i>Sprint</i> 1 para corresponder com a realidade, resultando assim em uma <b>dívida de 8 pontos</b>, totalizando <b>10 pontos</b> de dívida técnica e um <b>velocity de 19.75</b>.</p>

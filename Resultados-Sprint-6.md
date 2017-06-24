@@ -18,21 +18,21 @@
 | US49 | <p align="justify">Eu, como **desenvolvedor**, desejo **registrar a resposta de um coordenador para um formulário**. |8|:white_check_mark:|
 | US52 | <p align="justify">Quando deletado ou alterado algum item em alguma das listagens do aplicativo, o mesmo deverá ser capaz de recarregar a lista automaticamente. |5|:x:|
 
-### 2.2 Pontuação Final 
-* __Pontos Concluídos:__ 26 Pontos Concluídos
-* __Pontos Não Agregados:__  8 Pontos
+### 2.2 Pontuação Final
+* __Pontos Concluídos:__ 29 Pontos Concluídos
+* __Pontos Não Agregados:__  5 Pontos
 
 ------------
 
 ## 3. _Burndown Chart_
 
-![bd 6]()
+![Burndown Sprint 6](imagens/burndown-sprint-6.png)
 
 ------------
 
 ## 4. Velocity
 
-![Velocity Sprint 6]()
+![Velocity Sprint 6](imagens/velocity-sprint-6.png)
 
 ------------
 
@@ -51,9 +51,9 @@
 | Proatividade MDS				| Presença na Daily				| Ausência devido a Campus Party				|
 | Formulário na API				| EVM				| Resultados da Sprint 2				|
 | Loading Spinner | Corrigir burndown				| |
-| Scrum Master				| Presença nos fechamentos de Sprint				| | 
+| Scrum Master				| Presença nos fechamentos de Sprint				| |
 | Daily presencial				| Rufino (esqueceu que é GPP)				| |
-| Felipe				|  |  | 
+| Felipe				|  |  |
 | Histórias importantes entregues				|  |  |
 | TA ACABANDO				| | |  							
 
@@ -1071,10 +1071,23 @@
 | Membro    | Tests (Debug)            | Tests                     | UserRegistrationViewModelTests      | UserRegistrationViewModelTests_HasEmptySpace_NoBlankFields() : void                                            | 94                                 | 1                        |                         | 3                      | 1                |
 ------------
 
+## 8. EVM
+
+![evm s6](imagens/evm-sprint-6.png)
+
+![evm s6-1](imagens/evm-sprint-6.1.png)
+
+![ev s6](imagens/evm-pv-sprint-6.png)
+
+![cpi s6](imagens/evm-cpi-sprint-6.png)
+
+![cv s6](imagens/evm-cv-sprint-6.png)
+
+
 ## 8. Registros de Presença nas _Dailies_    
 | Nome  |Segunda-feira | Terça-feira | Quarta-feira | Quinta-feira | Sexta-feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|
-|Arthur          | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: | 
+|Arthur          | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
 |Breno           | :x:                | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                |
 |Clarissa        | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 |Danilo          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -1084,4 +1097,4 @@
 |Romeu           | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                |
 |Thiago          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 |Vitor Bertulucci| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-|Vitor Falcão    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                |s
+|Vitor Falcão    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                |

@@ -18,7 +18,7 @@
 | US47 | <p align="justify">Eu, como **desenvolvedor**, desejo **refatorar as telas do software** para **melhorar a experiência do usuário**. |3|:white_check_mark:|
 | US44 | <p align="justify">Eu, como **usuário**, desejo **receber notificações na plataforma Android a respeito de novos fóruns** para **me manter informado a respeito das datas de ocorrência dos mesmos**. |8|:x:|
 
-### 2.2 Pontuação Final 
+### 2.2 Pontuação Final
 * __Pontos Concluídos:__ 17 Pontos Concluídos
 * __Pontos Não Agregados:__  8 Pontos
 
@@ -26,13 +26,13 @@
 
 ## 3. _Burndown Chart_
 
-![bd 5](imagens/Burndown-Sprint5.png)
+![Burndown Sprint 5](imagens/burndown-sprint-5.png)
 
 ------------
 
 ## 4. Velocity
 
-![Velocity Sprint 5](imagens/Velocity-Sprint5.png)
+![Velocity Sprint 5](imagens/velocity-sprint-5.png)
 
 ------------
 
@@ -108,10 +108,22 @@
 
 ------------
 
+## 8. EVM
+
+![evm s5](imagens/evm-sprint-5.png)
+
+![evm s5-1](imagens/evm-sprint-5.1.png)
+
+![ev s5](imagens/evm-pv-sprint-5.png)
+
+![cpi s5](imagens/evm-cpi-sprint-5.png)
+
+![cv s5](imagens/evm-cv-sprint-5.png)
+
 ## 8. Registros de Presença nas _Dailies_    
 | Nome  |Segunda-feira | Terça-feira | Quarta-feira | Quinta-feira | Sexta-feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|
-|Arthur          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                | :x:                | 
+|Arthur          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                | :x:                |
 |Breno           | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: | :x:                |
 |Clarissa        | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 |Danilo          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |

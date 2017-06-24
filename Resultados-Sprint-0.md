@@ -50,7 +50,7 @@
 
 | Pontos Positivos | Pontos Negativos | Pontos à Melhorar |
 | :--------------: | :--------------: | :----------------: |
-| Adequação às Políticas de Git | Testes de Aceitação | Daily | 
+| Adequação às Políticas de Git | Testes de Aceitação | Daily |
 | Estabilidade no Xamarin | Dívidas Pendentes | Disponibilidade |
 | Bom relacionamento entre o Time | Demora para início das tarefas | Foco |
 |  | Pontualidade | Testes Unitários |
@@ -66,12 +66,12 @@
 
 ## 7. EVM
 
-![evm s0-1](https://user-images.githubusercontent.com/17709034/27413002-173a9172-56cf-11e7-88c1-0e229385d168.PNG)
+![evm s0](imagens/evm-sprint-0.png)
 
-![evm s0-2](https://user-images.githubusercontent.com/17709034/27413005-1af012ec-56cf-11e7-8164-78d1b007696b.PNG)
+![evm s0-1](imagens/evm-sprint-0.1.png)
 
-![ev s0](https://user-images.githubusercontent.com/17709034/27413006-1e52f9e0-56cf-11e7-863a-ca979e344f6e.PNG)
+![ev s0](imagens/evm-pv-sprint-0.png)
 
-![cpi s0](https://user-images.githubusercontent.com/17709034/27413012-22ac5f18-56cf-11e7-84ce-067a7b2f4ae8.PNG)
+![cpi s0](imagens/evm-cpi-sprint-0.png)
 
-![cv s0](https://user-images.githubusercontent.com/17709034/27413014-25c0e4f8-56cf-11e7-83fe-423af8404971.PNG)
+![cv s0](imagens/evm-cv-sprint-0.png)
