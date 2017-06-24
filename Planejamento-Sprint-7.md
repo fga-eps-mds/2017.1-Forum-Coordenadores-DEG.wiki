@@ -1,6 +1,10 @@
 # 1. Objetivo da Sprint 7
 
-<p align="justify">Esta <i>Sprint</i> tem como objetivo:</p>  
+<p align="justify">Esta <i>Sprint</i> tem como objetivo:</p>
+
+-  Refatorar Testes
+-  Melhorar usabilidade do aplicativo
+-  Refatorações finais
 
 # 2. Papéis
 

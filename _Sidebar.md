@@ -41,6 +41,10 @@
 * [:white_check_mark: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-6)   
 * [:white_check_mark: Resultados](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Resultados-Sprint-6)
 
+### Sprint 7
+* [:white_check_mark: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-7)   
+* [Resultados](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Resultados-Sprint-7)
+
 # _Release_ 1
 
 * [Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Folha-de-Estilo)
