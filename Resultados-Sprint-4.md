@@ -107,9 +107,6 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 
 ------------
 
-<<<<<<< HEAD
-## 8. Registros de Presença nas _Dailies_    
-=======
 ## 8. EVM
 
 ![evm s4](imagens/evm-sprint-4.png)
@@ -123,7 +120,6 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 ![cv s4](imagens/evm-cv-sprint-4.png)
 
 ## 9. Registros de Presença nas _Dailies_    
->>>>>>> 667ec8cab87f89f68601ecd576fbdb26ed508fbd
 
 | Nome  | Domingo |Segunda Feira | Terça Feira | Quarta Feira | Quinta Feira | Sexta Feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
