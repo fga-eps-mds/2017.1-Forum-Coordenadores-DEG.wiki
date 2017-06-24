@@ -19,13 +19,8 @@
 | US52 | <p align="justify">Quando deletado ou alterado algum item em alguma das listagens do aplicativo, o mesmo deverá ser capaz de recarregar a lista automaticamente. |5|:x:|
 
 ### 2.2 Pontuação Final
-<<<<<<< HEAD
-* __Pontos Concluídos:__ 26 Pontos Concluídos
-* __Pontos Não Agregados:__  8 Pontos
-=======
 * __Pontos Concluídos:__ 29 Pontos Concluídos
 * __Pontos Não Agregados:__  5 Pontos
->>>>>>> 667ec8cab87f89f68601ecd576fbdb26ed508fbd
 
 ------------
 
@@ -57,11 +52,6 @@
 | Formulário na API				| EVM				| Resultados da Sprint 2				|
 | Loading Spinner | Corrigir burndown				| |
 | Scrum Master				| Presença nos fechamentos de Sprint				| |
-<<<<<<< HEAD
-| Daily presencial				| Rufino (esqueceu que é GPP)				| |
-=======
-| Daily presencial				| 				| |
->>>>>>> 667ec8cab87f89f68601ecd576fbdb26ed508fbd
 | Felipe				|  |  |
 | Histórias importantes entregues				|  |  |
 | TA ACABANDO				| | |  							
@@ -106,7 +96,7 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 ![cv s6](imagens/evm-cv-sprint-6.png)
 
 
-## 8. Registros de Presença nas _Dailies_    
+## 9. Registros de Presença nas _Dailies_    
 | Nome  |Segunda-feira | Terça-feira | Quarta-feira | Quinta-feira | Sexta-feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|
 |Arthur          | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |
@@ -119,8 +109,4 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 |Romeu           | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                |
 |Thiago          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 |Vitor Bertulucci| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-<<<<<<< HEAD
-|Vitor Falcão    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                |s
-=======
 |Vitor Falcão    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                |
->>>>>>> 667ec8cab87f89f68601ecd576fbdb26ed508fbd
