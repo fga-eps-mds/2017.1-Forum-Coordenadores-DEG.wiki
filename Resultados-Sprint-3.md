@@ -12,7 +12,7 @@
 
 | ID | História | Status | Pontos |
 |:--:| ------- | :----: |:----:|
-| US08 | Eu, como **administrador**, desejo remover fórum para cancelar possível fórum. | :x: | 3 | 
+| US08 | Eu, como **administrador**, desejo remover fórum para cancelar possível fórum. | :x: | 3 |
 | US05 | Eu, como **administrador**, desejo visualizar um usuário do sistema para ter acesso às informações detalhadas do mesmo. | :x: | 3 |
 | US100 | Eu, como **desenvolvedor**, desejo elaborar testes na API para garantir a persistência dos dados. | :white_check_mark: | 5 |
 | US34 | Eu, como **desenvolvedor**, desejo **refatorar a view de coordenador**, para **melhorar sua usabilidade**. | :white_check_mark: | 1 |
@@ -21,22 +21,27 @@
 | US38 | Eu como **desenvolvedor**, desejo refatorar os testes de validar os campos de cadastro de usuário para garantir a qualidade do código. | :white_check_mark: | 1 |
 | US02| Eu, como **administrador**, desejo editar usuários para atualizar e corrigir dados dos coordenadores e administradores. | :white_check_mark: | 5 |
 
-### 2.2 Pontuação Final
+### 2.2 Dívidas Técnicas Quitadas
+| ID | História | Status | Pontos |
+|:--:| ------- | :----: |:----:|
+| US28 | Eu como coordenador, desejo visualizar uma tela inicial com as principais informações para usufruir de todos os recursos da aplicação. | :white_check_mark: | 2 |
 
-* __Pontuação Total:__ 5 Pontos Planejados + 21 Dívida Técnica = 26 Pontos
-* __Pontos Concluídos:__ 20 Pontos
+### 2.3 Pontuação Final
+
+* __Pontuação Total:__ 5 Pontos Planejados + 23 Dívida Técnica = 28 Pontos
+* __Pontos Concluídos:__ 22 Pontos
 
 ------------
 
 ## 3. _Burndown Chart_
 
-![Burndown Sprint 3](imagens/sprint3_burndown.png)
+![Burndown Sprint 3](imagens/burndownn-sprint-3.png)
 
 ------------
 
 ## 4. Velocity
 
-![Velocity Sprint 3](imagens/sprint3_velocity.png)
+![Velocity Sprint 3](imagens/velocity-sprint-3.png)
 
 ------------
 
@@ -45,7 +50,7 @@
 | Pontos Positivos | Pontos Negativos | Pontos à Melhorar |
 | :--------------: | :--------------: | :----------------: |
 | Proatividade de MDS | Deixar trabalho pra reunião | Teste de aceitação |
-| Fidelidade ao protótipo | Pontualidade | Dívidas pendentes | 
+| Fidelidade ao protótipo | Pontualidade | Dívidas pendentes |
 | Integrantes dispostos a ajudar | Disponibilidade | Wiki ********* |
 | Início das atividades	| Cobertura de testes | Métricas |
 | Decisão do local das reuniões | Conhecimento | Deploy |
@@ -84,3 +89,15 @@
 [![](imagens/metricas/metricasSprint3k.PNG)](imagens/metricas/metricasSprint3k.PNG)
 [![](imagens/metricas/metricasSprint3l.PNG)](imagens/metricas/metricasSprint3l.PNG)
 [![](imagens/metricas/metricasSprint3m.PNG)](imagens/metricas/metricasSprint3m.PNG)
+
+## 8. EVM
+
+![evm s3](imagens/evm-sprint-3.png)
+
+![evm s3-1](imagens/evm-sprint-3.1.png)
+
+![ev s3](imagens/evm-pv-sprint-3.png)
+
+![cpi s3](imagens/evm-cpi-sprint-3.png)
+
+![cv s3](imagens/evm-cv-sprint-3.png)

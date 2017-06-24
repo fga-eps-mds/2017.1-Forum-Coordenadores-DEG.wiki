@@ -44,13 +44,13 @@
 
 ## 3. _Burndown Chart_
 
-![Burndown Sprint 2]()
+![Burndown Sprint 2](imagens/burndown-sprint-2.png)
 
 ------------
 
 ## 4. Velocity
 
-![Velocity Sprint 2]()
+![Velocity Sprint 2](imagens/velocity-sprint-2.png)
 
 ------------
 
@@ -93,3 +93,14 @@ Houve uma atualização no quadro de conhecimento, onde foram adicionadas as tec
 [![](imagens/metricas/metricasSprint2g.PNG)](imagens/metricas/metricasSprint2g.PNG)
 [![](imagens/metricas/metricasSprint2h.PNG)](imagens/metricas/metricasSprint2h.PNG)
 
+## 8. EVM
+
+![evm s0-1](imagens/evm-sprint-2.png)
+
+![evm s0-2](imagens/evm-sprint-2.1.png)
+
+![ev s0](imagens/evm-pv-sprint-2.png)
+
+![cpi s0](imagens/evm-cpi-sprint-2.png)
+
+![cv s0](imagens/evm-cv-sprint-2.png)
