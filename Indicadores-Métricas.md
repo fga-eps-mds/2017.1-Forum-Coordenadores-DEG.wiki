@@ -2,8 +2,8 @@
 
 ## 1.1 _Burndown_
 
-<p align="justify">O Burndown é um artefato utilizado por equipes _Scrum_ para obter a quantidade de pontos queimados pelo tempo da Sprint. Ele é calculado por Sprint e é utilizado como um dos indicadores para o planejamento das mesmas. </p>
-<p align="justify">Idealmente, os pontos são queimados pelo que a equipe define como pronto, ou seja, por tasks pontuadas dentro de cada história, sendo elas testáveis. Caso uma _task_ da História tenha sido concluída e testada, os pontos dela podem ser computados no Burndown.</p>
+<p align="justify">O Burndown é um artefato utilizado por equipes <i>Scrum</i> para obter a quantidade de pontos queimados pelo tempo da Sprint. Ele é calculado por Sprint e é utilizado como um dos indicadores para o planejamento das mesmas. </p>
+<p align="justify">Idealmente, os pontos são queimados pelo que a equipe define como pronto, ou seja, por tasks pontuadas dentro de cada história, sendo elas testáveis. Caso uma <i>task</i> da História tenha sido concluída e testada, os pontos dela podem ser computados no Burndown.</p>
 <p align="justify">Inicialmente, a equipe estava calculando o Burndown por meio de pontuação de tasks, independente das mesmas serem testadas ou não, o que era errado. Conversando com a professora da disciplina, a equipe então teve que modificar a estratégia de queima de pontos e comunicar a equipe das modificações. Segue o exemplo do Burndown da Sprint 0:</p>
 
 ![Burndown Sprint 0](imagens/sprint0_burndown.png)
@@ -69,7 +69,7 @@ A análise será analizada de acordo com a tabela abaixo:
 
 [![](imagens/linhas.png)](imagens/linhas.png)
 
-Os números correspondente as margens de qualidade são baseados em padrões levantados de acordo com a documentação disponível no site oficial da Microsoft.
+Os números correspondentes às margens de qualidade são baseados em padrões levantados de acordo com a documentação disponível no site oficial da Microsoft.
 
 https://msdn.microsoft.com/en-us/library/bb385914.aspx
 
