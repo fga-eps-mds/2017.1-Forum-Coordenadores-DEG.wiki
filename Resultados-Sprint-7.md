@@ -71,7 +71,23 @@ https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h48
 
 ------------
 
-## 8. Registros de Presença nas _Dailies_    
+## 8. EVM
+
+<p align="justify">Por meio do EVM da Sprint, podemos ver que essa não agregou valor ao cliente, visto que era a ultima Sprint antes da release e teríamos que resolver algumas coisas antes da entrega. Com isso, a equipe decidiu por planejar histórias técnicas e de refatoração para conseguir ter a release mais tranquila possível, o que geralmente ocorre nessa etapa da disciplina.</p>
+
+<p align="justify">Em resumo, a equipe não agregou em nada na sprint, pois somou zero no planejado assim como no entregue, mantendo os valores naturalmente no nível em que já estavam na Sprint anterior.</p>
+
+![evm s6-7](imagens/evm-sprint-7.png)
+
+![evm s6-7](imagens/evm-sprint-7.1.png)
+
+![ev s7](imagens/evm-pv-sprint-7.png)
+
+![cpi s7](imagens/evm-cpi-sprint-7.png)
+
+![cv s7](imagens/evm-cv-sprint-7.png)
+
+## 9. Registros de Presença nas _Dailies_    
 | Nome  |Segunda-feira | Terça-feira | Quarta-feira | Quinta-feira | Sexta-feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|
 |Arthur          | :white_check_mark: | :x:                | :x:                | :white_check_mark: | :x: | 

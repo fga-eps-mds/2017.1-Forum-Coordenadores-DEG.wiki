@@ -91,6 +91,11 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 
 ## 8. EVM
 
+<p align="justify"> Por meio do EVM da Sprint 3 podemos perceber que a equipe melhorou em relação a Sprint anterior. 
+Como visto nos resultados acima, muito mais valor planejado do que o que foi realmente planejado. Isso se deu ao entendimento da equipe em relação à Planejamento de Sprint e a queima de pontos de dívidas técnicas de histórias planejadas. Com isso, o Valor Agregado (EV), CPI e SPI estão maiores do que a Sprint anterior, porém, como ainda restam pontos para serem queimados de dívida técnica, não foi possível atingir valores positivos na variação de custos.</p>
+
+<p align="justify">Em resumo, a equipe agregou mais do que o que planejou, ou seja, entregou um valor maior ao ideal, pois agregou mais do que o planejado. Em relação à release, a equipe mesmo agregando mais em relação à Sprint anterior, ainda continua com uma variação dos custos negativos.</p>
+
 ![evm s3](imagens/evm-sprint-3.png)
 
 ![evm s3-1](imagens/evm-sprint-3.1.png)

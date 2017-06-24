@@ -7,6 +7,7 @@
 * [:white_check_mark: Indicadores / Métricas](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Indicadores-M%C3%A9tricas)
 * [:white_check_mark: AgileEVM](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Earned-Value-Management-(EVM))
 * [:white_check_mark: Post-Mortem](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Post-Mortem-Release-2)
+* [:white_check_mark: Apresentação R2](https://docs.google.com/presentation/d/1U7nvCQcZ5Wkn81b5NjBN1wWe5ARJU05skBYYfNm0ApM/edit?usp=sharing)
 
 ## Sprints
 

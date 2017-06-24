@@ -101,9 +101,9 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 ## 8. EVM
 
 <p align="justify"> Por meio do EVM da Sprint 2 podemos perceber que a equipe melhorou em relação a Sprint anterior. 
-Como visto nos resultados acima, a equipe mesmo não entregando a pontuação total da Sprint, gerando dívida técnica, a mesma conseguiu agregar mais pontos do que o planejado, devido à adição de uma história nova que não estava no planejamento da Sprint. Com isso, o Valor Agregado (EV), CPI e SPI estão exatamente iguais ao ideal da Sprint, visto que, somando a PP, temos o valor exatamente igual ao PC, coincidentemente.</p>
+Como visto nos resultados acima, a equipe mesmo não entregando a pontuação total da Sprint, gerando dívida técnica, a mesma conseguiu agregar mais pontos do que o planejado, devido à adição de uma história nova que não estava no planejamento da Sprint. Com isso, o Valor Agregado (EV), CPI e SPI subiram um pouco, mas ainda não foi possível ficar acima de um, devido às dívidas ainda não quitadas.</p>
 
-<p align="justify">Em resumo, a equipe agregou mais do que o que planejou, ou seja, entregou um valor maior ao ideal, pois agregou mais do que o planejado, independente das histórias não entregues. Em relação aos valores da Sprint, a equipe voltou a estaca zero, agregando exatamente o planejado/real.</p>
+<p align="justify">Em resumo, a equipe agregou mais do que o que planejou, ou seja, entregou um valor maior ao ideal, pois agregou mais do que o planejado, independente das histórias não entregues. Em relação aos valores da Sprint, a equipe manteve a dívida próxima ao que estava acumulada na Sprint anterior.</p>
 
 ![evm s0-1](imagens/evm-sprint-2.png)
 
