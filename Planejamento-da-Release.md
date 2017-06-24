@@ -428,6 +428,12 @@
 
 ![Roadmap Fórum DEG](http://i.imgur.com/EsPORKE.png)
 
+# 3.1 _RoadMap_ Final
+
+<p align="justify">Durante a execução do projeto houveram mudanças no <i>product backlog</i> e essas mudanças refletiram no <i>Roadmap</i>. Além disso a falha na execução de algumas sprints e conforme o conhecimento das tecnologias usadas foi melhorado, decisões previamente feitas foram revisadas, o que também gerou mudanças no <i>Roadmap</i>. O <i>Roadmap</i> final pode ser visualizado abaixo.</p>
+
+![Roadmap Forum DEG Final](imagens/Forum-DEG-Roadmap.png)
+
 
 # 4. Quadro de Conhecimento Inicial
 

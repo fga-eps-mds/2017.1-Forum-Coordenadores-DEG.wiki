@@ -109,6 +109,11 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 
 ## 8. EVM
 
+<p align="justify"> Por meio do EVM da Sprint 4 podemos perceber que a equipe piorou em relação à Sprint anterior, porém agregou mais do que o que foi planejado no começo da Sprint, gerando assim um excedente.
+Como visto nos resultados acima, a equipe não agregou o tanto que planejou, deixando um débito na Sprint de 13 pontos. Esses pontos resultaram na queda dos valores de Valor Agregado (EV), CPI e SPI onde a equipe agregou menos do que planejou.</p>
+
+<p align="justify">Em resumo, a equipe agregou menos do que o que planejou, ou seja, entregou um valor inferior ao ideal, devido ao acúmulo de dívidas técnicas em relação aos pontos planejados.</p>
+
 ![evm s4](imagens/evm-sprint-4.png)
 
 ![evm s4-1](imagens/evm-sprint-4.1.png)
