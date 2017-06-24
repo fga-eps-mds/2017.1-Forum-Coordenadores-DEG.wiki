@@ -99,7 +99,7 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 
 ![cv s5](imagens/evm-cv-sprint-5.png)
 
-## 8. Registros de Presença nas _Dailies_    
+## 9. Registros de Presença nas _Dailies_    
 | Nome  |Segunda-feira | Terça-feira | Quarta-feira | Quinta-feira | Sexta-feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|
 |Arthur          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                | :x:                |
