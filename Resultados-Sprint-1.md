@@ -87,14 +87,10 @@ Como visto na planilha, e de acordo com as margens de qualidade levantadas, toda
 
 A quantidade de linhas de código nessa sprint também teve um resultado satisfatório, todos os métodos possuem poucas linhas de código o que garante uma boa divisão de atividades sendo realizadas nos mesmos e uma maior facilidade de manutenção.
 
-<<<<<<< HEAD
 ### 7.3 Complexidade Ciclomática
 
 Nessa sprint, como foi a primeira a ser analisada, a complexidade ciclomática não deverá apresentar nenhum resultado, visto que o calculo para analise exige o resultado da análise da sprint anterior.
 =======
-Por
->>>>>>> 667ec8cab87f89f68601ecd576fbdb26ed508fbd
-
 
 ## 8. EVM
 
