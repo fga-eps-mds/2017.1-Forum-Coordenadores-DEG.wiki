@@ -76,10 +76,18 @@ O Velocity antigo encontra-se neste [link](https://drive.google.com/file/d/0B1Yd
 
 ## 7. Análise das Métricas
 
-[![](imagens/metricas/metricasSprint1.PNG)](imagens/metricas/metricasSprint1.PNG)
-[![](imagens/metricas/metricasSprint1a.PNG)](imagens/metricas/metricasSprint1a.PNG)
-[![](imagens/metricas/metricasSprint1b.PNG)](imagens/metricas/metricasSprint1b.PNG)
-[![](imagens/metricas/metricasSprint1c.PNG)](imagens/metricas/metricasSprint1c.PNG)
+A planilha contendo o resultado das métricas encontra-se nesse link:
+https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h487rM/edit?usp=drive_web
+
+### 7.1 Complexidade Ciclomática
+
+Nessa sprint, como foi a primeira a ser analisada, a complexidade ciclomática não deverá apresentar nenhum resultado, visto que o calculo para analise exige o resultado da análise da sprint anterior.
+
+### 7.2 Acoplamento de Classes
+
+Por 
+
+### 7.3 Linhas de Código
 
 ## 8. Erratas (27/05/2017)
 
