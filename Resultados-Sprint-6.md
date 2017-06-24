@@ -62,7 +62,7 @@
 
 ## 6. Quadro de Conhecimento
 
-![quadro conhecimento 5](https://user-images.githubusercontent.com/17709034/27190897-566348d8-51cc-11e7-8f43-f06cf224b5f2.png)
+![conhecimento6](https://user-images.githubusercontent.com/17709034/27509832-a1657bf6-58db-11e7-9ee8-08edf759024a.png)
 
 ------------
 
