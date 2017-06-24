@@ -64,7 +64,10 @@
 
 ------------
 
-## 7. Análise das Métricas
+## 7 Análise das Métricas
+
+A planilha contendo o resultado das métricas encontra-se nesse link:
+https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h487rM/edit?usp=drive_web
 
 ------------
 
