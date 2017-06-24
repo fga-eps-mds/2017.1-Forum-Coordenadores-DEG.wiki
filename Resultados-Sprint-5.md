@@ -89,7 +89,7 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 
 ## 8. EVM
 
-Reparando no EVM, a equipe deixou de agregar 8 pontos. Isso se deu devido a notificação no Xamarin não ser totalmente consolidada. Isso refletiu diretamente no custo, onde a equipe fechou a Sprint agregando R$ 353.69 a menos do que o planejado, sendo 3% a menos do planejado.
+Reparando no EVM, a equipe deixou de agregar 8 pontos. Isso se deu devido a notificação no Xamarin não ser totalmente consolidada de forma nativa. Isso refletiu diretamente no custo, onde a equipe fechou a Sprint agregando R$49,28 a menos do que o planejado. Apesar disto, pela Índice de Desempenho de Custo, nota-se que esse valor foi menos de 1% do custo que estava planejado.
 
 ![evm s5](imagens/evm-sprint-5.png)
 

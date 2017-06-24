@@ -75,7 +75,7 @@ https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h48
 
 <p align="justify">Por meio do EVM da Sprint, podemos ver que essa não agregou valor ao cliente, visto que era a ultima Sprint antes da release e teríamos que resolver algumas coisas antes da entrega. Com isso, a equipe decidiu por planejar histórias técnicas e de refatoração para conseguir ter a release mais tranquila possível, o que geralmente ocorre nessa etapa da disciplina.</p>
 
-<p align="justify">Em resumo, a equipe não agregou em nada na sprint, pois somou zero no planejado assim como no entregue, mantendo os valores naturalmente no nível em que já estavam na Sprint anterior.</p>
+<p align="justify">Em resumo, a equipe não agregou em nada na sprint, pois somou zero no planejado assim como no entregue. Assim, em relação ao custo a equipe deixou de agregar R$2,040.85, por ter sido paga e não ter agregado nenhum valor, mantendo-se o EV da Sprint passada. Visto isso, o CPI caiu para 0.8856122626 por consequencia desses fatores.</p>
 
 ![evm s6-7](imagens/evm-sprint-7.png)
 
