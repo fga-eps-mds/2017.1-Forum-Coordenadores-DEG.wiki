@@ -44,14 +44,13 @@
 
 ## 3. _Burndown Chart_
 
-![bd 4](imagens/Burndown-Sprint4.png)
-
+![Burndown Sprint 4](imagens/burndown-sprint-4.png)
 
 ------------
 
 ## 4. Velocity
 
-![Velocity Sprint 4](imagens/Velocity-Sprint4.png)
+![Velocity Sprint 4](imagens/velocity-sprint-4.png)
 
 ------------
 
@@ -108,7 +107,23 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 
 ------------
 
+<<<<<<< HEAD
 ## 8. Registros de Presença nas _Dailies_    
+=======
+## 8. EVM
+
+![evm s4](imagens/evm-sprint-4.png)
+
+![evm s4-1](imagens/evm-sprint-4.1.png)
+
+![ev s4](imagens/evm-pv-sprint-4.png)
+
+![cpi s4](imagens/evm-cpi-sprint-4.png)
+
+![cv s4](imagens/evm-cv-sprint-4.png)
+
+## 9. Registros de Presença nas _Dailies_    
+>>>>>>> 667ec8cab87f89f68601ecd576fbdb26ed508fbd
 
 | Nome  | Domingo |Segunda Feira | Terça Feira | Quarta Feira | Quinta Feira | Sexta Feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|

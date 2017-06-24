@@ -51,9 +51,8 @@ Para a realização e análise das métricas, relacionadas à qualidade do códi
 
 * **Linhas de Código:** Indica o número de linhas no código que estão sendo executadas em cada método que está sendo utilizado, com essa métrica pode-se analisar os métodos que estão fazendo muito trabalho para que os mesmo possam ser divididos. Métodos com um bom índice de linhas de código possuem no **máximo** 20 linhas sendo executadas.
 
-As métricas serão apresentadas conforme a imagem a baixo:
+As métricas serão apresentadas nesta [planilha](https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h487rM/edit?usp=drive_web) e interpretadas à cada Sprint nos resultados.
 
-[![](imagens/metrica-example.png)](imagens/metrica-example.png)
 
 ## 2.2 Análise das métricas
 
@@ -87,5 +86,9 @@ Planilha depois:
 Com esse novo modelo de importação, são calculados os valores para todos os namespaces, classes e métodos, por isso alguns valores não serão levados em consideração com relação a metricas de complexidade ciclomática, acoplamento de classes e linhas de código. As linhas que não serão levadas em consideração na tabela estarão de acordo com a imagem a baixo:
 [![](imagens/metricas_exemplo_colunas.png)](imagens/metricas_exemplo_colunas.png)
 
+# 3. Agile EVM
 
-# 3. EVM
+<p align="justify">Earned Value Management (EVM) é uma técnica de gerenciamento de projetos incremental, utilizada em projetos ágeis, que integra Escopo, Cronograma e Recursos. No Agile EVM em específico, ele calcula valores presentes também no EVM tradicional, mas adaptado ao seu contexto e utilizando suas métricas específicas. Uma adaptação, por exemplo, é a utilização de pontos por história de usuário, que afere o seu esforço, basicamente, podendo nortear a equipe em relação ao planejamento. Tudo isso é mostrado em algumas tabelas do Agile EVM.</p>
+<p align="justify">A imagem abaixo mostra o exemplo do Agile EVM da equipe, onde é melhor explicado neste <a href="https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Earned-Value-Management-(EVM)">link</a>:</p>
+
+![evm](imagens/evm-metricas.jpg)

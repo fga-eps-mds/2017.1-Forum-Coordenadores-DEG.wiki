@@ -4,8 +4,8 @@
 
 * [:white_check_mark: Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-da-Release)
 * [:white_check_mark: Metodologias Ágeis](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Metodologias-do-Projeto)
-* [:wrench: Indicadores / Métricas](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Indicadores-M%C3%A9tricas)
-* [:wrench: AgileEVM](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Earned-Value-Management-(EVM))
+* [:white_check_mark: Indicadores / Métricas](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Indicadores-M%C3%A9tricas)
+* [:white_check_mark: AgileEVM](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Earned-Value-Management-(EVM))
 
 ## Sprints
 
@@ -40,6 +40,10 @@
 ### Sprint 6    
 * [:white_check_mark: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-6)   
 * [:white_check_mark: Resultados](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Resultados-Sprint-6)
+
+### Sprint 7
+* [:white_check_mark: Planejamento](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Planejamento-Sprint-7)   
+* [Resultados](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Resultados-Sprint-7)
 
 # _Release_ 1
 

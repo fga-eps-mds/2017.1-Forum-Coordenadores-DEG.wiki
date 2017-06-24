@@ -26,13 +26,13 @@
 
 ## 3. _Burndown Chart_
 
-![bd 5](imagens/Burndown-Sprint5.png)
+![Burndown Sprint 5](imagens/burndown-sprint-5.png)
 
 ------------
 
 ## 4. Velocity
 
-![Velocity Sprint 5](imagens/Velocity-Sprint5.png)
+![Velocity Sprint 5](imagens/velocity-sprint-5.png)
 
 ------------
 
@@ -86,6 +86,18 @@ A quantidade de linhas de código nessa sprint também teve um resultado satisfa
 A complexidade ciclomática das classes em comparação à sprint anterior não apresentaram grandes variações, em consequência a isso seu resultado é satisfatório.
 
 ------------
+
+## 8. EVM
+
+![evm s5](imagens/evm-sprint-5.png)
+
+![evm s5-1](imagens/evm-sprint-5.1.png)
+
+![ev s5](imagens/evm-pv-sprint-5.png)
+
+![cpi s5](imagens/evm-cpi-sprint-5.png)
+
+![cv s5](imagens/evm-cv-sprint-5.png)
 
 ## 8. Registros de Presença nas _Dailies_    
 | Nome  |Segunda-feira | Terça-feira | Quarta-feira | Quinta-feira | Sexta-feira |     

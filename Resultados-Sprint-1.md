@@ -87,11 +87,27 @@ Como visto na planilha, e de acordo com as margens de qualidade levantadas, toda
 
 A quantidade de linhas de código nessa sprint também teve um resultado satisfatório, todos os métodos possuem poucas linhas de código o que garante uma boa divisão de atividades sendo realizadas nos mesmos e uma maior facilidade de manutenção.
 
+<<<<<<< HEAD
 ### 7.3 Complexidade Ciclomática
 
 Nessa sprint, como foi a primeira a ser analisada, a complexidade ciclomática não deverá apresentar nenhum resultado, visto que o calculo para analise exige o resultado da análise da sprint anterior.
+=======
+Por
+>>>>>>> 667ec8cab87f89f68601ecd576fbdb26ed508fbd
 
 
-## 8. Erratas (27/05/2017)
+## 8. EVM
+
+![evm s1](imagens/evm-sprint-1.png)
+
+![evm s1-1](imagens/evm-sprint-1.1.png)
+
+![ev s1](imagens/evm-pv-sprint-1.png)
+
+![cpi s1](imagens/evm-cpi-sprint-1.png)
+
+![cv s1](imagens/evm-cv-sprint-1.png)
+
+## 9. Erratas (27/05/2017)
 
 <p align="justify">Analisando em retrospectiva os resultados da <i>Sprint</i> 1, foi constatado que algumas histórias dadas por completas (<b>US 05, US 04, US 08</b>), estavam sem teste, portanto foram computadas como completas erroneamente. Sendo assim, corrigimos os resultados da <i>Sprint</i> 1 para corresponder com a realidade, resultando assim em uma <b>dívida de 8 pontos</b>, totalizando <b>10 pontos</b> de dívida técnica e um <b>velocity de 19.75</b>.</p>
