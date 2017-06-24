@@ -40,19 +40,19 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 ##### Pontuação: 1
 ##### Pareamento: Romeu e Felipe
 -------
-#### US 54 - Validar Criação de Formulário **
+#### US 54 - Validar Criação de Formulário
 ##### Pontuação: 2
 ##### Pareamento: Romeu e Felipe
 -------
-#### US 55 - Refatorar Alteração de Senha **
+#### US 55 - Refatorar Alteração de Senha
 ##### Pontuação: 3
 ##### Pareamento: Clarissa, Arthur e Mariana
 -------
-#### US 56 - Refatorar Testes de Aceitação **
+#### US 56 - Refatorar Testes de Aceitação
 ##### Pontuação: 1
 ##### Pareamento: Clarissa, Arthur e Mariana
 -------
-#### US 200 - Refatorar Tela de Coordenador **
+#### US 200 - Refatorar Tela de Coordenador
 ##### Pontuação: 3
 ##### Pareamento: Clarissa, Arthur e Mariana
 
