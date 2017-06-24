@@ -172,9 +172,6 @@
     <td>3</td>
   </tr>
 <tr>
-
-<<<<<<< Updated upstream
-=======
 </table>
 
 <h2> 2.1 Product Backlog Final</h2>
@@ -422,7 +419,6 @@
     <td>Eu, como desenvolvedor, desejo aumentar a cobertura de teste, para garantir a integridade do software.</td>
     <td>3</td>
   </tr>
->>>>>>> Stashed changes
 </table>
 
 # 3. _Roadmap_
