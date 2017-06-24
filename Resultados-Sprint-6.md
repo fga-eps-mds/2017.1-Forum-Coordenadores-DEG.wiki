@@ -16,11 +16,11 @@
 | US44 | <p align="justify">Eu, como **usuário**, desejo **receber notificações na plataforma Android a respeito de novos fóruns** para **me manter informado a respeito das datas de ocorrência dos mesmos**.> | 8 |:white_check_mark: |
 | US48 | <p align="justify">Eu, como **desenvolvedor**, desejo **acrescentar um loading spinner** para **todas as páginas que precisam de carregamento**. |5|:white_check_mark:|
 | US49 | <p align="justify">Eu, como **desenvolvedor**, desejo **registrar a resposta de um coordenador para um formulário**. |8|:white_check_mark:|
-| US52 | <p align="justify">Quando deletado ou alterado algum item em alguma das listagens do aplicativo, o mesmo deverá ser capaz de recarregar a lista automaticamente. |5|:x:|
+| US52 | <p align="justify">Quando deletado ou alterado algum item em alguma das listagens do aplicativo, o mesmo deverá ser capaz de recarregar a lista automaticamente. |5|:white_check_mark:|
 
 ### 2.2 Pontuação Final
-* __Pontos Concluídos:__ 29 Pontos Concluídos
-* __Pontos Não Agregados:__  5 Pontos
+* __Pontos Concluídos:__ 34 Pontos Concluídos
+* __Pontos Não Agregados:__  0 Pontos
 
 ------------
 
@@ -84,6 +84,8 @@ A complexidade ciclomática das classes em comparação à sprint anterior não 
 ------------
 
 ## 8. EVM
+
+<p align="justify">Por meio do EVM da Sprint, nota-se que o projeto, em relação ao custo, deu uma evoluída relevante, onde a equipe pôde sair dos valores negativos e agregar mais valor do que o planejado. Isso se deu devido, nesta Sprint, a equipe entregou 3 vezes mais pontos do que o planejado. No meio da Sprint foi adicionado uma história de 8 pontos, refletindo diretamente no valor agregado. Além disto, foi quitada uma dívida de 5 pontos. Com isso, a equipe fechou a Sprint agregando R$1,670.35 a mais, sendo 10% a mais do que o planejado.</p>
 
 ![evm s6](imagens/evm-sprint-6.png)
 
