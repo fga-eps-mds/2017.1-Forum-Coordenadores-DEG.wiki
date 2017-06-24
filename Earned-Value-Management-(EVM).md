@@ -41,3 +41,5 @@ Ao longo das Sprints, com o replanejamento e novas pontuações, o PRP atual tem
 ## 2.3. EVM e Gráficos
 
 A planilha com o EVM, assim como seus gráficos e outras informações encontra-se nesta [planilha](https://docs.google.com/spreadsheets/d/1HWS1d-k62S9Pu_qrYG3t6KPooTTkw0imPXpAyDBT7Jg/edit?usp=sharing).
+
+![EVM](imagens/EVM.png)
