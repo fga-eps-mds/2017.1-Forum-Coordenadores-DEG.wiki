@@ -98,6 +98,11 @@ Por
 
 ## 8. EVM
 
+<p align="justify"> Por meio do EVM da Sprint 1 podemos perceber que a equipe piorou em relação à Sprint anterior. 
+Como visto nos resultados acima, a equipe não agregou o tanto que planejou, deixando um débido na Sprint de 8 pontos. Esses pontos, somados aos 2 pontos não entregues da Sprint 0, resultado em 10 pontos planejados não entregues, resultou nos valores de Valor Agregado (EV), CPI e SPI abaixo do idea, onde a equipe agregou menos do que planejou e por isso o valor dela é negativo na Variação dos Custos.</p>
+
+<p align="justify">Em resumo, a equipe agregou menos do que o que planejou, ou seja, entregou um valor inferior ao ideal, devido ao acúmulo de dívidas técnicas em relação aos pontos planejados.</p>
+
 ![evm s1](imagens/evm-sprint-1.png)
 
 ![evm s1-1](imagens/evm-sprint-1.1.png)

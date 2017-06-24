@@ -66,6 +66,10 @@
 
 ## 7. EVM
 
+<p align="justify"> Por meio do EVM da Sprint 0 podemos perceber que a equipe iniciou o projeto com o pé direito. Tomando como base a coluna PP, que são os Pontos Planejados da Sprint, vemos que a equipe, mesmo gerando dívida técnica, conseguiu agregar mais do que o Planejado, ou seja, o Valor Agregado foi maior que o Valor Real/Valor Planejado e, por consequência o CPI e SPI > 1.</p>
+
+<p align="justify">Em resumo, a equipe agregou mais do que o que planejou, ou seja, entregou mais valor para o cliente.</p>
+
 ![evm s0](imagens/evm-sprint-0.png)
 
 ![evm s0-1](imagens/evm-sprint-0.1.png)
