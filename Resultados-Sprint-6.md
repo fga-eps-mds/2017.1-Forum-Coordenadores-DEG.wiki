@@ -45,14 +45,14 @@
 | Integrantes dispostos a ajudar	| Ausência nas reuniões				| Foco |
 | Pareamento 				| Comunicação com o cliente				| CPD não provendo servidor e ambiente de produção				|
 | PR aceito antes da reunião		| Dívidas pendentes				| View de listview (Xamarin não possui suporte para tal)	|
-| Demora para atualizar Planejamento e Resultados da Wiki				| Wiki				| Papel do PO				|
+| Atualização de Planejamento e Resultados da Wiki tempo hábil				| Wiki				| Papel do PO				|
 | Decisão do local das reuniões				| Métricas				| Memória do Java (Notificação p/ o AppVeyor)				|
 | Controle das dailies				| Kanban				 | Atribuição de histórias				|
 | Proatividade MDS				| Presença na Daily				| Ausência devido a Campus Party				|
 | Formulário na API				| EVM				| Resultados da Sprint 2				|
 | Loading Spinner | Corrigir burndown				| |
 | Scrum Master				| Presença nos fechamentos de Sprint				| |
-| Daily presencial				| Rufino (esqueceu que é GPP)				| |
+| Daily presencial				| 				| |
 | Felipe				|  |  |
 | Histórias importantes entregues				|  |  |
 | TA ACABANDO				| | |  							
