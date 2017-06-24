@@ -25,7 +25,7 @@ O Fórum Permanente de Planejamento e Estratégias na Graduação é um projeto 
 | Clarissa Borges | MDS        | clarissalimab08@gmail.com | [@clarissalimab](https://github.com/clarissalimab)   |
 | Felipe Hargreaves    | MDS      | fhargreaves00@gmail.com | [@hargre](https://github.com/Hargre) | 
 | Mariana Pícolo    | MDS      | marianapicolo@hotmail.com | [@marianapicolo](https://github.com/MarianaPicolo) | 
-| Romeu Antunes    | MDS      | romeu.carvalho.antunes@gmail.com | [@romeocarvalho](https://github.com/RomeuCarvalhoAntunes) | 
+| Romeu Antunes    | MDS      | romeucarvalho2009@hotmail.com | [@rRomeuCarvalhoAntunes](https://github.com/RomeuCarvalhoAntunes) | 
 | Vitor Falcão    | MDS      | vitorfhcosta@gmail.com | [@vitorfhc](https://github.com/vitorfhc) |     
 
 ## Coaches
