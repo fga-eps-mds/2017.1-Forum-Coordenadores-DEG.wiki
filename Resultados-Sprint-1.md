@@ -38,7 +38,7 @@
 
 ![bd s1](https://user-images.githubusercontent.com/17709034/27413279-b7e6045c-56d0-11e7-88de-09dde2e9cd75.PNG)
 
-O Burndown antigo encontra-se neste [link](https://drive.google.com/file/d/0B1YdRF8r-xuQbFdqMjFpeHhvaG8/view?usp=sharing) 
+O Burndown antigo encontra-se neste [link](https://drive.google.com/file/d/0B1YdRF8r-xuQbFdqMjFpeHhvaG8/view?usp=sharing)
 
 ------------
 
@@ -79,15 +79,18 @@ O Velocity antigo encontra-se neste [link](https://drive.google.com/file/d/0B1Yd
 A planilha contendo o resultado das métricas encontra-se nesse link:
 https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h487rM/edit?usp=drive_web
 
-### 7.1 Complexidade Ciclomática
+### 7.1 Acoplamento de Classes
+
+Como visto na planilha, e de acordo com as margens de qualidade levantadas, todas as classes tiveram um **bom** resultado de acoplamento de classes, onde nenhuma das classes desenvolvidas possui muitas chamadas ou interações com outras classes.
+
+### 7.2 Linhas de Código
+
+A quantidade de linhas de código nessa sprint também teve um resultado satisfatório, todos os métodos possuem poucas linhas de código o que garante uma boa divisão de atividades sendo realizadas nos mesmos e uma maior facilidade de manutenção.
+
+### 7.3 Complexidade Ciclomática
 
 Nessa sprint, como foi a primeira a ser analisada, a complexidade ciclomática não deverá apresentar nenhum resultado, visto que o calculo para analise exige o resultado da análise da sprint anterior.
 
-### 7.2 Acoplamento de Classes
-
-Por 
-
-### 7.3 Linhas de Código
 
 ## 8. Erratas (27/05/2017)
 

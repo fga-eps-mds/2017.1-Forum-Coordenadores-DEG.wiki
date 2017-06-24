@@ -18,7 +18,7 @@
 | US47 | <p align="justify">Eu, como **desenvolvedor**, desejo **refatorar as telas do software** para **melhorar a experiência do usuário**. |3|:white_check_mark:|
 | US44 | <p align="justify">Eu, como **usuário**, desejo **receber notificações na plataforma Android a respeito de novos fóruns** para **me manter informado a respeito das datas de ocorrência dos mesmos**. |8|:x:|
 
-### 2.2 Pontuação Final 
+### 2.2 Pontuação Final
 * __Pontos Concluídos:__ 17 Pontos Concluídos
 * __Pontos Não Agregados:__  8 Pontos
 
@@ -68,50 +68,29 @@
 ![quadro conhecimento 5](https://user-images.githubusercontent.com/17709034/27190897-566348d8-51cc-11e7-8f43-f06cf224b5f2.png)
 
 ------------
+## 7 Análise das Métricas
 
-## 7. Análise das Métricas
+A planilha contendo o resultado das métricas encontra-se nesse link:
+https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h487rM/edit?usp=drive_web
 
-[![](imagens/metricas/metricasSprint5-1.PNG)](imagens/metricas/metricasSprint5-1.PNG)
-[![](imagens/metricas/metricasSprint5-2.PNG)](imagens/metricas/metricasSprint5-2.PNG)
-[![](imagens/metricas/metricasSprint5-3.PNG)](imagens/metricas/metricasSprint5-3.PNG)
-[![](imagens/metricas/metricasSprint5-4.PNG)](imagens/metricas/metricasSprint5-4.PNG)
-[![](imagens/metricas/metricasSprint5-5.PNG)](imagens/metricas/metricasSprint5-5.PNG)
-[![](imagens/metricas/metricasSprint5-6.PNG)](imagens/metricas/metricasSprint5-6.PNG)
-[![](imagens/metricas/metricasSprint5-7.PNG)](imagens/metricas/metricasSprint5-7.PNG)
-[![](imagens/metricas/metricasSprint5-8.PNG)](imagens/metricas/metricasSprint5-8.PNG)
-[![](imagens/metricas/metricasSprint5-9.PNG)](imagens/metricas/metricasSprint5-9.PNG)
-[![](imagens/metricas/metricasSprint5-10.PNG)](imagens/metricas/metricasSprint5-10.PNG)
-[![](imagens/metricas/metricasSprint5-11.PNG)](imagens/metricas/metricasSprint5-11.PNG)
-[![](imagens/metricas/metricasSprint5-12.PNG)](imagens/metricas/metricasSprint5-12.PNG)
-[![](imagens/metricas/metricasSprint5-13.PNG)](imagens/metricas/metricasSprint5-13.PNG)
-[![](imagens/metricas/metricasSprint5-14.PNG)](imagens/metricas/metricasSprint5-14.PNG)
-[![](imagens/metricas/metricasSprint5-15.PNG)](imagens/metricas/metricasSprint5-15.PNG)
-[![](imagens/metricas/metricasSprint5-16.PNG)](imagens/metricas/metricasSprint5-16.PNG)
-[![](imagens/metricas/metricasSprint5-17.PNG)](imagens/metricas/metricasSprint5-17.PNG)
-[![](imagens/metricas/metricasSprint5-18.PNG)](imagens/metricas/metricasSprint5-18.PNG)
-[![](imagens/metricas/metricasSprint5-19.PNG)](imagens/metricas/metricasSprint5-19.PNG)
-[![](imagens/metricas/metricasSprint5-20.PNG)](imagens/metricas/metricasSprint5-20.PNG)
-[![](imagens/metricas/metricasSprint5-21.PNG)](imagens/metricas/metricasSprint5-21.PNG)
-[![](imagens/metricas/metricasSprint5-22.PNG)](imagens/metricas/metricasSprint5-22.PNG)
-[![](imagens/metricas/metricasSprint5-23.PNG)](imagens/metricas/metricasSprint5-23.PNG)
-[![](imagens/metricas/metricasSprint5-24.PNG)](imagens/metricas/metricasSprint5-24.PNG)
-[![](imagens/metricas/metricasSprint5-25.PNG)](imagens/metricas/metricasSprint5-25.PNG)
-[![](imagens/metricas/metricasSprint5-26.PNG)](imagens/metricas/metricasSprint5-26.PNG)
-[![](imagens/metricas/metricasSprint5-27.PNG)](imagens/metricas/metricasSprint5-27.PNG)
-[![](imagens/metricas/metricasSprint5-28.PNG)](imagens/metricas/metricasSprint5-28.PNG)
-[![](imagens/metricas/metricasSprint5-29.PNG)](imagens/metricas/metricasSprint5-29.PNG)
-[![](imagens/metricas/metricasSprint5-30.PNG)](imagens/metricas/metricasSprint5-30.PNG)
-[![](imagens/metricas/metricasSprint5-31.PNG)](imagens/metricas/metricasSprint5-31.PNG)
-[![](imagens/metricas/metricasSprint5-32.PNG)](imagens/metricas/metricasSprint5-32.PNG)
-[![](imagens/metricas/metricasSprint5-33.PNG)](imagens/metricas/metricasSprint5-33.PNG)
-[![](imagens/metricas/metricasSprint5-34.PNG)](imagens/metricas/metricasSprint5-34.PNG)
+### 7.1 Acoplamento de Classes
+
+Como apresentado na planilha, e de acordo com as margens de qualidade levantadas, todas as classes possuem resultado **bom**.
+
+### 7.2 Linhas de Código
+
+A quantidade de linhas de código nessa sprint também teve um resultado satisfatório, com ressalva para os métodos **AppMasterViewModel()**, **GetFormParser(string, string)**, **GetFormsParser(string)**, **PostFormAnswerBuilder(FormAnswer)**, **PostFormbuilder(NewFormViewModel)**, **AppMasterViewModel(IPageService)**, **NewFormViewModel(IUserDialogs, IPageService)**, que estão com análise **média** de acordo com as margens. Após a análise desses métodos, concluiu-se que não é possível realizar refatoração dos mesmos.
+
+### 7.3 Complexidade Ciclomática
+
+A complexidade ciclomática das classes em comparação à sprint anterior não apresentaram grandes variações, em consequência a isso seu resultado é satisfatório.
 
 ------------
 
 ## 8. Registros de Presença nas _Dailies_    
 | Nome  |Segunda-feira | Terça-feira | Quarta-feira | Quinta-feira | Sexta-feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|
-|Arthur          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                | :x:                | 
+|Arthur          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:                | :x:                |
 |Breno           | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: | :x:                |
 |Clarissa        | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 |Danilo          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |

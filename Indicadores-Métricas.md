@@ -74,4 +74,18 @@ Os números correspondente as margens de qualidade são baseados em padrões lev
 
 https://msdn.microsoft.com/en-us/library/bb385914.aspx
 
+### ERRATA:
+
+A partir dessa sprint, os dados foram recolhidos e exportados através da ferramenta disponibilizada no Visual Studio. Durante as sprints anterioes todos os dados eram gerados pelo Visual Studio, porém eram exportados para a planilha a mão.
+
+Planilha antes:
+[![](imagens/metricas_exemplo_old.png)](imagens/metricas_exemplo_old.png)
+
+Planilha depois:
+[![](imagens/metricas_exemplo_atual.png)](imagens/metricas_exemplo_atual.png)
+
+Com esse novo modelo de importação, são calculados os valores para todos os namespaces, classes e métodos, por isso alguns valores não serão levados em consideração com relação a metricas de complexidade ciclomática, acoplamento de classes e linhas de código. As linhas que não serão levadas em consideração na tabela estarão de acordo com a imagem a baixo:
+[![](imagens/metricas_exemplo_colunas.png)](imagens/metricas_exemplo_colunas.png)
+
+
 # 3. EVM

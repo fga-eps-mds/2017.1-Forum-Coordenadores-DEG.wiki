@@ -83,15 +83,20 @@ Houve uma atualização no quadro de conhecimento, onde foram adicionadas as tec
 
 ## 7. Análise das Métricas
 
-[![](imagens/metricas/metricasSprint2.PNG)](imagens/metricas/metricasSprint2.PNG)
-[![](imagens/metricas/metricasSprint2a.PNG)](imagens/metricas/metricasSprint2a.PNG)
-[![](imagens/metricas/metricasSprint2b.PNG)](imagens/metricas/metricasSprint2b.PNG)
-[![](imagens/metricas/metricasSprint2c.PNG)](imagens/metricas/metricasSprint2c.PNG)
-[![](imagens/metricas/metricasSprint2d.PNG)](imagens/metricas/metricasSprint2d.PNG)
-[![](imagens/metricas/metricasSprint2e.PNG)](imagens/metricas/metricasSprint2e.PNG)
-[![](imagens/metricas/metricasSprint2f.PNG)](imagens/metricas/metricasSprint2f.PNG)
-[![](imagens/metricas/metricasSprint2g.PNG)](imagens/metricas/metricasSprint2g.PNG)
-[![](imagens/metricas/metricasSprint2h.PNG)](imagens/metricas/metricasSprint2h.PNG)
+A planilha contendo o resultado das métricas encontra-se nesse link:
+https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h487rM/edit?usp=drive_web
+
+### 7.1 Acoplamento de Classes
+
+Como apresentado na planilha, e de acordo com as margens de qualidade levantadas, a maioria das classes possui um resultado satisfatório de acoplamento de classe, com uma ressalva para a classe AppMasterViewModel, que está sendo a classe de maior concentraçao de funcionalidades do projeto, cujo resultado está no médio. Mesmo com essa pequena alta de acoplamento em uma das classes, o projeto ainda não necessita de uma atividade voltada para refatoração do mesmo.
+
+### 7.2 Linhas de Código
+
+A quantidade de linhas de código nessa sprint também teve um resultado satisfatório, com ressalva para o método AppMasterViewModel(), que é o construtor da classe AppMasterViewModel. Como este método eh responsável por receber informações de outras classes, ele possui um maior número de linhas que estão sendo efetivamente executadas.
+
+### 7.3 Complexidade Ciclomática
+
+A complexidade ciclomática das classes em comparação à sprint anterior não apresentaram grandes variações, em consequência a isso seu resultado é satisfatório.
 
 ## 8. EVM
 

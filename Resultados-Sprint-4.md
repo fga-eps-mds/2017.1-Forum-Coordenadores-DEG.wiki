@@ -87,30 +87,29 @@
 ![quadro conhecimento sprint 4](https://cloud.githubusercontent.com/assets/17709034/26766748/fd72de7a-496d-11e7-84cc-fa73b7384740.png)
 
 ------------
+## 7 Análise das Métricas
+A partir dessa sprint, os dados foram recolhidos e exportados através da ferramenta disponibilizada no Visual Studio. Durante as sprints anterioes todos os dados eram gerados pelo Visual Studio, porém eram exportados para a planilha a mão.
+Cajo haja alguma dúvida a respeito da nova modelagem da tabela, acesse a página de [indicadores](https://github.com/fga-gpp-mds/2017.1-Forum-Coordenadores-DEG/wiki/Indicadores-M%C3%A9tricas)
 
-## 7. Análise das Métricas
+A planilha contendo o resultado das métricas encontra-se nesse link:
+https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h487rM/edit?usp=drive_web
 
-[![](imagens/metricas/metricasSprint4.PNG)](imagens/metricas/metricasSprint4.PNG)
-[![](imagens/metricas/metricasSprint4-2.PNG)](imagens/metricas/metricasSprint4-2.PNG)
-[![](imagens/metricas/metricasSprint4-3.PNG)](imagens/metricas/metricasSprint4-3.PNG)
-[![](imagens/metricas/metricasSprint4a.PNG)](imagens/metricas/metricasSprint4a.PNG)
-[![](imagens/metricas/metricasSprint4b.PNG)](imagens/metricas/metricasSprint4b.PNG)
-[![](imagens/metricas/metricasSprint4c.PNG)](imagens/metricas/metricasSprint4c.PNG)
-[![](imagens/metricas/metricasSprint4d.PNG)](imagens/metricas/metricasSprint4d.PNG)
-[![](imagens/metricas/metricasSprint4e.PNG)](imagens/metricas/metricasSprint4e.PNG)
-[![](imagens/metricas/metricasSprint4f.PNG)](imagens/metricas/metricasSprint4f.PNG)
-[![](imagens/metricas/metricasSprint4g.PNG)](imagens/metricas/metricasSprint4g.PNG)
-[![](imagens/metricas/metricasSprint4h.PNG)](imagens/metricas/metricasSprint4h.PNG)
-[![](imagens/metricas/metricasSprint4i.PNG)](imagens/metricas/metricasSprint4i.PNG)
-[![](imagens/metricas/metricasSprint4j.PNG)](imagens/metricas/metricasSprint4j.PNG)
-[![](imagens/metricas/metricasSprint4k.PNG)](imagens/metricas/metricasSprint4k.PNG)
-[![](imagens/metricas/metricasSprint4l.PNG)](imagens/metricas/metricasSprint4l.PNG)
-[![](imagens/metricas/metricasSprint4m.PNG)](imagens/metricas/metricasSprint4m.PNG)
+### 7.1 Acoplamento de Classes
+
+Como apresentado na planilha, e de acordo com as margens de qualidade levantadas, todas as classes possuem resultado **bom**. Esse resultado se deu pela divisão das classes sobrecarregadas em duas novas classes, o que reduziu o acoplamento e aumentou a facilidade de manutenção do código.
+
+### 7.2 Linhas de Código
+
+A quantidade de linhas de código nessa sprint também teve um resultado satisfatório, com ressalva para os métodos **AppMasterViewModel()**, **GetFormParser(string, string)**, **GetFormsParser(string)**, **PostFormAnswerBuilder(FormAnswer)**, **PostFormbuilder(NewFormViewModel)**, **AppMasterViewModel(IPageService)**, **NewFormViewModel(IUserDialogs, IPageService)**, que estão com análise **média** de acordo com as margens.
+
+### 7.3 Complexidade Ciclomática
+
+A complexidade ciclomática das classes em comparação à sprint anterior não apresentaram grandes variações, em consequência a isso seu resultado é satisfatório.
 
 ------------
 
 ## 8. Registros de Presença nas _Dailies_    
-  
+
 | Nome  | Domingo |Segunda Feira | Terça Feira | Quarta Feira | Quinta Feira | Sexta Feira |     
 |:-----:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
 |Arthur| :x: | :x: | :white_check_mark: | :x: |:white_check_mark: |:white_check_mark: |

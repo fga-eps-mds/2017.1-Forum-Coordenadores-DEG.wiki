@@ -74,21 +74,20 @@
 
 ## 7. Análise das Métricas
 
-[![](imagens/metricas/metricasSprint3.PNG)](imagens/metricas/metricasSprint3.PNG)
-[![](imagens/metricas/metricasSprint3-2.PNG)](imagens/metricas/metricasSprint3-2.PNG)
-[![](imagens/metricas/metricasSprint3a.PNG)](imagens/metricas/metricasSprint3a.PNG)
-[![](imagens/metricas/metricasSprint3b.PNG)](imagens/metricas/metricasSprint3b.PNG)
-[![](imagens/metricas/metricasSprint3c.PNG)](imagens/metricas/metricasSprint3c.PNG)
-[![](imagens/metricas/metricasSprint3d.PNG)](imagens/metricas/metricasSprint3d.PNG)
-[![](imagens/metricas/metricasSprint3e.PNG)](imagens/metricas/metricasSprint3e.PNG)
-[![](imagens/metricas/metricasSprint3f.PNG)](imagens/metricas/metricasSprint3f.PNG)
-[![](imagens/metricas/metricasSprint3g.PNG)](imagens/metricas/metricasSprint3g.PNG)
-[![](imagens/metricas/metricasSprint3h.PNG)](imagens/metricas/metricasSprint3h.PNG)
-[![](imagens/metricas/metricasSprint3i.PNG)](imagens/metricas/metricasSprint3i.PNG)
-[![](imagens/metricas/metricasSprint3j.PNG)](imagens/metricas/metricasSprint3j.PNG)
-[![](imagens/metricas/metricasSprint3k.PNG)](imagens/metricas/metricasSprint3k.PNG)
-[![](imagens/metricas/metricasSprint3l.PNG)](imagens/metricas/metricasSprint3l.PNG)
-[![](imagens/metricas/metricasSprint3m.PNG)](imagens/metricas/metricasSprint3m.PNG)
+A planilha contendo o resultado das métricas encontra-se nesse link:
+https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h487rM/edit?usp=drive_web
+
+### 7.1 Acoplamento de Classes
+
+Como apresentado na planilha, e de acordo com as margens de qualidade levantadas, a maioria das classes possui um resultado satisfatório de acoplamento de classe, com uma ressalva para as classes **AppMasterViewModel** e **UsersPageViewModel**. A classe **UsersPageViewModel**, assim como a **AppMasterViewModel**, é onde está concentrado a maior quantidade de funcionalidades feitas nessa sprint, e, durante esse primeiro momento as funcionalidades voltadas para **usuários** deverão se manter nessa classe, porém esta será separada em outras duas classes, uma voltada exclusivamente para **administradores** e outra voltada exclusivamente para **coordenadores**.
+
+### 7.2 Linhas de Código
+
+A quantidade de linhas de código nessa sprint também teve um resultado satisfatório, com ressalva ainda para o método AppMasterViewModel(), que é o construtor da classe AppMasterViewModel.
+
+### 7.3 Complexidade Ciclomática
+
+A complexidade ciclomática das classes em comparação à sprint anterior não apresentaram grandes variações, em consequência a isso seu resultado é satisfatório.
 
 ## 8. EVM
 
