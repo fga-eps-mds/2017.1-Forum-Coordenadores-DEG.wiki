@@ -37,22 +37,22 @@ A Milestone desta Sprint encontra-se neste [link](https://github.com/fga-gpp-mds
 
 -------
 #### US 53 - Refatorar Mensagens de Display Alert
-Pontuação: 1
-Pareamento: Romeu e Felipe
+##### Pontuação: 1
+##### Pareamento: Romeu e Felipe
 -------
 #### US 54 - Validar Criação de Formulário **
-Pontuação: 2
-Pareamento: Romeu e Felipe
+##### Pontuação: 2
+##### Pareamento: Romeu e Felipe
 -------
 #### US 55 - Refatorar Alteração de Senha **
-Pontuação: 3
-Pareamento: Clarissa, Arthur e Mariana
+##### Pontuação: 3
+##### Pareamento: Clarissa, Arthur e Mariana
 -------
 #### US 56 - Refatorar Testes de Aceitação **
-Pontuação: 1
-Pareamento: Clarissa, Arthur e Mariana
+##### Pontuação: 1
+##### Pareamento: Clarissa, Arthur e Mariana
 -------
 #### US 200 - Refatorar Tela de Coordenador **
-Pontuação: 3
-Pareamento: Clarissa, Arthur e Mariana
+##### Pontuação: 3
+##### Pareamento: Clarissa, Arthur e Mariana
 
