@@ -88,11 +88,11 @@ https://docs.google.com/spreadsheets/d/1KWjYuBSgxrsuUAXnqMVLkOtW6eS1aqrbrA8P-h48
 
 ### 7.1 Acoplamento de Classes
 
-Como apresentado na planilha, e de acordo com as margens de qualidade levantadas, a maioria das classes possui um resultado satisfatório de acoplamento de classe, com uma ressalva para a classe AppMasterViewModel, que está sendo a classe de maior concentraçao de funcionalidades do projeto, cujo resultado está no médio. Mesmo com essa pequena alta de acoplamento em uma das classes, o projeto ainda não necessita de uma atividade voltada para refatoração do mesmo.
+Como apresentado na planilha, e de acordo com as margens de qualidade levantadas, a maioria das classes possui um resultado satisfatório de acoplamento de classe, com uma ressalva para a classe **AppMasterViewModel**, que está sendo a classe de maior concentraçao de funcionalidades do projeto, cujo resultado está no médio. Mesmo com essa pequena alta de acoplamento em uma das classes, o projeto ainda não necessita de uma atividade voltada para refatoração do mesmo.
 
 ### 7.2 Linhas de Código
 
-A quantidade de linhas de código nessa sprint também teve um resultado satisfatório, com ressalva para o método AppMasterViewModel(), que é o construtor da classe AppMasterViewModel. Como este método eh responsável por receber informações de outras classes, ele possui um maior número de linhas que estão sendo efetivamente executadas.
+A quantidade de linhas de código nessa sprint também teve um resultado satisfatório, com ressalva para o método **AppMasterViewModel()**, que é o construtor da classe **AppMasterViewModel**. Como este método eh responsável por receber informações de outras classes, ele possui um maior número de linhas que estão sendo efetivamente executadas.
 
 ### 7.3 Complexidade Ciclomática
 
